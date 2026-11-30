@@ -1,4 +1,4 @@
-# Briefing 28.11.2026 00:22 Uhr (Berlin) · 18:22 Uhr (New York)
+# Briefing 30.11.2026 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -14,25 +14,23 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7308,25 | +0,7 % |
-| Nasdaq-100 (Future) | 26765,00 | -0,2 % |
+| S&P 500 (Future) | 7366,00 | +2,1 % |
+| Nasdaq-100 (Future) | 27106,00 | +3,2 % |
 | DAX | 25441,24 | +2,6 % |
 | VIX (Angst-Index) | 23,81 | -10,6 % |
-| Gold | 3668,50 | +0,5 % |
-| Öl Brent | 90,84 | +1,6 % |
-| Öl WTI | 83,08 | +3,6 % |
+| Gold | 3684,00 | +3,4 % |
+| Öl Brent | 91,94 | +0,6 % |
+| Öl WTI | 84,21 | +2,6 % |
 | US-Zins 10 Jahre (%) | 4,94 | +0,5 % |
-| US-Dollar-Index | 104,01 | -0,3 % |
-| Euro in Dollar | 1,09 | -0,3 % |
-| Bitcoin | 59765,97 | -2,4 % |
+| US-Dollar-Index | 104,14 | +0,3 % |
+| Euro in Dollar | 1,09 | +0,1 % |
+| Bitcoin | 60012,80 | -0,8 % |
 
 Angst-Struktur: VIX 23.8 gegen 3-Monats-VIX 23.8 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
-- [Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm) · 25.11. 21:00
-- [Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm) · 25.11. 21:00
-- [Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas](https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm) · 25.11. 13:25
+Nichts Neues.
 
 ## Weißes Haus (Präsident)
 
@@ -40,42 +38,38 @@ Nichts Neues.
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [Ukraine Offers Black Sea Cease-Fire, Awaits Kremlin Response - Radio Free Europe/Radio Liberty](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2d6OU4zb05hQ3lWZ0ZleV94bklMYUdSa05DNDEzYUZyWElQMG5LVW93WG54UTlKT0ExaVUtYl96RFZFN1U2VGJBR0NEVkp2aUlUdTVvRVNyVWNWN1pzLTlwalhObWR0ZDFvSG1ZWU5WbjczVC1ZWVdmMzhHZ0g0V0gwdTJkSkxoZEp6clpxTWlydXfSAZYBQVVfeXFMUENWNzJvQ1NLb2R4OUVBbGpvNW5saUpKbmhDT2FjeWVVbVV0eWdTbFpMYWJmMzRQMnhvSWtaT2RNUjFDaW13UWduRWM3cDdJWVB4ZzJDZ3hMbmltLUVBOFZUcnVoRURvRFNxeFFDZGZyMmNMeHU0OUZwMnNBT0JBVTRUdndWVnF1cTdwdElNQ052MDBtSml3?oc=5) · 28.11. 00:05
-- [Oil prices fall despite Middle East supply concerns - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONERZU0l0OHUxenF6d3BIdDdJTTl6Zk1ITkgzSUtIT2gyWFpPUXR6WlloM0w1TGFxc0RwZ0hCSVFCLTItcGtpaDdzaGRiQUZ2c1VPcDFSMm0tdVdfMHhQWHlNblcyUVB1cGZFVEx0elROQklJTVlQU0RKZTI2NzVJLXVYZ2QtczRh0gGcAUFVX3lxTE5OQ0R1eUhSc21uTFl1SkpJRUpEQUpSN3VwSDR0Q3ZicElCcUdCbU1jV21nY2pfMXJJbGVUNHpSZzYwc3N1WXRFWEh1ejVDbGd3eGpENktPd2ZDV0RoSE1MV29fYkpFTUg0V3JSLXN1Ym1XUVhZcWthVWVtcEZpbkhKR2NEMzE2dTgwY0VMRlIzV1IzNVNrX0hacDlGNg?oc=5) · 27.11. 23:35
-- [Israel stocks higher at close of trade; TA 35 up 1.54% - Investing.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRZa3F1ZGRucThwZ3hWZnZINm9TZ2wtYW5OeWhrTzlYQ09WU3hDbXJFZm54bVRRU0c0SFdLc3RaeVNRNVFiQzdjOERhcVQ2amY3U3JxWlFPOHZpOU1Xcl9XanhxdHlWQnV2R1k1YXZrMXJSNjNPR2xuS0pkeXZTWFViVHpKNkhvMENyUzgtMWplSXlPRUpqUk1NWWc2NVU4Q2I1TkhRT09yeUpo?oc=5) · 27.11. 22:40
-- [Russia stocks higher at close of trade; MOEX Russia Index up 1.29% - Investing.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDEtSHEyOFJkazRid20ydnZ6alZ5OW04RVIzcXRQc1libmNOMnRrQlJDa0JEYVFTVkRuekNNbGhuTFVXRlhFcVBXYnlWVGlPS1M0cEFHSkUwUTN3c3BEUFYtYkRiSHBDbFdTRHgyMFVZQm9LbnlkWW5TSmFQZE9GalZpNUxTV1JJcWFnVWpnbkNIR2U5a185NVVnel9fMHNwNVRwMklsWEZQYlZoV1FWRDRCeGhCQlNOSkhjbA?oc=5) · 27.11. 22:22
-- [CLS Macro Projection: China's Real Estate Investment Plunges 34% in a Single Month, Next Year's Growth May Test the 4% Threshold - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXekV0SzdGQ0xnTmc3R0VoZ0ZtakJPR1RBajA1SWxDVnh4Y0lTdEgxWHdFazU0XzF5TXBCYzNPS0ZCdDloTTBpWE01Qi1LbkRxM0NTR3BfYTZyVDA?oc=5) · 27.11. 22:08
-- [China’s Cabinet Stresses Market Support in Rare Midday Statement - Bloomberg.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5) · 27.11. 21:58
+- [OPEC assessment indicates Nigeria has capacity for higher oil production quota - Realnews Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2RZRGRVcDdyQ0pxc2FWWnJ1cU9ZQUtMS29uQ05jeFFFdlhMdnFWaDRiUHhzZUdCakFSUnllX2JkeVRBQ3ZOSVpOSWdrNi1yckVNcHlLTXpNcWdKZHRWVE0yNUxjYVplTmxYNngzbldIbVBtRUZkR0lGVjFoZmMzY1VjcGFwM2NqZXMteHJBOWhORkowdkNCTE0wZmxuUFdKVXNVNjhtYk1SOGRI?oc=5) · 30.11. 06:28
+- [Asian stocks caught between U.S. export controls and China localisation - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmttdk1MSXc3V3VmbDRwMU5acXVpXzZaWE1tOXBodG5qLWdXaXF3QTdmSkpOdG81bGxaazZJUnF1azVnVzJfU3lZQ1RTYU94TEt1NGJYbk5pWDl6XzBoM2xBdjluR2RrNEgtMkRQMlZYT2dWWVVWdFNXazNvLXk5OEtuT1FPaGZaZF9EV3ZrcnFmM3hZMzNtTkVn?oc=5) · 30.11. 06:27
+- [Oil heads for first monthly loss in five on Middle East exports - The Straits Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzZoeGRnNFpVaVJoeXRYWEFjV1NnN29iZ2xEVmlrRU5uREFVQzlRaTBIcFgycGhkQUVSYTJqMXBHNWRlNzg1X3Yyd2FFMkRlQUdNQ1BvZUVSR09qekpvNV9rWF9aZ0J2aC1nMUU5U3VGaTZBeVIxOEt5QUZGUXJma2VRZ0NBeExlWkpxckF2aVZqY1JQTkR0ck9KT2xPU21CckVB?oc=5) · 30.11. 06:10
+- [OPEC+ postpones 2027 oil production decisions amid internal disagreements and market uncertainty - IranOilGas](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY3ZrcXd3aHcwbnpNRlBLSF93RnA4Q090SEpiYXpEUUR0eXFnSktILXg1d3ZPai11bDZJSmNkWDdRRWRtOGhpbnRlM2c4Y01JYWkwdlBQYk03X2xlTTlXaFFRZlhYN25MSDdGR0wyZHFTSmctN2xyT0tBT05iVGVoa3BFVUJDRWotVnZ1WkFoM2Q3QTRiY3JzUm5NaWY2NDJpcjluZElNcUVselhEZ09xdzMzc2xJNEZPZ3BycnVLMEI3aGMxYW9ZTUVJRzlsOG5hNG1DU0xydXNhU28zMXFlS0JQX2FkLTRycEJiWDA2QQ?oc=5) · 30.11. 06:07
+- ⚠️ [Oil heads for a 20% November drop as Iran claims new Hormuz mine strikes - MLQ.ai](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGlJWFdFZTlXOTNKWDFIcFk2LUdyaWdaNm1IRVJUUkZ4QkdEMm1JaVRiZzZ0YzFlYVVGUXJUR2hKZXFhSXZfbXBoWS1CWllMNm1wVDV3aklkSHB4NHlBNWFsLVVQSmFyZmFONE1OdnYzcEg4Sk5NbExqZWttRnRNbFcyempEdndUbjAzWTl5ZnVYbHU3Vk5j?oc=5) · 30.11. 06:03
+- [Taiwan, South Korea stocks surge on market support, chip rebound; rupiah near record low - The Edge Malaysia](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LSHdDS3ZyZVVhSENvQkh4cUNkWjF5ZkVTcUxDTk53TEFJcGVVcEFkWl9MMjJ0REpteEx1eEM5clBhTkdDby1yRGdMVW5xSXdq?oc=5) · 30.11. 06:03
 
 ## Zölle und Handel
 
-- ⚠️ [America to raise tariffs on Swiss imports to 15% - Le News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjFQcUoydEU3a29CQm03WU9mYkF3cHlzWHg3MkswZHl3R05jdVJoZDR1aDRxNGhoNzJRanN2TlBPWGRVand3VmlwcTZNUDdWbmU3U3RlR2p2TGlKSUxBSXpCMFZMbTZGdTBoYkpPSXA2eUVtaXpxZDhnUmRlckNhZ05Kdw?oc=5) · 27.11. 23:51
-- ⚠️ [Niagara family business says $500K weekly in Trump tariffs is forcing production to U.S. - CBC](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnk4dVpxT3Raa003UEVUUV9WMGJvY3FPNEY2U2xKd0ZDbWVrN01lQWtRRnQtV0h1ZzFnZWZWdXE0WEFyenJrWkw5RU1waWRYWFhDcWY2MElaTGM0Z0xrMWc2UWZMSzlMYlVOVjNvRVpDU3dtc3B0dzRJYW9UTGtNYlc5djdVR0Mx?oc=5) · 27.11. 22:22
-- ⚠️ [Swiss economy expected to suffer minor hit from higher US tariffs - Borneo Bulletin](https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3IxTThBT0I3YnUyNjk4cHVJV0FFUFVaVS1xZXpwZHNVVm5uLVczbjY4SjZJbGR6ZE9admN1aHFtTWU4VVEtVE0xd1dnTUlBYWFWQUtmcEotSkpKa3hTM3lkMWFuaWdrUzc0VEdNVXhReWpiU0prUjJpVXplQlg0cHhFMG9ZaDRSR3poVkFQUDNMYWlJUlpESmp3YjI?oc=5) · 27.11. 22:03
-- ⚠️ [3 US Stocks Retail Investors Are Watching As Tariffs Reshape Steel Pricing - Simply Wall St](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMURZUHVXWmVlTVlSLUgwZUxldlNlb0N1dENnV1BzWEExLTJQTWJEak05SmdkV2R6eGZEZGJxdEl6SFpRYUxPeDIwczhNb0Jsb01XTy1HNnFYdDZPVXRBRjBkQWZXYUs5Q1RPSnNhNVU3ajczRU00X0NQUlFCRG1BTGx3a25YUmNSenlWWmRfNDN2cDZFX3NRV1l5cjI0SDR6dkw2dndUbDZEN3pJTk52SmxnZFpOelZMOUh0WmtUZjVrUQ?oc=5) · 27.11. 20:11
-- ⚠️ [S'pore's economy 'mischaracterised' in US report: Vivian Balakrishnan on new tariffs - Mothership](https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0REQnF0UU5FTEo1UnVoQzdOZVlmdERMNjVMbEhiNk9KamJ1Y3p3dU9FY0lmZjhPUDJYN0dJZHZiQmo2bWVXZGVBVzNScW5DdTQtbF9Ca0xHbWdxQjFiU1pabHZpdUtTVWROYnFoaVJWcTI1ZWt0M0lidEJQZUN3OA?oc=5) · 27.11. 19:31
-- ⚠️ [NBR Reduces Import Tax On Fruits | NBR cuts import tariffs on dates, apples and oranges - The Daily Star](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVEwNE1nSG11Y1ZMTklsMXR3dW9VSm13dC1MRlhmN2VUU2lWU0RmTUNrYzgwaUtyaDBxUVNkcXBCNjI0cU0wd3VQRTJGQThYYUpXdHRRRGVKaTQ0R1Jyb2FRX0xYT3Q2Z042X3dkampjSnFlUGh6VzBMaU9Kdm5tVlZxRm9SMFR0TnpRUzJKMlR5bWJsZWlFMkVXa2ozd3hOMkN1bHFYUG5mODA?oc=5) · 27.11. 19:04
+- [Trump Calls Himself Big Modi Fan, Praises India's Economy - Dainik Jagran MP CG](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1JGR3pmLVRnSDZwMXIwaTlPQ2huMmFzLXp2bE5ablFvYXg2WlRyb3pEWDlkbTZJak56QnpXRTFzMVNaTWtMQ1J4d21uUUJDdEhELXRrNUttRWVlLUpKV2J3YnhYTFBsckR6OVlrUklaOF81YUVJVkJ0OUl1ZjZ5U0EzMnVRZ3dDTG9iOWF1SnZ3ZV8xcDdmZXpTUlEwMTRMVk9DdFBTY19zT29STzF4V1d1RldIOUg1bGc?oc=5) · 30.11. 06:46
+- ⚠️ [US Proposes Tariffs of Up to 25% on Indian Solar Imports - Mercomindia.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2ZwVU5FZG9tVUNQYkJXcWRIS2l5SGdVQmNLZlBJdFJsckx0VlZaT0x6ZUlFRTNVVkM0MGFoVnJjT3N0eE9UT0tMUm14WE9IU2Q3eHJvN29WNGZUZ1NIYmVTVTdldzhuZFFFMG11UklMQTdXbzVzaE5NdWlqOGtURi1wX2E0MFRJU3Nn?oc=5) · 30.11. 06:35
+- [Trump Calls Himself a 'Big Modi Fan', Says India's Economy Is 'Good' After Once Calling It 'Dead' - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9xdlhiUUhvdEZoUE1mQnNreHNkTk1FUXl3NmdnNktobHZzSTdEeVpWYS1tTWRJTXBPNDJNZkpFc204QUVqcUFqRzI0SXdGd2dUbWtOSHNiUmFKZ2hnLU5CbmxzVk9wdGxoaFdFdDh4R0p0MGEtSHc?oc=5) · 30.11. 06:25
+- [US chief negotiator in India for talks on bilateral trade agreement - Business Standard](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSS01dE9VWjlwaUl1aEdpVHpXNXdnSEhCc3pHdlh4ZzhvV29IYWxoNmpWQzJVNjhwNHlKN29oYk9GN2M4anB2bW5wdWlvQ01GNmVYeDN4YXJiOFNHbmluSXI3Yk9kek1hYkl4MDdTVW5yV1FwSzRINU54R0ZjeFY4UWcxQUpKeE5DekpiTkFKcFpWN3NSWWdOeVpNYnBKY0ZiX3lZRUV3bGRZeEJOc1d3MTA5Qml6Q25GTkF1WktINHNFSmxCeElVX3hVVk1xMFHSAdQBQVVfeXFMUDdua0hkNlAtRU1QVU9VbFI3cXpnZmVkVjJxb1lQTzdJa0taN2JkUFZDV0tMMW1meDNvaEpjcU91YWx2cllEdDZ6WTVhZHRtRWllMDNJbzNxZDVYQUxBbi0tVmZmaTR3UDlQTWxEU3BObEotZ2stVDhpOTUwenNfcjFIaXVVbmRncUN2aVRxMUloWmZETk1sQlZxTG9ONXdxWWVkeGxmTzBBQnRCamZOS2hiOUZMb1dMWGRlQlRFdG5UVWJGUkJLX3BTdnBNZjFkOUtwaEU?oc=5) · 30.11. 06:20
+- [President Trump praises India’s economy and Prime Minister Modi — CNBC - UA.NEWS](https://news.google.com/rss/articles/CBMingFBVV95cUxPbTZ6bmEtbm5YdUd0WXBseDJNV2FGR0hKNjY3S1A4bDVuNVhkaHI0UEtCckdYcEE4eHVuNVVPQXpYLXA0LWxVMzZtM3RjUldZMngybHpka1MxUFh0SWhlYjZwOVJyVzZvNzlUMXBnR25iNVdGV0JvVE9nNm5XZ05neS14cGZCczlqOUlkTS14UDVrR1NISXFJTmIxOGVwdw?oc=5) · 30.11. 06:16
+- ['Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5) · 30.11. 05:57
 
 ## Fed und Zinsen in den Nachrichten
 
-- ⚠️ ["Bad News Is Good News": Why Is the Market Embracing U.S. Recession Fears? (Weekend Money) - 아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlbE4xRmt5TTc1NDFlSzlJNy1uTXhmV1BMcDlzdFM4SGtKdzhkbVRQdlVmb3JtZExCMWRUSXUwYXVGRi1ISWt3QURJNUM5b3Z6aFlMa2RLaHJidnQ0TjAweVphMjk?oc=5) · 27.11. 23:30
-- [Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide - Around Prague](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTczemZXcDNhTWVsdy0wbi1BRklzWU80ekFDZDdsOWVySkNkTEk2T1pVVjhaU2ZUVlBlbWQ2TXJKVDZ3aXFPVnZNQUQ2ZWxRWHRNTjc0N252cFNpWE5HLUx4TC1ULUJsU3V4RlVjckFoeDVTUW1vZ1FrT0ZTZGxoUzZTeTZtMXdJWEpDZjRJVW1YZHBja0tPSV85QllNY1NPNUpCcmZIOA?oc=5) · 27.11. 22:41
-- [Macro Strategist Greg Faranello Talks Factors Determining Fed’s Rate Timeline - Yahoo Finance](https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVJlUGdWQllOQ0wwM09DaGVQdkpVTWI2WGYzbHB2bEFJaExaRHd2YWVDcExIdFBCbmhRTG1RcjhnTlFQRVpmd29NMTNLVTYtSVdBZTIwTXpWSUdpZUs1WWNrcVRJcnh6dkpxa0VqQVNSNGZpRE55bWkxMDF1TjVid2dfZ1NwM3FwdG9ieQ?oc=5) · 27.11. 17:23
-- [Bitcoin Options Expiry Puts Weekend Market Risk in Focus - www.tokenpost.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jM2Jvc1NWbVlJVFJhaXZRRE9hNzZ6T2NjQ1N1TDktemlYclRrM2pxOW41YktpRnZlb3IweUJhZkhMTFFqMXJvRTl0VDJrZG5jaUhCN1IxbktqUQ?oc=5) · 27.11. 17:14
-- [Nasdaq 100 Hasn't Swung This Hard Since April 2025, and a Fed Hike Is Next - BeInCrypto](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZ2ZscktJdkd5ekUxc1ZuOFlqMnQ1bF9QVFhqMnFRcF92cFEtU2c4Um45NmdZWEwtUlpZVUxmdDNPdEpuVld5bC1IVFJfWlNmU2pTRURTVldORVppeXhaelIzRFJoSWNGOGdrOQ?oc=5) · 27.11. 17:00
-- [The Big Pressures Facing the Fed - Bloomberg](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJVY0hNd3M0QlpLTWVBLW5iNXM3SWhZeGRHOWpyS0xxbWk3QmczdjVYN2lfdnRaNEpOTWFfRGtHdGNHbVM0UTNTS3FLNFZua0dScFRNanRvaDJmMzRFdm42OUczNUZnLWQwbDI4STFxSkljNkRETXJDT3ZaeU1aYnRvSmpTeUlKVk9LQ0lCWQ?oc=5) · 27.11. 16:53
+- [Monopoly Round-Up: How the AI Bubble Put the Federal Reserve Into Crisis - BIG by Matt Stoller](https://news.google.com/rss/articles/CBMiekFVX3lxTE8xZEFVU3BobTBseWsyNXFpSml2ckk0dE02cjliYkFIYl90OFZDV2hrSk9Xa0NOVmowdE84enlkR3NleXZKWGNHeWNsU2RKQzJ6aktZaUtvd28ydFNaREFHMEFSTmF4UXNrNTU0MnhQYTJiY0lxZDA3ZW5B?oc=5) · 30.11. 05:23
+- [Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained - Livemint](https://news.google.com/rss/articles/CBMiigJBVV95cUxOelExNGNHVkZZV0kwYVlpcDhBU2h0OXhKZlVuTjVOWjNZTHdyeGxfdTlNQ1JRNE5pR1FpTzJtYjZfbGgzZlNxRDZlelBFWDVNS0RTQ19GUnQ2WDVSYUV3SDRTV2xoVFl6aVNUVnNMU3RhMS1mMElYUzlCdlAtUVNSZl8tQVVlNGtIbEFya0czb0dfTG5ROUNmNU1leFFvcGYtT3YwMzBXTkhka292czFBd0dUeFJPSEpkY1gwY1c2R1h1NHpCZ21pR0JkYlZ3OHVxSnd3WFJ3djFKZDl6Y1BLd18yZ25IYzUzS0kwa1dlSTNvWTlvZ1ZlbzZRUHVlbUlEMGNTLUdteGVnZ9IBjwJBVV95cUxQVW15M1lQUmRHYnh2cmdMcXZpd3E4R3JiYUF4ZGdMaTBuX2Y2d05RMWlCRDNId25zdnpGZUdhQlNSRFRkbzJEVDdjMDAwbURpOWVjWWhXT21EWDlva1RPRUpaOFFWb3pTbzlQeHpyUm04a25IZnVXVDdrV1NMbk56VkNod3cxazZ6bzV6Q1oza3FsY2IweHRSOVUxM3FrQ1k3RGRLNkR6ZF85NDJnaGoyNFBWZlJCd1ZSN0RwRjMxVG5JY1ZFTEpVdjNMUnMtZ1U4NDgwcXpJNU9UWTRNMWd0c0gwYzFrSTJzZkpxelFiOVhfSEtRb1VIZUJUOGdUREI5dlBFMjM0cVQ0bnBvRm9Z?oc=5) · 30.11. 05:10
+- [Jensen Huang’s Senate Testimony Sets Key Market Watchpoint for December - www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EbE5jWUVVV1I2U0Vjc3VjR2VmTUkzcUZXQ0pXQjNNNmdFYW4zaXMzMlpUa2ZTQjlTR042WVRZVVJoQUNETnlmbm5mYzd0VW01M2RqekZrLWdCTkE?oc=5) · 30.11. 05:04
+- [Gold Gains As Trump Opens Door To Iran Diplomacy Despite Fed Rate Hike Concerns By Kedia Advisory - Investing.com India](https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2UyTHc0SXlkUmdOYUNMc05DNldIMlNIR2xQS01MZmk3eUVHdDF5Zzl1X0lwTTEwMXh4N1VtaHBELUg0dzV1MjR0OE1LdVZ3cGYtX0M2R2l3aHJkaUhUNGRad0Z1Y3RfNGRiNzZHZHdrc2k0dDZHT3RmWXJ4el90MmphLXFtYjBiSmlNWVFqMEVzUWFmNXNJSlJseUwtTXRCNlRyU254QWJkT0ZSWTN0S1QwemlDRGw5ekxCdWtMUWJYcnZOaktPdDZzVFdCNmc?oc=5) · 30.11. 04:47
+- [Gold extends recovery as investors await U.S. jobs data and Fed rate clues By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFRNQ0ctT1hDWXREOWtkblJQbmFBa3pCOU5sQm1mT3RwWHVzS2xiMzJZamRDaHo5UEtGUTNLdUxOakZ5R3M0Yi1MRVRGQjhPLUEwYWlTZWdENjllV0c1cHhST2JNTmFvSEo1Z2piS0loVllITnlmcjFPRjBNV0Fmal9DcktlMFhxaTNZVmwwZkNsdndZSzBMNjkxWXpoLWtURGVpbzE1VXA5Sno2M0VYb29CSkstdzk3eDhGU283TTd2cHY4dWc?oc=5) · 30.11. 03:58
+- [Ackman Says U.S. Stocks May Rise as Hedge Funds Return - Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3AwYzF5dHhGZ3BlbS1VSm9vRnZ2MTRuMnM0MWlVQXpUU01vbGF4N2VYZmJyRE9uODdOX1JPcmxyeTRJSkZGN1piX2podXljejZnUmh4ZFJFUzYyMmpPX015b3ZuUEk3NkxkbVJnM3prYzhlV0JNQ1N3Q0Y1SWZmNC1yM3RxeUo0eTFtZHJ6cw?oc=5) · 30.11. 03:29
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
-- [Marktbericht: Schnäppchenjagd an der Börse](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html) · 27.11. 18:30
-- [Anthropics wilde erste Börsenwoche](https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html) · 27.11. 14:44
-- [Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs](https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html) · 27.11. 14:20
-- [SAP erwägt offenbar Abbau von Tausenden Stellen](https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html) · 27.11. 12:09
-- [Wie Firmen mit Weiterbildung gegen Fachkräftemangel vorbeugen](https://www.tagesschau.de/wirtschaft/arbeitsmarkt/demografie-fachkraefte-weiterbildung-100.html) · 27.11. 10:57
+- [Experten kritisieren vorzeitige Rente](https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html) · 29.11. 17:11
 
 ## Was der Paperbot heute vorhat
 
-Konto: $89.564 (Papiergeld).
+Konto: $90.006 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
