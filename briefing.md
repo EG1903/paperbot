@@ -1,4 +1,4 @@
-# Briefing 03.12.2026 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
+# Briefing 03.12.2026 07:08 Uhr (Berlin) · 01:08 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -15,17 +15,17 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7419,25 | +0,9 % |
-| Nasdaq-100 (Future) | 27529,50 | +1,6 % |
+| S&P 500 (Future) | 7413,25 | +0,8 % |
+| Nasdaq-100 (Future) | 27495,00 | +1,5 % |
 | DAX | 25801,24 | +4,4 % |
 | VIX (Angst-Index) | 18,38 | -31,4 % |
-| Gold | 3680,30 | +0,4 % |
-| Öl Brent | 91,85 | -4,0 % |
-| Öl WTI | 86,43 | +4,9 % |
+| Gold | 3677,40 | +0,3 % |
+| Öl Brent | 91,84 | -4,0 % |
+| Öl WTI | 86,58 | +5,1 % |
 | US-Zins 10 Jahre (%) | 5,08 | +4,7 % |
 | US-Dollar-Index | 105,05 | +0,6 % |
 | Euro in Dollar | 1,08 | -1,4 % |
-| Bitcoin | 56808,72 | -5,3 % |
+| Bitcoin | 56563,78 | -5,7 % |
 
 Angst-Struktur: VIX 18.4 gegen 3-Monats-VIX 20.2 -> normal (ruhig).
 
@@ -44,21 +44,21 @@ Angst-Struktur: VIX 18.4 gegen 3-Monats-VIX 20.2 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
+- [Taiwan stocks higher at close of trade; Taiwan Weighted up 2.11% - Investing.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkhZWXVJOGp0eDAwMjVuOEV6eEFKbVNjaHcwcl8yVGVjV2l6dV8tNnVJODJMdmZBVDAtSUQ3a2hydnlCd0pKQ3BaMWU1U18wak5BaEpmMzNkdlpMQ1RXQkM3VFIyZ0t0Y3A0Y1hYbExFNFZEdFB6OXhJeUtjU3VxWkUtUlRCZmhwbU9lWXo3WmhJekRqZFRweXVlU1h2Qm1ldThVMWVvaERvZERsX2hfXzBTOFNxMnhycXc?oc=5) · 03.12. 07:03
 - [Brent crude up 0.7% on Hormuz risk - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMieEFVX3lxTFBmMEtTZVhMLUtIaS14WFIwV1lETlBsT0ZrckQxUWdLTDNQdWdxdEZlT1lra3phaFNYNW81bWw4T3VMVTdmRDlMOHE2bndoVzdPQTJJcVdhZXZDNko3dHYwQzlTb3ZOYXl6dE8zd05zd3dRQVI1VWtBeg?oc=5) · 03.12. 06:53
 - [Oil Prices Edge Lower Despite Mounting Middle East Supply Risks - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTm1pX1QzNkY2b21Pd3B1aTBuOU12UURaVDNneTJLZkZ1dDQ5ZDNLcWpVR0VnelBRYVZ2T2xsZnVYWWRXck1FbFE0VDcyODFHUm9iS3k1cmNoSlcwVzg5WlFZZ3ZjNWlHcUdMd0VLRWhyZkZlYXl2RHBhUC01S0JPQzF0UnJQUG9vQm5pRjktanZ4bFk2TTFUY0dqREhxQXNKMnV4N0I4SUpuZFNvX185YWgyNFBCOHBsZUtV0gHAAUFVX3lxTE5obm4waGNyMFE4LXR6MF8tazd2a3BUNkRHODFKaWlWVzFBVERrdDBsZnFFMEppRldEYUw4b2U0R3RfNjlkejZoSFcwYk1oLUc2YUN2R1YyY2dpWl9fZGpJVllHMk8wdmV1YVRTem9Hbi1lOXU4QURBNkpxTFcyeXh5WmRrMG9KTThjU3R1S3BJQmNNMEJSdEJrS2t4U0VSTUN0Szc2V0U3XzFpd2daa1VXTE5DY2pZRmNuQy1JN1VrTg?oc=5) · 03.12. 06:50
+- ⚠️ [Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower - The National](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5) · 03.12. 06:41
+- ⚠️ [Drone attack on Nizhnekamsk: TANECO plant may have been hit - Прямий](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWF3X1ByTFFSQ0lZMTRJeW1sM3ZzMmpzRDRycFhTRUNLSW5VNE04bzZtX3lsUkF2SXFnY0R4M3h1TG05U0ZVR2RKN3JFbk4wenRzU2U0aGxNTVp1M01ocFNUclptaWFxUGNUQ255bWFWQU5pNWZpXy1zY1FDRmYtZzNwa0ZQeENpMEFsLXhtaDFEYnhwcWlXTFBJNmtfVXNOZ1hNWUM0VUItUVdMSFA2bFJRcw?oc=5) · 03.12. 06:35
 - [Daily_Brief: #Iran continues exporting oil products worth estimated $1 billion despite #US naval blockade - Addis Standard](https://news.google.com/rss/articles/CBMiUkFVX3lxTE92eGxwS2hWZmRTSDRBT0V1V3p4WkxfaU5fVHNUTm5pazA3T05Qa2NJQzdmYVJ2RGZFbkZ1WktIMVkzSjV1b3FvRS02SEoxR1ZrT3c?oc=5) · 03.12. 06:29
-- [Majnoon: Exxon talks target 1m b/d - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMibkFVX3lxTE90TFBEZUVXa01oVnJFTG1lSzRqTGV1d01QM0F1ajRQYkRCWHZtaEJIc3RZSTNwNTJDN2JMS3pXYmJXMnBNbjU2QVozUjFPNFpMcUV5MFQ3QWJTeHdtRXVrWjRuUEFxNUREVnZPSGt3?oc=5) · 03.12. 06:28
-- [The Geo-economic View: No easy exits - CommBank](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMm5yRjBYMXpWRjNMYl9CUG00UzJhWW5KRmo3YUtZQ296a3c0ZmZmOVVZWTN1SnloVVFuYVB1Q3EyanNkbXZJVnRtSi1DXzdKLUhhTnQ1eEVCXzZTa3BpX1pBZ2F3QUg0aGNqZV8yYlZRcTkzRGhlMk5vbjlydUZudjRvNmJMNzFVdWc5bWhMMEhLdjJ5VEhZaTBLRWRJVFpx?oc=5) · 03.12. 06:15
-- [China oil demand to peak in 2026-2030 at about 700 million tons, CNPC unit says - marketscreener.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0NGNE5PMFlDMTNaaXFLZ2tpeEJFd0xkMGRrUThSLUNUSG9waHFiSENqMV9rX0hlUHhhRnowc0lsX1RpMTU1TllyWHZIc1F3NjZNRlB1R2J4U1FjeV9EVDhpVFdOQThldmc5U1NjRTVUTXg4Rjc1eENSanROX0RMSTc0ejM1SWR3SHFINmVnRzBTM0pIcE1oMVdEUjFVeW1rWFp0QWxfdXU2TXBDU1VUR1JhSTZrdjV2eHNzV1FoX0lyNzcyQlJHVm9iWQ?oc=5) · 03.12. 06:11
 
 ## Zölle und Handel
 
+- [How a Scotch whisky dispute is clouding India's UK trade deal - The Economic Times](https://news.google.com/rss/articles/CBMiywJBVV95cUxNVGVQZ243dE1jVUhKbXJ5RzRIUVExUDJ3U2lrdk9FRGhXWnotSWpRWXhkLVdMbmxkbzJOcEIyZWVyNjFnUFByZkhHTjZDcXBtS2s4bXltRzkxMnBqbk5rZzItUi1ubnJxMEk4MS0yLUktN241WWFkSFpMUUtjc09McVowS0F5TjhTbDhNNFdFbGhVWXhUanpxUld4UHIxaE92UnRjTWRUeWpyYU90VWw1WUhPbkdNdWdRN1hPNEFxMjRFMXJFVkRpVHNnS1ltRlJjWU5tbGU5by0zUWlJMDdiekR6a0d0UG5UT2dqam9SOHBwNTVWQTFNM2lPckJIaktzdHhNdXpuWWd6ZnhVT2lqeUI4UkJGblFaQXZJX2ZUWDhac3hIbnRrUHlGQzdlclVMV2Z4c3hLOXJhYVhJc29sMXNPOGk2S3RWRXZB0gHQAkFVX3lxTFBZWmlJM1VFZl8xU3NBbVN0eGFrX2pSQUVNMUdtYVFoNWxmWThkY1RKeEFZY3djcmRWVFppNXJVVVlNQ0ZtVXFOVDk0Rk9UMU9zekV4dGNaeGR0bll6bm14R1NrZjNzMnVmYnk0d0pmOWVzcmoweXRwcEt4VEdGVlhwLVM1ZWdiY1FvQU9yQ0h0Y1FrR0tobmx4czlsVHVmdmdnakNUcF9LMV8tTGYzbVFmRmlaVnE1TmdOcVBiY3FoSEI0ZWc1UEswUFhTczZqb0JORjVtRHpyR2dhVENsRGF4bmZGNm5yWXlDdEJQOUgxRVJBNEN3VW0zZElJMkhoc2lMU0hoVU9Jb01CYzFDOVA1bDk3eDg5U0FzYTRRbm9rOGdEY29vYm9FZmd3Z3BXNF8wNlFpelNlSWVLVjVDbHhUSXhJdlhsR0EtcDdwUk1rdw?oc=5) · 03.12. 06:59
 - ⚠️ [lawrence wong us tariffs rebuttal challenges 20% levies - JournalArta](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPekZMSVRWUzAzd2IzdFNwR0IwNXZPQW1yZS1qZF9lR3RndVZrTWdCRXZrMEg1WTM0aFp3WEItVHd1NGs5Y3hER0liZDJoR2lUaUt0SnhJNnp6Q20xck80Ty1DSC1hWUxQemQ5WFFlOFRIMnlnZFdvbTZkbjlTSlQzNlFoU3VLb1ZySUlwak5OQThJMjBGOWI4bnVtTUlSTGtxWjhJZGpSdFI2cjRNYV9sbHptc1NZaGpk?oc=5) · 03.12. 04:50
 - ⚠️ [Octopus Energy Launches Fixed Tariffs for Prepayment Customers - Demokratis.co.id](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pYXRaY3dmYWthOGN4dnBXVDF6ZEJNZHNCUGdyMlVpYkwzUHVsZWEwWk9fNVNFRkRRTmhMWGRYNEtuVHdGVUtjVHVTVEh5QW5hRW1HMTRqLUxUZGRqc05GYm5nUGZ1QUNFbGNIYQ?oc=5) · 03.12. 03:49
 - ⚠️ [Steel Shares Slide in Brazil as Tariffs Reshape Trade - Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOTZWTDh2TjhLYURCdEFtNXRwaE9hV2FmVENXcm1aMFRyNGF1M0Y0ZFBNYnRUQ0RkLWpOelZqal9PUXBVU3ZCVWFwSEtZa2FPVEM4ME5IUkhiZlBtVFR0NUxiOWl3enFESGpUSVJFZ19jakhwNTR5b1pVMzduLUZwZnZwMnotQU5pS2I2eWxxdw?oc=5) · 03.12. 02:49
 - ⚠️ [Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzQxZU0wa3VYZTNxNDZoNGxxTVdzTmI3djlWODVKdzNLNjZwdU8zRThMQlQ2ZnFEVjdKM2lFWFZVLVQwUDEzS21xQUt3X3ZoLUtFS3ZwQzhNNDJyNTBpNDlENnE1ODh5SE1jcDM1VGIwRHBqaFZoY2JJbnowVmhGSnBoUjcyeUIxOGRKR203NGxyVVlna2djWUYxZ05McHVVQ3RRZWNoekRtamhibXdxZjZHZw?oc=5) · 03.12. 01:10
 - ⚠️ [U.S. proposes tariffs on 14 trading partners, including major farm export markets - Rural Radio Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGVGa1E2V1FlV25aazRxbFlPN0QyVUlJYW4xSEkzOFpaQlpQMmlhcE9YSzRkSy1VbzlYekVGMGlfMUZ0R0pzMjlibEROUjlndFphN0ltOHdRRjlKSkExSnp1YW9pYTRWSnFYdVduR3hmTEpKVDZZTjJpNEtvMVlGdWRFeGJBS2tPY0o4Tmc4SmhWTUY3QTIxN2R4RGxKTF9hVHktMkJITno4aUdvZHU5bXdR?oc=5) · 03.12. 00:40
-- ⚠️ [Mexico and US Near Trade Agreement to Reduce Tariffs - Puerto Vallarta News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWI2T0VWcGJTT0NEVjBCZFQxem9CZUNScW5VRGQtUlJYQ1lsMjhQaVVEaG81SnBQM2dsRGNobDd1TVNQaUdGdUxIRXJoVkhRdEg3TUJ1d20xVFl4bm9ZZ3lKWGFuNktWLU9TcmJ5SVdZanlYaHU5ZTJSQlVDZHBuM2ExNFJjX1lwWnVj?oc=5) · 02.12. 23:42
 
 ## Fed und Zinsen in den Nachrichten
 
