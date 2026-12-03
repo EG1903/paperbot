@@ -122,7 +122,7 @@
     "grenze": 0.2266,
     "ruhig": false
   },
-  "run_day": "2026-12-02",
+  "run_day": "2026-12-03",
   "swing_alt": {
     "vola-1x": {
       "start_wert": 50000.0,
@@ -222,22 +222,22 @@
     "nasdaq-3x": {
       "an": false,
       "sym": "IEF",
-      "datum": "2026-12-01"
+      "datum": "2026-12-02"
     },
     "sp500-ibs-3x": {
       "an": false,
       "sym": "CASH",
-      "datum": "2026-12-01"
+      "datum": "2026-12-02"
     },
     "sp500-wr-3x": {
       "an": false,
       "sym": "CASH",
-      "datum": "2026-12-01"
+      "datum": "2026-12-02"
     },
     "gold-2x": {
       "an": false,
       "sym": "CASH",
-      "datum": "2026-12-01"
+      "datum": "2026-12-02"
     }
   }
 }
