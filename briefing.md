@@ -1,4 +1,4 @@
-# Briefing 04.12.2026 15:31 Uhr (Berlin) · 09:31 Uhr (New York)
+# Briefing 04.12.2026 17:55 Uhr (Berlin) · 11:55 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -15,19 +15,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7372,25 | +0,3 % |
-| Nasdaq-100 (Future) | 27158,00 | +0,2 % |
-| DAX | 25974,30 | +2,1 % |
-| VIX (Angst-Index) | 19,69 | -10,3 % |
-| Gold | 3735,00 | +1,9 % |
-| Öl Brent | 87,86 | -8,2 % |
-| Öl WTI | 82,30 | -0,1 % |
-| US-Zins 10 Jahre (%) | 5,03 | +2,2 % |
-| US-Dollar-Index | 104,96 | +0,5 % |
-| Euro in Dollar | 1,08 | -1,0 % |
-| Bitcoin | 51760,40 | -13,1 % |
+| S&P 500 (Future) | 7329,00 | -0,3 % |
+| Nasdaq-100 (Future) | 27044,25 | -0,2 % |
+| DAX | 25917,05 | +1,9 % |
+| VIX (Angst-Index) | 20,31 | -7,5 % |
+| Gold | 3774,80 | +3,0 % |
+| Öl Brent | 91,78 | -4,1 % |
+| Öl WTI | 83,17 | +0,9 % |
+| US-Zins 10 Jahre (%) | 5,00 | +1,6 % |
+| US-Dollar-Index | 104,84 | +0,4 % |
+| Euro in Dollar | 1,08 | -0,8 % |
+| Bitcoin | 50690,24 | -14,9 % |
 
-Angst-Struktur: VIX 19.7 gegen 3-Monats-VIX 20.3 -> normal (ruhig).
+Angst-Struktur: VIX 20.3 gegen 3-Monats-VIX 21.6 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -43,12 +43,12 @@ Angst-Struktur: VIX 19.7 gegen 3-Monats-VIX 20.3 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0c1cGltSlUySlVYQnE3cFFmdkFGRU9HcjFORFdsMlpSVGtxbFZOQU9mTkdoZWRCcUJrYkVqQzNfTkZqeW8xN1VPSGZ3cDk2UWxZcFZXOW81cWpRaE15QnBlQWlfVTlPd2xNZTRNeFU4emxhb0pfTzFOTTZTMUFrb0k4dTNXOHB0bHJRTmltYUJDSkY4T21nMm1tbXJEMFhJdG93cUh0Sm4wMnAyTkFiNzByV2tzZ0N4LU5iMDdLbVJ3emFjNHlOYV9qUXVUSlZuc2Y0LXRjUDAyaWk2aHJROTFOZ0FZVHo3enNEUzZxMGdWZ2M3bnB0Ng?oc=5) · 04.12. 15:13
-- [Iran claims three oil tankers hit mines and explode in Strait of Hormuz - Munsif News 24x7](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR21feDhZX3Rxbks4UDRrNzQ2RHV4M1RjeEx0ZTd6bEdEemxtdjg1UE9aT0NCQ3c2SzNjOWFTOS15ZXNodkVlUE9TX210NGlmWm5sa1cyakhWa181Q0ZPOUZSNkItWW1ja2ZvaW1Gb09pYnBOa1NCT2hSbHZoRzJ1ZjQ0LUV4cWVLNlc2WmRSSGtqZDVTWTQ4dzQ3QVA?oc=5) · 04.12. 15:10
-- [Iran says three oil tankers explode after hitting mines in Strait of Hormuz - The Hawk](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmFtdzh5LTVtX2c0NF9DQzNkUFdxQ0x6UHFtNDNRQm80ZHBYbGNvYWVQR3lzajBBTkV5LWQzR0d3Nl83MENxYjRBNVIxQzFnLUlOcTJsbjB3R1RhcWp2SWQ3LW80R2ZCRlRIMjZjTWZNMmc0bm43TnpKLXlabk9WWVU0Q2kyWU11ejNobktmclp0Q3hYdUNDS3BEdmJGSUxiSUZkczlnRWJubURYc3VPNk9PZ3hRMERDeVNBT1ln?oc=5) · 04.12. 15:02
-- [Revolutionary Guards: three oil tankers struck naval mines in the Strait of Hormuz - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivgFBVV95cUxPREJqYVhsbFZnNjZCeDhsOE91WHRhMUN5VFdtVEhSNjBHOXc4SHZuTVBNUzZBWUdQUFc3RUlhNGowVmhPbkR1b3BiLVVtUVIxeUR4c0l6YkMzYnVhVkpqWl82akNJRGdGNE13RjNpSnpLRjdvdllSU3dwMUVYUW1ST1lQaEFuYlE1aTlxVFdSdzVvV0p0bnRIdlo5V1NaSFlKaVM4ZmNpQlZvUkVNXzZtd2ZlTW1pbHdIbUIyamh3?oc=5) · 04.12. 15:01
-- ⚠️ [France reveals EU plan to sanction gasoline and oil tankers to Russia - Laodong.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFBVdjJSM3VqN3RUOEVyYXRKNmlsSW1idTAzckktSmVZVFNsQUY0QVlWTll5a2ZMZzFSZlIwakRPMlJYeWVnOS1BYUFyZWhURTFMV1VYRHBzSWZSdkxvR2o4ajZaX1N5NF9wZncyeWRjRDNncEFpWjBVb1lFajlReTRIRWQ4UFY4cjN3Mm53elFpcFVxVWxvQmVZWnk0Wk1qVEV4bm5IaFJ0WXJNRWFv?oc=5) · 04.12. 15:00
-- [Germany taps its own air defense stocks for Ukraine. The same deal for Patriots needs a US signature - Euromaidan Press](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTFVamZxdnZjSUltZXdBeDM4TU5JaXBxM3FGZXFld1I2MjFhNktlYW02WjdzNkhRelFzVmhmUXVNSGJSZDFTWXVtQkc3ZFFRU3NTV2RmNnJ2RmlsdWxTYnRieWIzS3dVWTJFVVlLSTdWZEJRLXdNcWRxZ2s0QTlMLVExeW5OVE1DZ2VvMHg3eHl3ZzlsLXc3T2tQQ0ZDTjd4TXFXVVNmTk1LTFEtWVU0ZGI3MXZ3QURoNFFnYTZhODR0T2o2SDNJeWFsblp0MlZEcTZZdnB3?oc=5) · 04.12. 14:44
+- [Oil market set for significant surplus in 2027 as Middle East supply recovers: analysts - 联合早报](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFZqRDVVcEJaOE5sYVE5TGpSblZzZEJsVmZYV3AwRXNPeHRHb2JKWVRzRmo3Z1NOM2pIRjFQTFZvaGdSYl9fNVNtN3Y5Mk5BS0FzR3g1WkZUOWNLQlhQMG9XcUZhSDljLWpzVExkbUh3LWhmZHRhblo0OGtrYVhBc19yUk1JZU1lZDJadGM0eGhzWTl5Q2RZeDFxM1ZtZTFvNFR4UWRwbFlzV1JTb28zeXNDTUJwSnM?oc=5) · 04.12. 17:08
+- [OPEC Secretary-General: Absence of the Organization Would Make the Oil Market More Vulnerable to Volatility and Supply Disruptions » Iraqi News Agency - وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSE1iMlFTdGV5WmpVcmM0LTdaOU9XREhncm5PelhicVN0dnpHR1dFalNDTFl5dzhKbVExeU9rRVlOQ3FyUDUtSHpNTHRzUndHejZ1UWg1U1RSalFfSjBFb3JoNE8tX2NUbXdGZEgxdklnUnVubENRS29BV2VhaEw3dDA2LWJ5UmJ2UUlUSHowRWcyUE1XOUJpT2lfdGVaZlFKNTdzRV9MYnFxT2N1M2htWVVJV2RScm9QMW4tc1RITDhhT3RwYzVwMXlQYU9xalRzTWNsYXo1R0VQQndBVkl6Y0N4LTFFUTNqOXlZYzFfQnZGQzlDaTRSNUpn?oc=5) · 04.12. 17:02
+- [Israel stocks lower at close of trade; TA 35 down 0.05% - Investing.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3JNX29XbGx3ZmhVaTdDMFhwVW9IM3ZuaW9EcmxYTnBKVmtxU0w0R1dLNVpTZnhYYk4xd2hsVldtdnBsSmNxTXJ1a1NmYWFDMUxENlA0TlQwXzRSTEJRX3lXd0d3ZTlUY3Q3OEVMNjZUc0VrZmNHMXVKNXRoMWJYczEyTVM0aDBQQ19iZDF2U3FxRi1idjhpelRxV01TRkxPcm1uN2E3RzFvU2FHR1E?oc=5) · 04.12. 16:58
+- ⚠️ [Ukraine Says Russia Shut Nearly 20,000 Oil Wells Amid Strikes on Refineries and Tankers - Kyiv Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE40U0x3LXk2a1BOeTV4QnY5QVFVUVVZbl9JRnF0ZUNkeXVfSWVvUzJZTGluMnMzMGVYek5VRnF3Z0JISXA2aFlhU2dJaw?oc=5) · 04.12. 16:35
+- [Iran claims sea mines struck oil tankers in Strait of Hormuz - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WeTVkVzhfWmptUExPdWFIWE1sOWZGXzFCV2s5UmxWblVCNzVleE1CRkdWR3o1ZnBPbkVUMmh2NTEydjRHZTVTd0VEaXVSSmlpeWFSY1I3UWF6dE1CUzlR0gFcQVVfeXFMTTlzRE9JajB6V3dxNEdySFdjZzJNdllTYWNKRGx6SnVXMEJOR3l6VDFHT2NvbDRPUkZhblM0b2JOQ0ZESlhPeUJwV3ZjVVdrN25pX0VZZGpBZnNaWVE?oc=5) · 04.12. 16:30
+- ⚠️ [Due to Russian attacks, Ukraine risks accumulating record sunflower seed stocks - UA.NEWS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTBfTEg3Y2NDc0puQnkyTFVKbXZDbzVmZ0dZX3VTWXB4a0tTZC1yY0xYTzBaYzRqN1NtcVJUclRLSTU5VjN5NjY3dDRNQ05nemNIeHhsZ2tnZVhseG1nMmRJSU0ydFJVcncwMDAtT2ZlM1QtVUtjc3FfYVFyU19MR0pBdklFcGhWMVIwTzZPMzVBMlhWVW16V20wbm1QajdoLWh5cU9wQkJPUQ?oc=5) · 04.12. 16:08
 
 ## Zölle und Handel
 
@@ -61,24 +61,24 @@ Angst-Struktur: VIX 19.7 gegen 3-Monats-VIX 20.3 -> normal (ruhig).
 
 ## Fed und Zinsen in den Nachrichten
 
-- [Federal Reserve: Strong growth could fuel more rate hikes - Nordea - www.tmgm.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVM4ek54SGJNdE1XM29zc3dPZEx3cEJRRm5YQVF3bGpFZFRORjF1Y0ZSZHl4bXBHQmF5cFJrMThLUGJ0cEVMNk5YcThzLW05NTJocF9LVXB0WEdOa05JVS1NVUVQSTU5c2VFUjBqZGxYbHdRRWV6dXV3WVFNcnYtSEhDLXJvdFVPTFE0MWo5SXAzLVktSDBkTnBpcVZfc0xjWmdmdXE5Ui1mQ2Zudlk1RlJSWnhTblpISTJ2ckJ6aUFkN3hUZ1RmZUVFb2c?oc=5) · 04.12. 14:57
-- [Markets Maintain Bets on Fed Rate Hike Next Week After Nonfarm Data - www.tokenpost.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QWmJ3aEZnTjd4TlRRMEF0aVFSY19vemVVSzBadExDdDdma2ZIRE0yUW52YlpTNi1CR3VJRHZQVlpiT3N1MnRwSWUycEw2VVEyWV83UUlKQ3dOUQ?oc=5) · 04.12. 14:40
-- [Markets Price 87.5% Chance of December Fed Rate Hike Before November Nonfarm Payrolls - www.tokenpost.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53d3I1U25CbXdGRktkdm81WWluNE9tQTBHUDA0Qk16NU1hYW4wVG5kSll6TVcxTnI4Nkw4dHdXMkxmVlZsOElybkI5blBEd0pHS05PeEZURXdFQQ?oc=5) · 04.12. 14:25
-- [US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDFIOHNTbk90RlFpS0JGNlRLTEJHOU9nSHdrbGZjaTlrajdnenpHRm40WmxkX2pxOXhtcVEzS1d1VmdCUXNNWGxMU2M3WGtMT1VrVWNES3dWekcwbms0NExBWFg0RlBMRzBpaGV5V2xpNDNhVXhzYXZIODM5ckhpOGw2SWREeGwwNjJ4RnNvZnlCOUJHLWFzNnp6TmcxRFFYZG8tX3hrX1ZvN2V2dmIzUEJ3aWZjT2ZkY1I3cA?oc=5) · 04.12. 13:14
-- [Strong US labor market allows Fed to prioritize inflation control with rate hikes - Crypto Briefing](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21peDVQUE1zWEJRNXdlcEdfRWpQMWJ4SEJxVHVDaDlmeFNfdGpBV0REdUZpcmtEZWtn?oc=5) · 04.12. 11:52
-- [US dollar hits 21-month high as Fed rate hike bets and crypto turmoil lift demand - Business Upturn](https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUFTdDNLSHlibXJGamdpTDBYaDRuQXAzRms5YUh6LXdON2J6dHZLeUh4cUQwRzlDOVBVUmFOVHEyVm83aEVZVml5UDY5aEhvY1JVLWI5bFRnMjN5cHBpS3BOUXo4UlczNDhRMUpoODEtYlQxQTZUZzZyTm5BWEhVT0wwLWFvQkxENHQtOGdIM3gtZExONThKdmlmTWZnbFFxTzNmcEhHU29VRnpfaGp4TGJId2M5TEpXRWo5UGRoOXZlU19EWUdmTFh3?oc=5) · 04.12. 11:46
+- [Fed rate hike seen next week, with two on tap in 2027 - Reuters](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5) · 04.12. 17:08
+- [The Federal Reserve has a new problem brewing in the bond market - TheStreet](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTQ1NVdRbW13RWg5bklHT1Z1bUJaMGMyaVRXeVQ4SmszdnhlNEJKOUoyd005YV9XS0FsVlZpUDhrei1HV2ZONmFJeUI5ejJ6eUxiajdCN1pLZXdMVWpQMXYza0VndkZIR0c4NnVGbDFVYWJBdjJPNjdzSXZQeFdpU0VZWExzb2hnNnRvc2RVU1Jrb1FQY20zM2dn?oc=5) · 04.12. 16:47
+- [Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5) · 04.12. 16:36
+- [U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5) · 04.12. 16:13
+- [Japanese Yen gains on US jobs shock, but unchanged Fed rate hike bets could cap upside - www.tmgm.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZV9ETXRyT21jNU54YjlnWHVaWkJHb2tMMUlJZTcwRXBtaXRjaTBpdFpsTGp1YWlMVUlaYWFFc3FSZnp0S0Rrd0c4eWxtNFVkNzB0TW5tT2M2cXk1UG5zS3U0YVh5OVRaX2RMc0M2TXpvWlJmZjZpM0o0aklnMHJjaDcxRnQ0WnNRSEdadlJfck4zYVBwRWpPcVhjR1l5Ylpka3dMaU5TWHVINkd0ZjZIaWdwMEJqa0Y1RlN6QmJQbFdWZlA3bVJqNHZBTm5mdmxuNzBWTWUwN2paSWpyT0ZvM1NhSUxKQU1FVVE?oc=5) · 04.12. 15:56
+- [Strong growth could spur further Federal Reserve rate hikes: Nordea - www.tmgm.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQLVJ6bnV0R29FZEhhM2FIVHBUMGZkSWtpZE96bVFhNnJYWFBaaHFacWh0RkxoLWRJY2NWVjViYnJ4enVxdjdpOTliNmY2YzczNFAtOVBvNE95Rmh5Q2p4VTdsYjhVS3Rmcjl3NjloNjJuYXIwQjE3VXdZSDhWZVRfVkszSXdHNUZBSFZnU25SbUxSM2tGOHRVZ2FKZWdXUFFSVG9XNlBzZUx1QjZ3VGduSGxsNm1OOTBmN0VLdGFQQVFBcjBEVDQzZlB3?oc=5) · 04.12. 15:47
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
+- ⚠️ [Droht dem Bitcoin jetzt der Crash?](https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html) · 04.12. 15:57
 - [Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang](https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html) · 04.12. 15:27
 - ⚠️ [OECD warnt vor KI-Risiken für Weltwirtschaft](https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html) · 04.12. 14:46
 - [Marktbericht: Anthropic steigt in den Nasdaq 100 auf](https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html) · 04.12. 14:26
 - [Nord-Süd-"Stromautobahn" Ultranet geht in Betrieb](https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html) · 04.12. 12:34
-- [Facharzttermin in sieben Tagen - was ist geplant?](https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html) · 04.12. 11:53
 
 ## Was der Paperbot heute vorhat
 
-Konto: $89.881 (Papiergeld).
+Konto: $89.940 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
