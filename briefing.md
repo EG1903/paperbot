@@ -1,4 +1,4 @@
-# Briefing 04.12.2026 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
+# Briefing 04.12.2026 08:19 Uhr (Berlin) · 02:19 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -15,17 +15,17 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7323,75 | -0,4 % |
-| Nasdaq-100 (Future) | 26981,75 | -0,4 % |
+| S&P 500 (Future) | 7339,75 | -0,2 % |
+| Nasdaq-100 (Future) | 27062,25 | -0,1 % |
 | DAX | 25812,68 | +2,4 % |
 | VIX (Angst-Index) | 18,46 | -22,5 % |
-| Gold | 3672,20 | +0,2 % |
-| Öl Brent | 89,58 | -6,4 % |
-| Öl WTI | 83,78 | +1,7 % |
+| Gold | 3665,20 | -0,0 % |
+| Öl Brent | 89,89 | -6,0 % |
+| Öl WTI | 84,13 | +2,1 % |
 | US-Zins 10 Jahre (%) | 5,08 | +4,7 % |
-| US-Dollar-Index | 105,11 | +0,7 % |
-| Euro in Dollar | 1,08 | -1,1 % |
-| Bitcoin | 51445,52 | -13,6 % |
+| US-Dollar-Index | 105,16 | +0,7 % |
+| Euro in Dollar | 1,08 | -1,2 % |
+| Bitcoin | 51167,14 | -14,1 % |
 
 Angst-Struktur: VIX 18.5 gegen 3-Monats-VIX 20.3 -> normal (ruhig).
 
@@ -44,21 +44,21 @@ Angst-Struktur: VIX 18.5 gegen 3-Monats-VIX 20.3 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- ⚠️ [The Iran war is squeezing the Gulf’s plans for life after oil - Asociación Almendrón](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaV9BZjhyUU9Xdms1RlAtZHU1cnM2MjZYa2RfWFFJMlcxT3d1Q1dkdzBPTEo0eFAtT2dhZEdpS3N4VFZYZXI0aVJjRV83QkhpNm5lU042OFJwTVJMN1F3cUJMa05sZjVNa1g0aE8xVWRhdHJGOEFlVmZycEdZREtneEJBTWFIbHM4Ty1nMzdOX0oyU3dmQVFxWkJjcw?oc=5) · 04.12. 06:00
-- [Sustainability in oil and gas Middle East: HSE and people - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVlwVmR0bGtjZkUyMXNGOE9YUVdodHV1c3BqQzIyQzg1UV9VYU9OMG12X0V0QjA2dXNuS25TLVpuUlRXcWtYZ1pHSUVXS21aNVFIbGVLWVpVZ0huT1ZCN0Yyam1xZGhlRkFLRndwcS05a2xnZXlNMHFVbldEcTZiTFZWYw?oc=5) · 04.12. 06:00
-- [China's policy-driven rally fades; gains in cybersecurity stocks limit losses - marketscreener.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmxycHZ3TmxSTTZHV0wwdFl2ZDBvWWNIcmUwQnd3ZWdleDV1cnR2bWk4SlNnQ21SRzMzeDJIbXJla0NsTXRnYTlXWHVSdkhGRWZWODY5YWRtSHJmeHRMV3dxM3RRNWREQUM1MVpENldESm5EZHVFY1VoN3NsZVdwYy1RUVpxZlJqNE5FV29sS3NsS1dNbFM4RXVCaUQtNExJeXpJWTA0aFBLZWVJdXh2bXRNRC1HbmpzVHdhVnZOUXIwWk9IN2JmYw?oc=5) · 04.12. 05:55
-- [OpenAI Revenue Growth Stalls Abruptly; Taiwan Stocks Plunge Over 800 Points Intraday as AI Supply Chain Selloff Spreads - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYzZEeHdsYU1qdHF2d3VPZHBCWHJ1SlJHckJXTWw4ZVg4Q29Fd2czLUE2SGJ2bjNrdFd0eWxwMDVXckRuck4zVDQ2N1hoNWs3S3JTcnJfc0tUT0lhWkxpR1VkNDdsbW1IZEtQTXpSX2JIc25iS2c?oc=5) · 04.12. 05:55
-- [Oil extends decline as rising US supply offsets Middle East disruptions - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5) · 04.12. 05:43
-- ⚠️ [Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower - The National](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5) · 04.12. 05:42
+- [Soybeans Price China FOB, 4 Dec 2026: EUR 0.93/kg FOB - CMB News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFhOSDFmS0EtV3g1X0lMN1FRemk4aGNNRmJfcGNiQUlNVEdyR3M3RnZYbjFnNXh2LXpFVEUzaDI3TWYxLUtJOHJKUWxGY09QYlpnNE9IX3VxaF93enRjai1PSzVBeDJ3eTBTM2JNWXFBcE9MdHdOQnZJN0dhMlpBbTJzeldIR2pqVzkwc3lTdkJnYTU2NkdzeW55eVRNNnM?oc=5) · 04.12. 08:03
+- [Forecasters See $66 to $88 Oil in 2027. China Looks Like a Dip Buyer, Not the Demand Swing - Energy News Beat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVURlMXZPLWktQUdIMklfbElqNnlDOFZRU0w2ZU1tRnBSQ0RpbDJHZkx4ZUh1WGtZS0JwUkJfcGRVSUtIdmtISUU2dUItVzhPNlg0SUdJWFJzV0dDcVh0ZDlGMC1IQkFVbVM2SjZjNVE1YWZGc0FQdDFRSDdURGxSaDRCR1BUdkVURTluVUpOTEhMazZaaThJV0FINzBGY1NmV1pqaTVXU3RrRUZ5V2wzSVBjY0JtOVNvbGdHYVNaV3Y?oc=5) · 04.12. 07:33
+- [Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb - Bloomberg.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3pVMHd2dVdXRUxUMjU0SlRwSUdoU2NLRkNkc2F1bVU3SW16QldubHZCWEwzamh1Q0FsR0NhWXRQU2FRb2ZncnI2VnR5NWRYR0tOa2Y3QU9TcU42bVZOMERldk9SS3VFU0xNRnVpMmNkYW5PMWdrZVAzc2dsSzYxUmFiek9waUJGTk9aOEZIWTBTSy1ibzF6cXRjLWhJYy04M1hvQXpndFFOeG5PdHFv?oc=5) · 04.12. 07:21
+- [Taiwan stocks lower at close of trade; Taiwan Weighted down 2.61% - Investing.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN08yLUVtYzlfYVQxLXJzbGR3RVhGZEtpWTdsQ0VjWUpwN0c2a1lrcTVyb1AxVmFCRnFvaHRCMXFxaFhwV0pUOFVpeE1ZTVFhcURmYVJGbXRMaEFHdmZZUWx5LWRlcjZIdUxaY3BIYlpad1pXcjA1S0dnV0QtSFQtT19sY1lsTTEybEhPSnpoNDNBenpqUFNucnBMWFIwa0NXOTlLQm1laDFDdHlCYnJKNmFzNzJ1aXVhejNz?oc=5) · 04.12. 07:14
+- ⚠️ [Iran courts its neighbours as it seeks relief from the US blockade and sanctions - The Straits Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzNvU2FWTjZQMGNmQXExRnlicF9uSV9zazZabjRQQnRvWC1LRnRubmZEbG1qWFRHeXFCQWNmOFFxbnN0M3dwamZaTEZ6RGhNV2p3bFFQQzhvdGFGcmNuZzdPdThvcHpwS1lmdUltYkdfd3hDZm9TWVBIWUxCUkMyWExESDhuVEdMRlFjRTJBMDJKWVZENFVmQXRMdExWbmJfeEtrMF9BT3dOWUk1MGQ2RW1HS2Uydw?oc=5) · 04.12. 07:10
+- [INPEX agrees to expand ADNOC crude oil offtake from 2027 - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMidEFVX3lxTE1xYW96TVB6QkxNcFRxLUdDLURCaTdQbGYzNmpaX21IWVpWamhhVVVZeVViOUc1TGdtdDM5cFpWTHR5SmtZbDBrYnRrZWRQeTBDU1RjcjdpWl9tR3EtTGJiOXVuM045TTFfUHZCMHlvN3dkbmVu?oc=5) · 04.12. 07:02
 
 ## Zölle und Handel
 
+- [India, others flag low-cost Chinese inputs routed via 3rd countries: Greer - Business Standard](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOE52aEtpZTdmVE8zUnlOcDMxM1hGbktVaHBjdnAwdEg3bmRyY3ZHYnQzelk4U0tIT1JkRy1EbVFvTzZfV2pJSFBRUVZkOWJXbkJmMGp3ZHFnbGxfUV9IYUNoNWNZTkJSMFhaWGdUZ3Naa0t5WHdWQjVLZUdiTy1wNWQ4WWhxR0gybFJ3eU5aSGZaTXU1bVhLTUFBa0k4Y1hmeDZrU2FLT2VZOWJCeHpWa016WTAzdFZ1MzY5SHQ0TXVUWVhtM1FQWEtFdEtVZGJja1lwWHRn0gHbAUFVX3lxTE90cUNMbGdJNFM2VEJ3VEN2enVWZWFUdWs5R2lzcGZMeWQ1QWZHRUpDbWltN0N1UDM2NjNHYUg0dENTQTdpckt5Z2k1SkN3RnM5dFIyb0dEcUhLWExfN0xYMU9JRlF6UHBVdWtCSEJOQVA2X2JpczBlVkdIQnI4X01ha3JMSFJSd294MVN0MDRUbEJJd2k5YlRXandfUS1rNzVFb3ZOYVRJNTIxeDNqWEpZUGt0UG9BTndzZlZ3MWFwQnVObVNlLWMyYjYwOEg1UWhFUG9UMnpubXQ2TQ?oc=5) · 04.12. 07:52
+- ⚠️ [High tariffs cost Sri Lanka $10 billion in untapped annual exports, IMF says - Hiru News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQlplUVc1SWtSV2NkQlRYUUtaenh2cGJIUTNTczJsYW9iYWJtUGF6b19la1pjS1B1Y2VhRDdSNktMWmpUOW9KcGE3eFlQZEpjTm0xTXZ1cndKbVVDSlhudS1hbHBsYlZrcllfaU50aGhpM2xPS0FIQ1U4eElwX1JHSC1jWnUxVlpWRS1CM3dGVkttempmQkNYQXVpVzZMdV9GRDc4MUNxQQ?oc=5) · 04.12. 05:50
+- ⚠️ [Trump’s tariffs and the shrinking space for economic development - Social News XYZ](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFg1d0ViU3dveC13TFp1ZDBBb1I3V3drdUhBdl9mbkZkTjQ1Z1RjYmZtVmdkTGtIcVllN2tod0ttT1h1cFpfUmFlZk1hbUhrbkp6NGFpSDdPd2M1cmlHVDBmUzVtUmtlZUpQbFZEM3R5M19jYXlyN25lQjlYbkYzenpqT1JJQ0NCTEM3cWVDdzkxeExxTkRhX1lSVk51N2M1d3p5VNIBpAFBVV95cUxPbFg1d0ViU3dveC13TFp1ZDBBb1I3V3drdUhBdl9mbkZkTjQ1Z1RjYmZtVmdkTGtIcVllN2tod0ttT1h1cFpfUmFlZk1hbUhrbkp6NGFpSDdPd2M1cmlHVDBmUzVtUmtlZUpQbFZEM3R5M19jYXlyN25lQjlYbkYzenpqT1JJQ0NCTEM3cWVDdzkxeExxTkRhX1lSVk51N2M1d3p5VA?oc=5) · 04.12. 04:29
+- ⚠️ [Importers Sue to Reclaim $31B in Short‑Term Tariffs - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUVJMUVjQmhxQ1ZHb1VGRzl4SVVvVWRrcG1oX3NWMzF1d0RWRGJxZnVKU293TXJDMjJHeDFpMlZ5djR0aElpZFV2U09qTjllb2xpM3BPSDVvTzQ1eGRFLXhLekRYbWdiV1ZCUW54V2hDa3A2UEwySks1bFdzRXBpaWp1aUJBaDFsbmo4MjFxckNlZw?oc=5) · 04.12. 03:12
 - ⚠️ [Finance and Health Ministries Again Criticize Israeli Economy Minister Over Canadian Cannabis Tariffs - StratCann](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOUo5ODBJbDJlWTFrYjA3STMzQU01dTB5OXdTZi1NaTUxMHUyUlQ3RFNOX05TajRab1dxUVozSFVkd3dSRk03UTFvMk9PU2F1ZXF4blBkdGRhQ0FZZjZ0aWJYOUFzRndmN0wtWFluckpMdjR1Qmo5Q0R3WVBZTjRHODViSlFqMl9XTnROdUhzckNjNDdRWEtUYWxpUTNjXzU3akNUcGt2bnZQWWZoMkQ3OTB1UEtVaWY5OTFJTV9RU0JPYWE1T04wMQ?oc=5) · 04.12. 02:07
-- ⚠️ [Trump's tariffs and the shrinking space for economic development - India Tribune - Chicago](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR05LNlhXSUxCWjNUbG5wV2YzeDhsaFoxYlp5VW1ITDFWaEd0RHZsZFlTTHRjek1nOTQxZUVNTHkwWFVxWWdHeVJNQXlCcWNLc1B0c2hJeVo3RDlsZ3Z0M3JEb012QUtiSHROLUpXX1pmX2hIVXlhQnlDYmJ0QXlVaXgtT0l5LWRwUW5SRkZDelpyS2VTQ3R3?oc=5) · 03.12. 23:10
-- ⚠️ [FG to review automotive tariffs, boost local assembly - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMiggFBVV95cUxQSjBCNzh4Sy1ma0Ruc19kTUd5ZHJBS1VSQUJSbV9PU2FJVHkwaXJBRXJiNmVEVG5JX1hLSHFtOU5vTk9BN0loemhFeXQ5QnptbDlxNGlVWWxFRS1ab3I4bFdqVEJ3czY3SUFJVF9WQ2xVUnRPS3hJQ0NmWEREdGthTGFR?oc=5) · 03.12. 22:53
-- ⚠️ [BRP Earnings: Although Demand Holds Firm, Tariffs and Rising Costs Set to Cap Full-Year Marks - Morningstar](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGF0QVZqWkVCcnRIMUZYbDZlYmhNRlZRRlY0UFFEajZtRlVnQ3lablYyS0NiWnJYS2NfaWdfUENqaG9NbUYzbl8xeklyQXpQLWwzZmFUOTd0VXNSaTRuZ3MzZEZyTUMyWWM3am9Ha0ZraW1NeTFIVkpfR012ZUt5RlZ0YWNjdE1reThfWUx0T0lhYmZ5NGFCaE82MkttWXJHaFBJUW9JT1JFUFlpUWNLNU9mRVE3Q0JDMEttb2hUd1dwZWFmMWtz?oc=5) · 03.12. 21:39
-- ⚠️ [Stanpac Relocation US Tariffs Impact - JournalArta](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbG1ROHM0aERydGlsQVk3WU9YTDJCdkVmU0ctSkVXT09hbkhadkVqbWt0RWM5Qy1ZR0NDbmJxczl4UmtQY0dsdnJ2SUFPQ3N5TWF4UE01QUZXNUpNZkNOek50YjJoRlFXSzY3VEFGR19EYk5sQjlPUE9xTXFyR0kydEN6dHZCZzNqazFrNkU4b2hobGJRdUhfb1BBLW9MVndDXzFVbC1HYlR1cEl6ei1Bb0Z3?oc=5) · 03.12. 21:11
-- ⚠️ [BRP Q3 Revenue Rises; Margins Hit by U.S. Tariffs - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFJhX3MyblJ3eFhaeHJIMUx6N3g5VklmYm5ybEtPMkExVHRFVWV1UlYzU1NGNTFCQTNqakxwZEV3bjJEYTctOHItQ29WNFRubWxta1ljZ21uYU9HODJpMkk4MlBaTEZxcGNDLV8tLXF2akQyNEhTa3d6Nm9IYkMtVTJuRmdYcllaN3ljRlVtajhnZw?oc=5) · 03.12. 19:54
+- ⚠️ [US companies sue for US$31bil in tariff refunds - NST Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0VNNXlWNUsyLUNsMV9KaHdrR0Z1MzZnZ1hkWFV6V3dFdjFVbWdyOG9mUVRFeHg4b2NsWTlDMGd1MUZTV29fVnYxT3NxV2pyZWFEOVhfOUFGYWlSSm5ORDM4MjMxZjZ0QWh3eUlPQUFOXzVhb1B2b1l1bmdxLUxLUXJxeXM0SVVBT3pvalktVnNOekVxSDhqU1lYWdIBoAFBVV95cUxNa3U1NkJrTFhwWEZJYmxxVkwyRFZvRkoxdERGVVJUX1pwem5KOXNRMERqckk0WFlNaEFkdGRHMXd1aDE3dGk1dUdWX0hXNVFvSXFNTk1SM2tIUTF0UGRHQ1FjRXUzTmpZZ1VHbVpzaGNXOXF3dnpVd2RRSE0xT0Rpa1pHVDB5TG5WWUtHUVBvY1JuNWlEV1p3YVpGc0NUdWpZ?oc=5) · 04.12. 01:33
 
 ## Fed und Zinsen in den Nachrichten
 
@@ -71,11 +71,11 @@ Angst-Struktur: VIX 18.5 gegen 3-Monats-VIX 20.3 -> normal (ruhig).
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
+- ⚠️ [Marktbericht: Anleger warten auf US-Jobdaten](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html) · 04.12. 07:29
 - ⚠️ [Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten](https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html) · 04.12. 06:23
 - [Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein](https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html) · 03.12. 21:10
 - [Wirtschaft vor acht vom 03.12.2026](https://www.tagesschau.de/video/video-1694764.html) · 03.12. 20:04
 - [Marktbericht: DAX-Erholung gerät ins Stocken](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html) · 03.12. 18:19
-- [Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch](https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html) · 03.12. 17:41
 
 ## Was der Paperbot heute vorhat
 
