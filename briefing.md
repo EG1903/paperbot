@@ -1,4 +1,4 @@
-# Briefing 07.12.2026 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
+# Briefing 07.12.2026 15:15 Uhr (Berlin) · 09:15 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -14,19 +14,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7272,25 | -1,9 % |
-| Nasdaq-100 (Future) | 26718,25 | -2,5 % |
-| DAX | 25917,05 | +1,9 % |
-| VIX (Angst-Index) | 21,67 | -1,3 % |
-| Gold | 3784,30 | +2,8 % |
-| Öl Brent | 92,89 | -2,6 % |
-| Öl WTI | 84,26 | -3,1 % |
-| US-Zins 10 Jahre (%) | 5,02 | +2,0 % |
-| US-Dollar-Index | 105,00 | +0,2 % |
-| Euro in Dollar | 1,08 | -0,5 % |
-| Bitcoin | 47808,62 | -9,4 % |
+| S&P 500 (Future) | 7272,50 | -1,9 % |
+| Nasdaq-100 (Future) | 26633,50 | -2,9 % |
+| DAX | 25804,27 | +1,7 % |
+| VIX (Angst-Index) | 22,88 | +18,8 % |
+| Gold | 3779,90 | +2,7 % |
+| Öl Brent | 92,28 | -3,2 % |
+| Öl WTI | 83,35 | -4,2 % |
+| US-Zins 10 Jahre (%) | 5,01 | -0,9 % |
+| US-Dollar-Index | 104,70 | -0,1 % |
+| Euro in Dollar | 1,09 | -0,1 % |
+| Bitcoin | 46614,88 | -11,6 % |
 
-Angst-Struktur: VIX 21.7 gegen 3-Monats-VIX 22.5 -> normal (ruhig).
+Angst-Struktur: VIX 22.9 gegen 3-Monats-VIX 22.5 -> **angespannt** (kurzfristige Angst höher als langfristige).
 
 ## Fed: Mitteilungen und Reden
 
@@ -35,45 +35,45 @@ Angst-Struktur: VIX 21.7 gegen 3-Monats-VIX 22.5 -> normal (ruhig).
 ## Weißes Haus (Präsident)
 
 - [Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows](https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/) · 07.12. 00:41
-- [President Trump Delivers Historic Investment in American Technological Dominance](https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/) · 06.12. 02:55
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGdmdmh4UENYMzhBdjFOOFg5WWUxNzd3ZzRVV2hFV1J4SE51MVlEY01UZ21TZ25WdU5hRk5xNkRkaGJUUTliZWJpaGZFWHFxaHM3WE1VdHdVTjF3NUVaaEd0aUF1YVlWNFZlZVJ5T01fd3pvUTdxRzJtRC05QkpSWTFVcGxhR1ZHOXl2Q0o3ZnVkMnViMXZsQl9KYzFVbmtyeWRveDZGd1lBRkl0LVRNb2JLVGRmc0owU0VIQ3VjNA?oc=5) · 07.12. 06:55
-- [Taiwan Stock Market Plunge Drags Down Taiwan Dollar, Which Breaks Below 33 Against US Dollar Intraday and Closes Morning Session at 32.992 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBvbm1Fb3lWekE2c3M0a1VFZmpaMUxGcnU3bTRoQm5KUXlnX2xtY2N1ZlA4OW1GampIWHRDbE9OVjJDaEhQSThKSHBKbEpHT215VXhyU2ZNaGw2MnFSeHdmT051Z2pEU0xVa191WEVCbFR6dkJnM3c?oc=5) · 07.12. 06:55
-- ⚠️ [Oil rises over $1 a barrel on supply concerns, tanker attacks - ET EnergyWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmZRcGlNQTlySVBGdTM5cGZtNWdTa0ZFLVlvYzRzeU9XWm1WVFN2VzhPS3p0VnE3eEFsNXBYdWxLU3AyWlRRaEZXTDhYUFV0UUJjLVVHOTR1SmNUTmcxN3ZBdVRNUldFMzFINWxQUEZERnZRNEkyelhXa0N3MUVUUmk4YVl0TDVMOU8xVUsyTXJaVjdva09pNFpxUXk0Vjd4X2FUUXlYOE92Z2oyZlRpNzJPNjdKYVFPS2x6VzB2S1k5M3YxLWs0NUZR0gHPAUFVX3lxTE5kTzBaS0VUWUpaU08zX0ZLNzB1YUZabFdtZ0IxdUhBb1E4dE5haXU1R3ZMV0VxeTlzWWdBaG5MTEFIQl93aDFhamh1aWlBZDVCNTNiU0dGb0wybk5Pa29uMzlCbFBvb2dzYkVLZ2tQUjBKNU1BZld5a25JTDdNRDdUTnkzXy04Wm5mTXpDbV9DeGxtN0l5OHpDVzAtLW9DSlRMbTM0M3JLUXFlNTZuM2lWVzlBLUR1NTItdTBQNzJJRmIwaE5raHQ4YTYwVzA5aw?oc=5) · 07.12. 06:54
-- [Oil trades at $93 amid Middle East tensions - Mettis Global](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wMlVmZ29YNFppX3BjSGxHMERWU1pyR2RDdHhlTHVMY3ZpbENLbUpBaU1jakVndXozVGNfUkd4aEVvcTVBU0dpWEgtTHUxNnVnYm5Ja3E5NnQ1THpxQzVndGJYbE5IZXpPZXdEMElHYUJicGNiSkdmRlE2aEFtcm8?oc=5) · 07.12. 06:34
-- [Petronas takes 30% of Equinor’s Bay du Nord oil project, alongside Shell’s 30% - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0VVBibTZpR1BJVlNOWDA1VXVPbVdjRFBUa1l4blFwcS13X0dHMk5JMlVWanpMZ1drc1BWaXlubDQ0U0FYQXdNdmoxNmJJNnhjdVZVZ3A4XzRJNGVFQlFQYVRGN0VrNDdxalFwaW5rc0s5Z0RqVUE?oc=5) · 07.12. 06:17
-- [3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxPS0pIMERaY1FTcFpXdmw1YUxnaGdrQnFDT2FNMEZoRDJXMTJpcE5qNXIxV0FRVXlOT2t6cGJ1NEQwd0ZYaThncUxnWkpkYXdnNGxNb01udEcwYmNKTzNLY25zNmNCOE9IMXJyRmd0U1lxb3c2WHBjdkVLdElZS0lKbHhlMUxYYURoSkh2WFozRTVhOTdGNHVta3VLbXMyZw?oc=5) · 07.12. 06:17
+- [Middle East latest: Iran's Foreign Minister to visit Iraq this week - The National](https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5) · 07.12. 15:09
+- [How Gulf oil reaches buyers while Iranian tankers sit idle - Tomorrow's Affairs](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUZaa0w2X1oxNnp4QmxMUjNFR0ltcjF2NXdKZmVCNUJZc0RUNnh5cWoyeWVjWWVOUzVpRnJocWxPTmVJNHE5R3RHMDVaaW0zT180aHQwRWxNdzBWdU5kNXBTQkxwR3BLTjVLdjZrYzVqSFc4cFVybWhKY2FWcngwdUEtV1NYelVsdU11RTltMGs?oc=5) · 07.12. 13:57
+- ⚠️ [Middle East conflict: Oil rises almost 2% on supply concerns and tanker attacks - The Star](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUFhkZjY2WHFJeDd1cTVrWjctczE0aVNraEhRTE85aFdVUmpDOTUza0NnRWp6NDhqUVZTYTNQMHp6QXNJc01wRWs0b1NvLU1FWmUzaWpOQUV1WktWaS1SV1JpdVQ3QnlxMEFGU1F1U2RIT1d0cmIyU255NzRVU0kxMDR3Vm5VMjZjVjBWRDRJUmJTd2pDdFpQWG91WU5TSy0zVXJ1TlZDME8td1F5a296WWJRNEZybUJaMnRUejk4RkhCaWtPNGxTWjU1bVI5OVRwTE1tcnpjMA?oc=5) · 07.12. 13:55
+- [Stocks fall before Nvidia earnings, Fed meeting - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5) · 07.12. 13:51
+- ⚠️ [Iran Attacks on Ship-Transfer Hub Are a New Hurdle for Oil Flows - Bloomberg.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeldqNE8zWlNwa2ZhbW96Yi14b24xU0xXZUtQbGdfaGN0OHgzZmhBLWxtRVhUWEk3S3loQncycWdSaFFBelF0TS1WVHVOX0JDQWhLdTdPQ1lGazBkdHZ1SFpMdlhrZTVlV3k2QkFUaTJvSzdfUmFKQ3VzYzlqUExOZnl0REdLbFNyX3dTXzlZZzJQMlFETHVxM1BfaGNMeDNnTzFCeWxRLXMxUUw1a055RVNWN2tYcWhHQmpDQVNsZlJlSG1uZ09zN0ZR?oc=5) · 07.12. 13:46
+- [Oil Prices Up Over 1% On Geopolitical Tensions, Supply Concerns - Forbes Middle East](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0pOd256UFFZME9jbk1wZ1J1TjA3WGZHcThmSE1tWVEyLXpLdFViakRTVjh0eVBQbU9HdXhfRGZ3bkdvREJWZ3ZoMGVkVkxnRWJCUnNQajZkcmcyUURRTnMtbHNRTmdBT3U3T1dRWTFWWk13QnMxOEkxcFZQT0FaWWliZFZXVGhYbkE?oc=5) · 07.12. 13:46
 
 ## Zölle und Handel
 
-- [€3 levy has halved inflow of parcels from outside the EU - eKathimerini.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2RSU0xZbHRqNEtmTWRwLXBfcmpNU2UxZG1BNW1LWHF3M2RIODJpUERFR0p3aGhfeFQ4ZnNjdE9LekJxamIzMS1HOHFEWERUT0xNNzZvS1VuendER1U0Y2NSdkNIT2kyakNkUkd4bWg5bnR5TFdHZmhEbVZld3V5ZDRLN3ZsY0xwSVJWeHkxZWd2M1F5a2traHdXYjFBZ21LNTE2Mw?oc=5) · 07.12. 07:00
-- ⚠️ [CAPITAL IDEAS: Do new tariffs threaten a growing economy - The Berkshire Edge](https://news.google.com/rss/articles/CBMijgFBVV95cUxQR1hIM1VVOEVMenF5VU9EOE5VZXhicXNSeXQ3RjBpbTctR0RrYUxNOVhhMFdFeHprdXlRbmxSSEFteG51VjJtc3htN1BEVXMxdl9KYXd0N29GZUdfc3ExVUNNNGR0V1MtZ2Rwc2JrYmdhM2JJNXNyb0FDZjRtVTE1NjQ4TjBkVml5X1lFYjFB?oc=5) · 07.12. 06:05
-- [INTERVIEW | ‘India should take time to negotiate balanced trade deal with US’: FICCI president Vijay Sankar - The New Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdHpTSF9QMUFXUDY5RXI0dUhYZjZSRFhGYUZVTHdnNHQyUE5qQVBINy1zZDVLeGZNYXpDV0RoY2dMYjVodnozRzdrcnM0d2xoN1F2MVhwSGNBOXVDQmxGMlNrcTdzSG9idE9EdUJyT1h6ZEIyMXpKUC02Q3RpYVZCV0EyWjJmSnZ3bmZTbG9hZ2YyOG5xelZuSHkxZXcwbm5vbmtMTF96QWQ3U0hHZ3lDS3ZyY09jNk1MMVlXMG5JYkxLQlpXR21lZm5FdzZiSXhTWGR6QmNXRzBQZXJtOGludTd6VnlHeHNFUG8zZdIB-gFBVV95cUxPbXZITktJZXhyZXllS29YNFJ5UGwycmdNQ2FXbFV1ajl2bENhR1U2aTVsZnBsWXZaaGtnVE1rUXM4aDhvdDY4dngyOGVNUEJhOVV6WDd0U3pwendpaGo1TGdKWUFxN3d2WDVKTFRackVZakFwLWgzLUtGLVNlQzUyZVBqblg1bWNLU3lqTFdjSWVsQ2YxSXBsbk80a2NuYWV4bDhhQXFGSlNiZDVtQ0JkaWk5bk43WUNMcTc0UUpnRDgzNE5XWGlOMmU0T0tRZjdhNjVnVzRMaTRKejlwdTdjb1B5ZHVzU0dJTFd4MHB1MzJaSk1qTnM5ZjVB?oc=5) · 07.12. 05:20
-- [M-Pesa vs Airtel Money: Comparing New Send Money and Withdrawal Fees - Tuko News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXJ3QTBVTHNvLUJpU1VVT2I0OHBJQURPQTFPT3BrTlJqbnRXMF9OZTlicFNaaW9OOXhfUlFYNjRaTnVaYnB6cWwzWHVKdTNUdzVTY0hLVXIwNDNQNVhSdUgwUVY2U2ZPekdVeURoYXdDNjZfZU8zdlc2MnpTTmpLaUFucG5zZWh2Y2lQYkI3V3ZwdGVoYTBNdmpXVEVlT3ZxVnNKcnJ0dGtUVU9BSUM0?oc=5) · 07.12. 05:15
-- [UK-India FTA could deepen manufacturing ties and open markets for Indian brands - Storyboard18](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHJCUFhZTWhUSWdCR0s2azA0Y0NGeEVFR3VpQ1g1SFdkdDNGWklabkZhQjVoVWl2U3ROSzBXektibDhFb29EYnFDN0RSZG1PMmtoWWVhOE1lQjZrb0Z4S2pNVXZnSWh3Q0dUV2ZpMW1mZE5PR3pGTXZ2czlycGl1Qkp3aWlOd0VCS3JCcTU4anNia1BEWGVpdktzcEdadXl0ZWVWWlRDdVZGdmJzUjdUQ2w5NEgwYjFqemprZDYzb19OSWZVV0NR0gHHAUFVX3lxTE9kckJQWFlNaFRJZ0JHSzZrMDRjQ0Z4RUVHdWlDWDVIV2R0M0ZaSVpuRmFCNWhVaXZTdE5LMFd6S2JsOEVvb0RicUM3RFJkbU8ya2hZZWE4TWVCNmtvRnhLak1VdmdJaHdDR1RXZmkxbWZkTk9HekZNdnZzOXJwaXVCSndpaU53RUJLckJxNThqc2JrUERYZWl2S3NwR1p1eXRlZVZaVEN1VkZ2YnNSN1RDbDk0SDBiMWp6amtkNjNvX05JZlVXQ1E?oc=5) · 07.12. 04:30
-- [Stability on paper, but struggle on the ground - The News Pakistan](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRzNrR3NsYm5MNXMwNkhaNWtmNUZwcXh0bWJBcU9vVGxDajFZUk15V0dha0M5bWdqNkQyX1VKSEVkeWNRYVM0bEF1M04yd2ZhZ29Qc0FHa29aZWpIVzAtb0REWlNKT0NlTFBkR3JqNUJDeWZZU0V6dktHUVFUNzFCR1hCSVdGTHR2RVJ3LW9LTERtQk1kY194NzdzTjFsWVpO?oc=5) · 07.12. 04:23
+- [Nio expects affordable models to drive Europe comeback after sales stall - Automotive News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjFVb3o3a1RQa3o1SWhVbXZxdWlBTEVFUWlzSzZvd3pBclI5YmRsd1dPbTRTOXlGSGhXbDVIbW5Mb2lOQVpEV2F3VjBuS2VHTmJpbldndFFrbFl0T0lkSXlWX3lDQzIteE1ZQVJaUXNDbkRmdG81OGNKU1VzdnF1dnMxZ3FRdEtFN2JROGxwTVI?oc=5) · 07.12. 14:57
+- ⚠️ [Japan Manufacturers Most Cite Tariffs as Economic Security Risk - jiji press](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VNVF2czFMYU41aTl2NTl0ejlNS1NyMVRVU0Y5MEdacEVTbUR2YTYzWlNwR0w2SUw3Zk9sTFJMSDY5SjNweGlLUUQtdDJRMEpOVjRNeHY5ZW5yNy1oLWIxQXd3?oc=5) · 07.12. 14:38
+- ⚠️ [EU readies DiversifyEU tariffs and export curbs as trade pressures mount - JournalArta](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWFhbXU2YkgzWjd4ckVHcnVCLXc4SThJSjk5Y0lNNUxHeEhTLUNZTU84T2hhS0NvOXQxa3ViMmRQSWFQQUV5Rk5lc01QSmJ5dlNLZTJSOWNXQzhpbi1yaFhFZW9PbWxDVFJIbDhnLTE5T0hOc1JmX2ZiWVgxcWZyU1Y0VXFtT0NXUHlFa2JXTDhRUXcxNUZHWkxaUGZBSDl6ZGdLdDhxT180Wl9neFBENg?oc=5) · 07.12. 13:48
+- [China pledges to modernise factories as US trade truce nears expiry - KELO-AM](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnpQWUw2Y01aRGxudFVmWWVvZkp5aXRRWmJEQ0RQSnZrWG9vMlpDR21NZldsajl1STNiWFNpQWMtbks4Q1RuSWVocFBFOTVIOVVxUzdIbk5SUVlPZnI4U1p1T0dBX3dmUmZxSVVRNE5wMVA4S2o5aEw3TVFTOUVYbUNhRm0tbmRNTkxmaVpYWHlVVFJwN0t0NzU3RS1pQQ?oc=5) · 07.12. 13:40
+- [Free Trade: Meaning, Principles and Impact on the Global Economy - Diplomacy and Law](https://news.google.com/rss/articles/CBMiW0FVX3lxTE44UEZTaVVqZy1SdThoWFNDVU9wbFdObkNBQWlibTlGdjdZdl92dGkxaGRfX2lPT0Nyc0dDMFM3MEJkOUlJQ01SREdzTVdkT0t2RW9oNmt6RUdiWXc?oc=5) · 07.12. 13:00
+- [Britain and Switzerland Sign Historic Services Trade Deal - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMilgFBVV95cUxNREhwWkY5MlRnMS05X2hwVGZ4UlNSWU5KQ1BXOE5fdmFEdHdtZjNsMnROM0l5NXFhSHNvamdFTEN4NnpqNjluU0k0TWFvck9yQjc4SzdZdFhlLUtnTks5U19jbm9LR01scnpFWXNpLVZqY2NqTlBBSVhCcnlGVXNBTXBVdHNFbVVQMjJVSlBiaGdaSVJyN2c?oc=5) · 07.12. 12:27
 
 ## Fed und Zinsen in den Nachrichten
 
-- [U.S. Fed Rate Decision: Dollar, FII Flows & Indian Markets | Ajay Bagga Explains - Business Today](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbmc4bjJNX2VlSXk2bGJNYm91eFBZWF9tdkxHU3lfeElZSVBuMkRZQWhhOVBFQ0QyaGU1ZlRoSEhFRmdVR0wwNEM4VWZpUlE5WGl2SGNkVjdmTWVZc1F5ZTRCdkRMUV8yMFAwV05CNWpvXzdMRmV1WlZzX2w2bnl4SzV5V2xzT3BXMTN1THR6djR3U0F2MG1PdExKRGFvSVhpT1FrbERXaDlCVkJReUN0TXg0WFVpRVhsM0RTTUJHQng5eUgwdExKanZ4dWNqY082NDRqY1NMaDJaSlh30gHiAUFVX3lxTE16ZTAxZm50QlV3RC15cmRSUmtjcWtnODMzWTZMOTlZbmNfbUZfNDlvT3VVakZLREd5V3l5ek81NGw1RUg5SmxPdlA0LUJyZzRQaWd0LS1HQ3U0WFZXdU5UVlFnVTZtVWVqeW4zbTFUbjB4UDhia3RuUVNVczBoNGFuYm93LWxVTVpvTDlpdEh6cjBNLThCMHBLVXFIVHdDalRneWplV0ktS1ZYcWJmXy1PZklHRF9LcjhQQU5SSlJjTGNkZG90UXV4RGVNeVJjSHlCdWRzQzZEdC1kcXl5SE5uaHc?oc=5) · 07.12. 06:39
-- [Trump Demands ‘Giant’ Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes — ‘Housing - Benzinga](https://news.google.com/rss/articles/CBMinwJBVV95cUxPM2txT2RLbnpuVjM0NVZVUlBVcDI1cHFBQklNUVhYOTNHXzI5SkRVd0FHRmFXOW05RjFGdUlwck9uMURnU1lIeExoMVEtaUsyeDVYRHM5YzhpQ3psTXdHMXl1bFhneE1kRllpdVpPOHlINUx0LWhaMTZmYk5QM0R2OXNEYW9RVjdfOVFJejhiMmZTTzcwTXNoVkp0UFJIZkF5VFBLZmVKaEM0RnR2XzU1cVNreXVhYlNaaC1IZGUtaURqNGtBUTVJeGtSaXNaV041dWtHVzFNQkR3MXZpVV8yak9neFdOUmIzQ0ZvUDViOHppLWQwY2VnZEZDc29waTlESWdPMVFGS0xybHNDNFVOREprSUVSNnFmS0c4WEJiZw?oc=5) · 07.12. 06:23
-- [Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying - Rediff MoneyWiz](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHBMTXhHMzlkV2xEREJ1a0dQRDl4dkpITE9VUXVwRV9CQzZ3ejBlM2ZzQVVzYXVwaTdnNkVVWXc0dEltMXRQZnF3d3lfNGpBeElwTjBIaDVlbXRhYUFMRkNHM2M4bGZueUpxdUxJcEJPR3d1em9Od3hQNU9OMXdlMVpRSnNoSS1aUjBQNFZIcXlsOUlXSWh4eUJ6QkVTaVUzdi1YdFNTRlNoUzDSAbABQVVfeXFMT3FDSkJ4WGVNWk1wazhOeDQyUm85Nmg1QjNWYkViUVhuNmhkVkRoUC0zSDNLaXNUcDY4MjJyUGt3aTBUdGVyV1pUSGNBY2hVemxpeXBTbmY3eC1HVGotZzVoZ2cwa2Y3VTNBVVkwaExkOUJGNzZwajVzUjFmN3dMbXZRMFUxX1c3eFo0OWdXUHlxUkpCNGptZE9UMXpoblNQX3hBLXF3QmdJMmVXSGVSM3Q?oc=5) · 07.12. 05:33
-- [Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus - The Times of India](https://news.google.com/rss/articles/CBMikAJBVV95cUxNdEFwY3FuTEczSnU0eDUtOHlBTHBRRTBrTGJrMzJDcDAzblBqNm44cnBUVWZYcXhoMzN3TTNtaERHdTF4TG9xN3FsN0hUMkFBc3M3RnNRS0tyZ0c1ekU1TkY0aThyUUJkTk9OZUZKaEZ1N1MybE9YU2tHQkJVT0ZLZ2hqcTA2WVNmV2NTTXlqNFpTWkZsYmZnMVFFS3hKbU9oOVN3SDJDSlFZTkVPNGJ2N3hYWmVnckRGT1BDX3NMYl9Ibk1DbnpkeXU0dVJrQjJMMS1qWWwtNk9vWTNocXJkMldRUElxU3lJbmMxVlNDeUFzbDNFczdxalFvQ1NESkNMVWdPM3lvMF9oNEszTk9DVtIBlgJBVV95cUxNSEpzNF9OWEhlREdNOE9nejI5Sm1GcFg4VkVpX0RBNU85Tk5CN1pLV2VmTFBvcjhuQ0ZaOW9MVU9hRS1hZ3hwMTVRdnJHSEdEanhQVTBTZWxEbm5QTUFsUXhUWElEaHJqWTdKZlhjOGZPYkdFVHNvaGcwWE5TTkFkUmJjSEdPUnJad2ZyUHpDXzBhcVFKbTV3S3NCWGpYWm1JTl9JTE9vQTcyaXNaWTF3dmdVUXhMTnRhalV5MVQ0LWxqU2tPcV9ReDZHY0xYMngyeFV2elhKaXowUXdKY21tZ2ZaVkRPZlkxVElBYkpHb1RKYUxtc1N1bVlkaDNjRDM4dFVON1F3YVlsM2JYcl90SE1uQ00tZw?oc=5) · 07.12. 05:26
-- [Fed Rate Decision Week: 7 Events That Could Shake US and Asian Markets - CoinGabbar](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWxZUnZHN3dyb2szRENubUcwcFFPSnc0aVZlRFRmY0U2S1phaUE2a0tTNkdWWFFYTGN4WVlIUFVyb1V0MjNnYkdsanhhLTRMeVpMVzJDc3J3b1RUU2s2OFF4Z045Zi1pblV4QlBRNGQtZXhtUXpkdDdEX2xzZWVpc1FyRUJzUQ?oc=5) · 07.12. 05:15
-- [Dow Futures Fall, Nvidia Dips As All-Night Trading Begins - Investor's Business Daily](https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5) · 07.12. 05:09
+- [Federal Reserve: Three consecutive rate hikes expected - TD Securities - www.tmgm.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOEFLbmtzVGVQajhFemZabGl1a08ySXVGYS14cEpjaXFnYjRTcGc2SXZTX3pzdlo5UWJjRWc2NWNBdm1aZkJCWmxEQUhSYmdhQ0lXVTJ0S3lfUkY4T0s0TkliSy1sZUxpN201d3RCZGdPbVR4TkstZWpQQWdQMEJiUjRGdmVNWlMteHVXNWJBMlZlSjFCZHFZRy01Z0l5Z0E0VTJmVHpBdXluWkZKYzZYbXJCSXRCM0VPQUY1Q21PRVFJbnRwS3dvYVpIYTBMNkd0Ync?oc=5) · 07.12. 14:59
+- [Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjVmdmg2UFhBelVxVUhUVWNtZnFHT1FiN2ktbVFpVXUxbHk4SVpwc2RVcmlUVTJIcDAtYlVVVnpRalhuTmVXSXpzRUxKNDk0dklfT3kzUVplWklOSmZGQ0ladE1UTGJLY1k5TW8tQ3B1VVlfV2g5b1RiUjYtaC1iWXlXeDVRcTFjM3VRSEU3QnE5a3g5SlppV3RpVEtQTWxLZ3VGSEZyTzNvdlMtUmxMVkhpclFGVnI0VG4zeTM3NE5xeGk0SFB1eTdjX0w0NTN5ZjN2V2dXNVRuT0lTVHFMWUtYenlaYXlUb2M3TkJfSWZtbjRSV0F0Sw?oc=5) · 07.12. 14:39
+- [Bitcoin faces Fed and U.S. inflation decisions ... - Pluang](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOWdHbzJMLXZaVC1NNjBTUlI1UWNEVmNiX3ZKNW1ydktpenp0cWpvb3J0TnV5MjRpa0N0Ykd4NW1ua1ltMWg4SmllRU9DSzF5M3BBa2ItUDlLU3RHRVRIVWZiclZtTHQ2azlnQXR4SDloQ0VNdjNEQ1NoWnlfUHZEZmg0VFlqRmMySGdnVElDa3dZTUdPZFZoOUdn?oc=5) · 07.12. 14:38
+- [Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily](https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5) · 07.12. 14:21
+- [Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmtqQWRTd240azliRVNFUGoxMnFySnhqd0x1Yl9tM0E4V1R5bEYzNDVXcHJkcHlpUUJNdEc3OE8yRngzTFFoTTU0Nzg2RDN2QkFGOHlkWDJnOTdWU1B6UVEyTm1aZWR4MWV4NE5LVVF5cmk2TWtKV3JpN2oySmZETUUwcklQTHY5Qi1DcTRvZFgxTDJOTTlHZ21abmwzWVFPZW9ZcUpQcHc3ekFIaXpWdVotd2Q5VlJkaTNmNW1zLUlJeWV6cWM3MEJ4RUNwSFhhVGJpT3V0YWUwdHJFOElYcnV3dG8zdDB6U0p4aE9ndw?oc=5) · 07.12. 14:13
+- [Trump Blames the Fed for a “Dead” Housing Market and Wants a “Giant” Rate Cut - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3V1cUV2M2lKeklJT05xSkcySmpjbHY1U0FTMFFXM054UWhlVnRSYXJtVDU3NVFHczJ2cVl0Ukw1RnpEUFBwcUlJcEhjdTJYSFBHaFU2UUx4Zjg4WjJQd3VIaWkzVnA0ODVPVEdZbGphVzZIaTJHcnRfOGNsNXVvbmYxT0p6R3ZGRDZiMG1LSU1waE12emFvYW5R?oc=5) · 07.12. 13:57
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
-- ⚠️ [Warum Unternehmen aus Tarifverträgen aussteigen](https://www.tagesschau.de/wirtschaft/arbeitsmarkt/tarifbindung-ausstieg-100.html) · 07.12. 06:27
-- [Wo die Energiewende gerade in Fahrt kommt](https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html) · 06.12. 14:51
-- ⚠️ [Warum Erbschaften frühzeitig geregelt werden sollten](https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html) · 06.12. 08:17
-- [Wie China den Bau von Rechenzentren vorantreibt](https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html) · 06.12. 04:03
+- [Nvidia-Affäre zieht weitere Kreise](https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html) · 07.12. 14:34
+- ⚠️ [Tanken war noch nie so teuer wie in diesem Jahr](https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html) · 07.12. 14:16
+- [Tesla und SpaceX beenden Fusionsgespräche](https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html) · 07.12. 14:11
+- [Niedriglohnsektor in Deutschland schrumpft](https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html) · 07.12. 11:09
+- [Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar](https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html) · 07.12. 10:57
 
 ## Was der Paperbot heute vorhat
 
-Konto: $89.850 (Papiergeld).
+Konto: $89.919 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
