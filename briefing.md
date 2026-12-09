@@ -1,4 +1,4 @@
-# Briefing 08.12.2026 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
+# Briefing 09.12.2026 02:15 Uhr (Berlin) · 20:15 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -15,19 +15,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7268,50 | -2,0 % |
-| Nasdaq-100 (Future) | 26730,75 | -3,3 % |
+| S&P 500 (Future) | 7243,50 | -2,3 % |
+| Nasdaq-100 (Future) | 26632,25 | -3,7 % |
 | DAX | 25758,99 | +0,8 % |
-| VIX (Angst-Index) | 21,64 | +17,7 % |
-| Gold | 3790,40 | +0,5 % |
-| Öl Brent | 90,62 | -2,5 % |
-| Öl WTI | 82,11 | -2,7 % |
+| VIX (Angst-Index) | 21,83 | +18,8 % |
+| Gold | 3788,10 | +0,5 % |
+| Öl Brent | 90,54 | -2,6 % |
+| Öl WTI | 82,03 | -2,8 % |
 | US-Zins 10 Jahre (%) | 5,00 | -1,4 % |
-| US-Dollar-Index | 104,71 | -0,3 % |
-| Euro in Dollar | 1,09 | +0,1 % |
-| Bitcoin | 47701,17 | +5,2 % |
+| US-Dollar-Index | 104,76 | -0,3 % |
+| Euro in Dollar | 1,09 | +0,2 % |
+| Bitcoin | 47420,35 | +10,2 % |
 
-Angst-Struktur: VIX 21.6 gegen 3-Monats-VIX 22.7 -> normal (ruhig).
+Angst-Struktur: VIX 21.8 gegen 3-Monats-VIX 22.8 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -35,36 +35,38 @@ Nichts Neues.
 
 ## Weißes Haus (Präsident)
 
+- [ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens](https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/) · 08.12. 23:40
+- [First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital](https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/) · 08.12. 22:31
 - [First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital](https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/) · 08.12. 20:27
 - [A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.](https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/) · 08.12. 18:37
 - [President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary](https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/) · 07.12. 22:49
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- ⚠️ [U.S. sanctions shipping network over Iranian oil, Treasury says - WTVG](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2xqUXN5bjZGOVFBZFFhSUhEUGxLUWJrSHhncTJnVVdweHYxeGdodXVWb2E1Q3BXYUlqYkh5enMxcmFuMGVqWHkxUHNDcXUxWEczclhYMkpkMU9Ha0Vhb1M2M2JGaXY1OVltRl9rRDVPVTJKSl9WMFhYaDRwT3Y5X0xHbl9qWHVtcGpGMFgzUnBhVVJRQlNzYTZR0gGuAUFVX3lxTE1WQmhDT0NyalNCRWpDdzFuWnk1SnVCNlhGT2RNSW5ibWZwOTZFSkc3MkxGUmVwTU1oQlBldGpvNlZQTS10SVBQcUpCWG45bktDYWpwcHNlNlJYU1VtQzZTNmphY3FUQWhQc05WR1BzaWhzQjVPMkFBZnVsUlVodzdzRFk0S1NVbDlINGhtWVhvX1h0bjUzSFRLTWR1MG9iRU1RNUlwRHY1b0t1ajJvdw?oc=5) · 08.12. 21:19
-- ⚠️ [US issues fresh Iran-related sanctions targeting oil shipping network under "Operation Economic Outcast" - ANI News](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXhndEhMV2htdzNLRmRhQ2p1QVFrVHJPOFFwZS05RTZ1ckQ0RkVxak1TTkY5Njdlb3drZWZER0lSZU5MNXdkZS1HYVRJOE1qT1JJVmdoS0I3UktMOXB1dlB2WDY5a1dLQW44a1o4VDZaWTg5a282VHRiOG1pUVVrdmd0Vl85Ul9nQk5ldzVxck5ob2FZVDVEWWI5VkF6cnB4V0tGcjd3RE1rc1dYSTh2bTVUZjhuNmpPREEydzJLM1EyNnVVRkY4bGJodTNydWxHanVyQ2otWlpQaVV1bzhJTlZuM0J2S0FV?oc=5) · 08.12. 21:05
-- ⚠️ [Nearly Half of Russia’s Oil Refining Capacity Idle Due to Ukrainian Strikes — Reuters - Мілітарний](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1BwempOcVlGcmM0X0pRd2JiQ2g4WWE3cG9MTk1jZmN0OEt5R2pNcl9ZOWpwcHh1M05jN28xbmdHUjdfMVNmSmN0U1ZoQVlpNXE4MnZPX19ja0w0TEM5dGw4akkxcmtRbnZEYkNGa3BBbFRpM2hEVHZPc1FlRms5RnY3bG9Yd3VnQ1BpUVdjS0txTEZ1cDNlWTZOM2R3dw?oc=5) · 08.12. 20:57
-- ⚠️ [U.S. sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - CTV News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV3JnaEFZLXJuV0Y0VkNpQ2ViZG55ZGx3VXRTcXB6TVg3VEl5bThBYWN5NGctMG9pWGJydHhIRFRCbzVvM0pIZ1lIS0FGbVhDQ2RwWjlFXzl4TVIzZ3NKOC1BOHRmQUptelI3MjRVNzhtckFSUndHMjJOQWdhalVoOGVkZVp4WnVmQ2c4NE5xSFp4ci12Y0YwSGtJOGxZdUEyX0lqRWk5Wk1qSWROMmVDa2JOanhhdGFnWnRoeC1QUjRXTW4zQ0QyeGEyaThHa054eHNaYVJXNWZMS3I3SUE4UXYtWXlPNC00NXc?oc=5) · 08.12. 20:39
-- [EIA: Brent to average $85/bbl in 2027 as global oil inventories build - Oil & Gas Journal](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkh1UWEtYko1SDFlNXFhU24tSjd5UUpFV0xKNVBOWWNadndDdHJTeWgwd1JWa0pjZTJ1UEVFOUNEMzE1OUhqOEpMampmQTJpVDlLX2poSHB0QWZmaVVyTW4yVXhQQkxibElQcEVnRkIteU9EMW5LTnhUenljTlpqVy1tN1lTeTRSbl9OV0pYaFR6TnZOeXJheUFKS1hyWmtsQkN6X0xaNEpZbkhpRnh6THFaZHNwY2RJd25GcFFFSG5wdkhmX0g1d2xsMHZYLWtvWlE?oc=5) · 08.12. 20:29
-- ⚠️ [Iran oil revenue targeted by Trump administration as Scott Bessent announces new sanctions - Fox Business](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBndUFHX1l6OUY1MnVCZkpLUzZNUnB1U1ZfbThjbTQ4UXYtTEJLdDZWVXV1UHNIS0FUc25TTl85XzJVenJ3SmxVY01Gd05xVnZKcS1tcFEwRjhEblk?oc=5) · 08.12. 20:18
+- ⚠️ [US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Indiana Gazette Online](https://news.google.com/rss/articles/CBMikwJBVV95cUxOaDRjaWtYWVhhOVF3c2lxRk8zNHhYRWpXdTctN0hqUEFlUkdhdVRPMTVKXzBqQU9pMGpZSHlBRG5yNmpIM1A3cmhVNEJiYmlDWjlHRkl5dTAtRHNlT2UyYUptNzZLVjROcWdQUm94aG5BQ1hTcTVfaFA0ajVtV3o2NUFqeE1CYVhNdU5hSWFZaXlpMnJ4cDlBVFB3TExEY3dlMk9JcTJPUmpzOGl3bGU2cHZYQWFQcncxbDROUHZJd1U0eEtSbTFDaVNMSUhnbXdLTWhjZkJyX0w3d05jQTBMdERTZld1SkJtTU9PYzNySmxJUVhpYng2bWZsSGtJQXVZYWI2Yy1XSDk2a2ttVDRGTzdlOA?oc=5) · 09.12. 01:51
+- ⚠️ [Oil Rebounds as Middle East Tanker Attacks Spread; US Signals Tougher Iran Sanctions - bloomingbit](https://news.google.com/rss/articles/CBMiVEFVX3lxTE85elo1VkVmSWt2MU5qSFhLNmRQbXA4Y0tXaFNOTXFNN1d3MWphcHlweE1NeEgwWUlQNGxyLXpPcFlnZmxFN2V3UFZkNDM4UnRzaHhwMw?oc=5) · 09.12. 01:51
+- ⚠️ [US issues fresh Iran-related sanctions targeting oil shipping network - Rediff.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcE5lcFZVV2I3WHZmbWl2aUd1TjlscW11N19XOXc4Z0xfdUVLWTlwaV9CdG5BX2VfNlNMQ19JY3VhU3pqU0puZjA3WTFBS1ZZN3VjVGZtdGtXZFUtcDc4ZVlPdExmVVAtaUc0Znk4UEpKNVRyU2JIbnFRY2kxRzNZOEg0NjZFdFFvcy00S3hOaWVhdjQwLU1ob09oQTF6b1JXRHFTYXRKWGJBbW40T3p3OW81WWNvWWZEbU8wa3dZdEd0cnBoM3BpTllmMTJ4QjJqQThhcW16eDFLMFN2ZlZXci13SEJoMFE?oc=5) · 09.12. 01:09
+- [US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam' - Fox News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUQ4LVZGMmRkeGZzbUw4RWx1YUlRWTRobnBLU21uamU1dVVYYTN6X3lYdHRzN0gwandiU25MVEY3bkF1NmtCOVF3cnpaTmVIWTZRSHVkbHhXQlhOZHF6VXhjMHNYcGxLcTlKZlc5TFFwVkpEUVRBVXUxYklOQzFybFhQM1BMOFQ0bDh3clltY0tjNlhJdmRyNUNXckxZZmwxMUt4cFdtRmtMeGvSAbABQVVfeXFMTkZOZ3N5NkJuT0p3OU5uTnF0WVJ0QmRHaXUxTGVFdV9oZUY4RE1oeTFfODZ0T3JSQjdWMEVSQ0F0TVJ6UXZ1WG9sdTdRbXdzblQyUE1ETklDdldpdVRQZUY5Zy0yamFOaDBjaTRlX1NjaXQyTXVZc0V5dmFFU2JRN3p4eXFOSVg3cVc1TXhRLTFCWXFyYWFrOXRWY3FHbWw5aHliSnp6dDg0RFBnU21mLXY?oc=5) · 09.12. 00:38
+- [US Treasury Secretary Says Blockade Will Cut Off All Iranian Oil Exports, Projects 25% Annual GDP Contraction - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8yc2haV2xmVWdvbHRPaThPREgwRUNqRjBZRkxvTWxyZEZFa3hZT05leTZQcHRFX1ZTTTRmd2Y2NGJ0akN4TEJSREdJR3FKbzUxR2MzbkVJU0tXaWVzMkk2TjhiMllJT1FPZjMyd2hwX2FhMXBWRXc?oc=5) · 09.12. 00:29
+- ⚠️ [US Intelligence Chief Says "World Does Not Need Iranian Oil" Amid Fresh Sanctions - NDTV](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2doekE1MkdWRXU0UVl2aTluVWZPd21yclBDX2dVY0VEaE5QUVA0VTNrUFdhNWpyZjlMdk5WR0F2SlNsM1ZvMXBUY2JINXA2Yms5WXlYcVlSRGx4Z2JBd2htempqWDRTNWtxVEF1NDJfQWUyR2w1dWFvUTBVRWM3UzZXZjY2MHQ2WW1UdUYxNmJMbGlGXzVBUFBkLUVSQnVBUU1jZTFBbl84UnFFTWVtbFJwSHJVZWdQbDRmTG9SYjEtY1HSAcsBQVVfeXFMUEwwcFZTaG50OURqa3djN3pwbG9NODlVY0FTeFg3Z196QUtwX3dXVU56UlVTMkp5MUtrbDVCQ1daSk1mSE9XVEhiWksydVFjY2V4b0dERmVlSjFqTDMyTVRIU0Z4ZGhnelhhUFdma0h2R0FqRGhlN1U1VXFEVXQ4MkZHWHgycFlmWUEySGR4Mk9Lc2V2NW8tT1VIRkgzaWdVclVfVGQxTnBhcEpPRkJsTFlqQUNyb1RvcVdXM2hPWWdHUHZFaTFQZTNWQlk?oc=5) · 09.12. 00:15
 
 ## Zölle und Handel
 
-- [India-US trade deal likely in coming days as talks enter final stages: Piyush Goyal - CNBC TV18](https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVdSYUJnQU1taE5Xd1VhOEZUNVpVby1uQTM4REJvU0JIcXM1amNYZC1TZURfRnJUd1JnN0RhRjFnZXkxZkItdlRVWEJDM3o1ZEFCUXhFT2tqMzdfRm9SNFp4aVEtMkJrVWJyY2R3SHhkdXVyN1IwdXMyeGk4bHZKd2tFMHpmRDBTVHNNUXZKMEhzOThPak5hT1Q1em4tblo0TDBORjZkQ0RkQXp2ZmpOQUlqS3pLT28wc1A2SUgzNlNJVDc5YlhR0gHMAUFVX3lxTFBBa0hJNjBPTVAzRGNTbEpBVVdDZExfWUpiUlQzaW4tZ1JXR24yeDJTOTZhNjFWX1RaNDNXeThCX2drc2R5cE1LNENpemNrZWg2MkZIQWtnY1VNQlk1VlloMXpWM1dLQ0RPNHozVlIxbDNDX2FFNVJvYnBhY1VTYkVWTjM4czI0WTFwcEo0Z2xzbzJ2RnFyZ2pjVnlJQU41ekNQNG1RMkJRQ0hBVVVkYjFiUXc4c1hrZmhoejIzaDB2V0g5cTQ3dzVvalR1ZA?oc=5) · 08.12. 19:06
-- [Minister to visit Victorian farm to hear EU deal dairy fears - The Weekly Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQnU5dmZFbnBYMzJpVU9PWWs5eVNVdlpKM1d1eTRLRjZJVmFnV1A1MEFITHlOYlcxUnEtWDhzbWk5QVRtZjdaU0hlczVzc0dhZzNpYUNqdzUwZ294aFpMczdEaXQyd0lSR2U0TTlEQ253TlRaYm1yS3JqdWNIUzVXNjBkVDhITnFxYnNBRzRmUVcwbTlwQlhONmc3dkJqVUVZWmROSGFGRTVXTTE2UC1oQ2oxVWxObWtZWHQteWpDQkJHd1Byc1pmSHItSjFDemdveGU4UjdIVlU4QlVVZEtKekF4aGF4ZUstTk80X29BNE1kWTJsTUI4aUo0cw?oc=5) · 08.12. 19:04
-- [US trade deal near finish line, combing through details: Piyush Goyal - The Economic Times](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZjEwNzV4UXkzNVVKWVN5R2tKRy1RRndKR3JrUDdFYXRNTG5GZE5XOUdxa1FkYU9ZMU11WkZZdTVSTWJjcDJ3TlpxMW1raEhiXzRCYTU4ZHFNWmdMbVJXRmkyMS1QTEIxcE9DY19pZXl3dURYcnJ4SGRVc1hVdGpuRTVHZjlmd0RvSENpVFE4QUk0OTNJYTRERUVka2RXZG52MjQ0ZjBfSmh3czY1QjliTktKNy1Jd3NRV05Idmo3bU5xNHhTRU1venlKNU94UnRZS01fREFHblJZMFQwNHBqVGt30gHnAUFVX3lxTE43R0NfR0gwT0ZURm9tblJPQ1dsLUsxc1U5bVR3SDBvdkRGQloyaXpUQ3BDZlVIa1ZaT0R0cTE3MFhGcmlTX1pFV2Z4TlNZWi1iZW9wWk12b043QzBfS2JmWDFhRDZBWnVVZVNTWm03OHl6MUd1NDRUMHRDRnU1UW9wNVZsNFVrMnpOd0hqQWhuYmszMlNOX2tjcV9Ib2U2OXM2RzFMOHhLRDlsb3VoTGtuX1dkYWk3VFFnSUZqcnVteU51bDJURDFwVzlWdnVwU3A2aTRIZlo4c2RDbHdkZ2t0aUVuemxLYw?oc=5) · 08.12. 19:00
-- [Carney Seeks Best US Trade Deal Before G20 - Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE1UcGFpcGRTQUJ4R3FYeWkwR2tEcnRqMDVLWkhJZkFjR1FSRXBmaUo4aDR2dFF1cnJleW82V3pOeE5qYThrMVhmdF8waTJUYzhKUDJrYi16YnBXM2JwM3dQREtaV1E1SlRtSC16UnJJLW9LS2hZMElLSVA2Z3I?oc=5) · 08.12. 18:17
-- ⚠️ [BRP Inc. (TSX:DOO) Results Led by Snowmobiles as U.S. Tariffs Weigh - Kalkine Media](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXY2UzdWQWcxYVdGRFpMSlZkQlhvTkZnMExwb3k1TnJ4M3RtWjNrNTNnTDRfZTNlMEN3QmZxR1E3U0ktZ3FtYllaRjczYUhramRzSzY2UE1pYzdNZkpjQmNWQzVHMk5yWm9hd2RrODBTOG1UYlc3ZGd1cnhka3hfRVBrUlZVNThsN256cnNqaWZtdDdqZDNTY2t5Z3ZnbFNIc2w4SnM4WHc?oc=5) · 08.12. 17:40
-- ⚠️ [Canada’s trade surplus narrowed in October amid U.S. tariffs, import bans - Global News](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1ZnY1LVUzYmZtaTlpaF9PZEVyVV9PZjRpS3lvM1d1ZnRWQXo0RGRIMTBaTzVaVlpnaUxKdS02UXBrbFNKak9Ja29MaXJfUGF0N2t1NGVmZFdvRVlMbF9vTjQ5SlFQdWhxeDZuMlZYbmc?oc=5) · 08.12. 17:39
+- [India seeks Canada investment pledge in return for market access in trade deal, envoy says - The Economic Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVEdWeFJ0QlVEMFQ1T0ZmcXhzcVQxdnY5M0RIN29LLURvbVVqQkREQnNYTjk2bko0c2dlYXViNUZ2SHJ3UUtySTFENWdHbUxlUnQtbnRaS0VvSHpISzRBSG1yQ2Q3WjN2S2V6bXJsN3ppVENFT1NzLUlRUW9pRXJVXzB3TzcxWDZ3YkRXMnQ4SVVPbWF4NXVVWnpRZ3V1SVl4ZjllbWlnZDFZMnNFemx4UFBkUVFLTHRYeUV2VW85cnEtclliS2VGRk12bDRCY3pQZkkwUkRfbkxQSGtZRUFzei03Q3pobV9lVUlJRkQxWkl0c25iT05maVpQV2RsUGfSAYQCQVVfeXFMTjk3b1Y3THdrVkFzdEQ1anVhc1hhUHM3Qk9BaUZPR2o1Y05ha2VaVHVzdHJwS3RUbDhkbmtSYlk1Yk90OWhWdWhkbW9nZ0lWT2tfY09Ua0o2Y0NDLUNrSWVqbGVDUGx0VzN5TkN1c2Q1VDFsME1wbkIyanp4QzVxb25oZThwQ2ZiVS1iQ1NLcGdnNTI1SzRuQTg2LWR6cXM5dGRXNDBZblZhNlVHXzcyLUdVd0RyOWtSTFlHUzlrRGdNcDh6N05tbkVYcTdiZ0JaLTYwWmxjcWk3MG5zanJoWGR2WDVtZzBaUFdkU1pROFBqWTU1Nk05TmVJYU1DNjBhNmxaalQ?oc=5) · 09.12. 02:05
+- ⚠️ [Opinion | Trump’s tariffs will leave the solar industry with a nasty burn - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5) · 09.12. 02:01
+- [Engaging with US round the clock on trade deal: Foreign secretary Vikram Misri - The Economic Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeUYxazYzMnExODJoYVljMDZYaTFraW1EUHE2NDUzcXp4ay1oVVFWZDJxUE1PbXAtemY3TTM0NDIzNjJ5ZmRROVlHMWpxY1NrSFo3ekdhM2xNUlpuakJZem8xVy1zekdRVXlWMktSbUxPdkdrcWNnSUl2SWFJYmgyTG9Rdk1OUnNJZ0h3cWVaUEF4U2h3NGNyQkV2b09MSDBLeEN4NjlsOWcyZkVrZWZvQzV0c3hJZC03MVZFdkhuR2E1cjRTbVlvWGcySGtXcnd5LTNTNURzM1pGbE83Z3V1cUVSVHN0TGtzbHBoSmlFY9IB9AFBVV95cUxQUkNCLV9VdVZNR1V1cFZMQW85QUV6eEJ1TFg3UVBXUFNVQTFpQmJWZlVlX2thSU0wN0w2SVNFOGJST0h3dThjY09kVjNKNnpKdHoyajdCcnRQb0tZWlFnMHlreEM2QnNBLU12LWV0emFOOTB4MllKVkJfUW50c1FzMlkyLUFnT3hLMjE4eWl1MVlkN3JQeXlyLTB1U1hNalZMc29yZmNwdHZxRFdmcExzWmN0am1TTmpEaVNySGR5UU9VeEpwUmpiVVFLWmFPRkcxcmw5Z280M0hncXZXbnBRZ2U3RlVBRjRXRDZ6bUpRMHpQaEV4?oc=5) · 09.12. 01:00
+- ⚠️ [China Keen to Avoid Trade War as EU Gets Tough, Polish PM Says - Livemint](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUk4MEFIVGVMLXhPUXNEZld3WlZrTE80UjhSX3k0c0htNzVrajhjUVpLSmJfalQwMXlhNnlGcm9UUUpUUHlfSU5tWG9YQWhpc0NPVXdrM3ZtaUFJVWp3d3BmQzhONkZTdmtRTjZOa2FqeklITE9OeGJ5Ump1elY2Z2kycDhka1FPcmxLbkEtYmtOMDUwOEhUTGtrLTdmcmZDelBOdW96N1FqV2pieWFLeHdDMkhfZ9IBuwFBVV95cUxNdkpyUG5nb0FKcE5zQV9mUVhkSFlxa2pEMzFkVmRFVzAwbEF2a2d6eGFwLWtTekVlREdLd2I3bXpnRHZ4X2xQNHBPN0VJWnFpVGVFV3RpUi1KdVpIMTVCaU9PMklfN2pSczA3N1pTNHlsRDVzM2hBOFhfQTIzSktZQUp0WEtyYkdYX3YyVlZpSU41YTRLdTRsWVRLbEJVS282VVBrQUgxcUxyN1dOQ0FQQjZLSkpZUS16YjVr?oc=5) · 08.12. 22:22
+- ⚠️ [Trump Tariffs on Canada Face Repeal Push as Democrats Prepare to Take Congress - JournalArta](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblBNUVpvUndnMkE0Y21sa2pudURpNnlmRE55THowRXBiMlI0RV8zWl9YbWFfZ3lieDBPOU5NeFhVbFVXbWFVTXRhZG1qT2ZLQkxxaDg4WEpiWHFfM3lXdFRQTGt4Y3QtdC1DbDFYTUJPbFZPNjd2aHdpUkJ5MjZZQ3NGOFNfc0kwLXBOWHZndUxrbmxCZ0UtbGEyRFo3dmp0MFZVM01NdnpUdHVfSDRPdUVNN0c4ZDBp?oc=5) · 08.12. 21:46
+- [What the U.S. Can Learn From the British Empire’s Bygone Era - The New York Times](https://news.google.com/rss/articles/CBMijwFBVV95cUxONldUc0pvRGVZQ253ZHBMSjR1Z1lsdGVPaTV0LUdTM2V4d2RsRl9xRmRNTUJULUtoREVSdjMwRDhNLVBGVGkzT21XQlhMV1Q2dHVqWGVBcjNjSHJQOVM3RS03SjBoQ3VtdEJlczhOQjV4aHlVclRrOWVQRUNrZ0U5N1Z2bHU3RGFaNkZPX1h0TQ?oc=5) · 08.12. 21:00
 
 ## Fed und Zinsen in den Nachrichten
 
-- [Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? - Cryptonews.net](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cnpPWG1XcFpMRS0xMmpZcEtaeldiUlBWYUxoTjdpSnprdFplQkwxQ0kwNkNFLUI3Y2o2SEVmeC1UT0dxanlGNmEwZGt2Mnd1WEc3V3pBS0Z3MHc?oc=5) · 08.12. 21:24
-- [Pimco suggests inflation may have peaked, influencing Fed rate expectations - Crypto Briefing](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFlDblNOaVduTFNDZzRFQl81blFKLXJLYkFLdXFPWWQ5YzFmeVd4SUY1RzVwOVJDVmZNRlJ1czBMTk5Vd0ZaeE5IQ0MyenFWYk5xUjdCeVRsZkF1ZE44WjNWdnd6blNjRkEtNDFacFh6LXVnbTBuWVRuS1lXZzBZRThibC1KSWpIYkxLZnZfS0wwTURzNDJzNllWcmVUZlBjUmUyTw?oc=5) · 08.12. 20:09
-- [Bitcoin Trades Near $47,000 as Traders Await Federal Reserve Rate Decision - TechJuice](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnpyQmUtdEJwUnRKTDNBUnpMUVQyN2JnWE9zSnlBZTI0Q3JEczdaejQxOGdPdE14aU51bjNnYW9jb3ZnUGN4TzhUem5rVHl6NUZNSC1PZUNDbVg5RXdsdmRvSko2bkFnbmgzVWZUck9WN3lydk5yTUtjS0VGbmRCR00yMjRHV0RVUERtU3NRTFc3RFdDeXZfODlBelBTc00?oc=5) · 08.12. 19:44
-- [Wall Street Divides Over Fed Rate Hikes and 2018 Selloff Risk - Limapagi](https://news.google.com/rss/articles/CBMiakFVX3lxTE01WjRsM2liMzRadXZNbzdHanVqMmY3NjJva3NBc29LRVNiZEduRWdSa0FxUDBHY1lHeXNpZ3JRcm9RZmx5R0JpX29yTDktTjhJejNIbEJ0azZlMmJNdUU3RFZseWVVUXlkSkE?oc=5) · 08.12. 19:23
-- [Dollar Index steadies near 104.60 as markets brace for Fed decision and US inflation data - VT Markets](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTlDWUhlaVk5eGZTY1lwOWlVdVc5cFVTSW8xSmRETHVRc3pKazRPM01tQ1R6SEw4SFROZlBWZXB2NzRfaS1VUUs4ZkZVdHNoQ0ZBSGU0N2RDTnpNWUlUYkVMc2pjOFI5UnVXZ0RHRkYzZVRiZHhQTHZYUklBZVl6S1BNSXFmRWF3cWVROVhRbDIxTEZmQnBRck5zZ2IxM3dyYnhQdlRhYWQ1Y29USTh1ZkJ5UGVBYVFIc0pMRHc0VWJIalRZNEhrclVOcjh4eHU2?oc=5) · 08.12. 19:20
-- [European Markets Close Weak Ahead Of Fed Rate Decision - Nasdaq](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkUyYW5sbkNoVGRCdU5YTFJlMHNvRUg5S05pYkpPampDR1Y4Ymd0SENtZGpHZGV6NkRyZTUwTHZDMlV3eUVRdGRQZU5fdVpwZlBFdi1MSHZObDNFY1hGdmo5WjRndGdKT0pKam5VNG5acHJlQXZ6SC1MQndPcU1fZlRCWUVpN3E0ekJr?oc=5) · 08.12. 19:10
+- [US Dollar gains ahead of Fed rate decision put British Pound at risk of weakness - www.tmgm.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQal9QTGFCNW1qUHlpNGhrRm5zWklJdFhsU2VSb1NXRFMyRmFLTXNTQTQ4THNyTWtQdjJpWGtONE1qTE1rLTJ3WnB5a3ZyRDhldS1Cb0lOOThTZVhpWmlrNzVqbG9GNzhqSHpsSnE4NDJGanlKSG82RGU1bWJjQ0xaRXFVOUIwZG45RHB4NGJYNzg4YkFPazNjZF9yaVhKVkthM2tXV3h2T2J3RXY0aEFubE56RGJaY2hla3BSUlRpVDdvU29rZ2VmVGJOZl9ZVEhDQklZRXpzeko?oc=5) · 09.12. 02:00
+- [Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead - Investor's Business Daily](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5) · 09.12. 01:54
+- [Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment - The Economic Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxOOE4zRm9FeWxUU2lReW5fMHNfSzF6RmEwWXgxR0M1SldsR0IzcDBrdTJzZ1Zua3JRcmw0eWwzSVluX0RkUU52MHFVR1Z2bWxnUnhvYURXWjR3Z3RRX1pCMDNMdU00eEFaQVRiTmV1OHQ1VXRyWDNqczQ3WUpwNHUzUGF5NGtZejhmWDZwMUlRT0RYaUVINGczRFJrdzNaWWlraFBoSVM1RkN0UnY0Y01DY25pMTMtb2laQkJ3UkZXT28taC1DQlcxVVNhUTI4VklVcGxKVFptWHVmSW4taVdlUlJhbTJNV2Z5RnNQb3YwTW9UWGxXNERES2tMZDhsQzVMRlHSAYcCQVVfeXFMT1ZaMXlXVlRDeDJpR2hPNGNfSTR6ZjZ2NzF1dEluc2I4SVJNTlN5eHk3b2NLdU1ia05haDVuam5EY1h5WFRuOXA0dkpNZ3NMYU1MS3g5Mk1EVkthTDRBZEpQakdmN0N1WXZCZVRoUzFUX3YyN29mOFNFQkxFODVXT0cyblRrUmhhVWJKYkQ4cENXRzhHMjRsZHBLUjFiaTFya2tHZG1ZZ19hek5qX1dYekc2LUgtUmtZVEhMdFI0Uld3NGVHbUJVZS0yQVg0dVdFR05oU2trTk5JaHUzbklrQ2VsMXZkTFRiQk92SHFqY0tacDdLVXJMWHhFOTFiSlNBSG8taXRmek0?oc=5) · 09.12. 01:51
+- [Euro flatlines above 1.0850 as traders await Fed rate decision - www.tmgm.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNRjE5czhZN01ETkpCVHdQVjlVODhOMUJwR2RhX04tMkxZNlZnTVB6alVjaHRxZnpEUlFlTkRRd1hFOVVOdG1KbnFOWGlOSHkzaWpZRWxYZnJJS1RRYkpZVEVCb1VvWktEaVpOTHV0LVpFZnFYejFSb2FyblNMS1JNUzB2NWNkdkI5RWNBYThISGVFSFl5eWNkUGJURFpLSXUzdG41UmNKQy13cjhFNDctRjZVS1dqMEVJRXQwbllhNE9MZEp3YlpMdzFn?oc=5) · 09.12. 01:45
+- [Near $3,750: Gold momentum fades ahead of Fed rate decision - www.tmgm.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVzBaT3V0TXJTdDdEdjBGNkJKWW13WmMzWjJIZG9FekVUNWFxeTJkNE5hTVM1b0N4YzdqcHBNRmdSa1JHdE1heGRUVFp5bGY4MDVJZlZrNEF4Z1IzN3NjMkN2bmJmR0hhdVJVX0lnbWlwOVpWejYwZmtNVU02Vm5mRUloUmEyU29vUmRjeDFfZmJsanhsNV9yNDlIdlpic2o5RnNPTU5RUjcwOGI1LW1iekJCN3JGOXFYMkpfS2xEZVVhSmY2UEE?oc=5) · 09.12. 00:59
+- [Gold steady ahead of Fed rate call, US inflation data - Business Recorder](https://news.google.com/rss/articles/CBMilwFBVV95cUxObW9kaGc5cjBJUmtaaXpaR1d4TWtocmRUVF80WGxHRFlwWjVsUlFYa0FyRm5QaHlLLWxLZHNuaC00MVBGZ2pzQlZHcHFVajh1VkJOYnFuOVpjRURaaEx5Znl6VlFBTExDU3NaVEdzaGdITHdQV1lJOExsNXZoLXVTX0o5dTR6U09lQzFNSFB5cjNWcHIyaWpZ0gFWQVVfeXFMTlFoRGR6NUVpcGlLYVZKUi1EOXVZbkc1Zm5lZDJmaTUwTUJuMWZDRzFMbEJ3azJ6bktkcXZGMkE1U0xTWk91c2JqbWdwYTZseU5qWTlhVVE?oc=5) · 09.12. 00:57
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
@@ -76,7 +78,7 @@ Nichts Neues.
 
 ## Was der Paperbot heute vorhat
 
-Konto: $89.951 (Papiergeld).
+Konto: $89.954 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
