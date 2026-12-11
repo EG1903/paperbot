@@ -1,4 +1,4 @@
-# Briefing 10.12.2026 22:54 Uhr (Berlin) · 16:54 Uhr (New York)
+# Briefing 11.12.2026 02:27 Uhr (Berlin) · 20:27 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -15,17 +15,17 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7037,25 | -2,7 % |
-| Nasdaq-100 (Future) | 25908,75 | -2,2 % |
+| S&P 500 (Future) | 7031,75 | -2,8 % |
+| Nasdaq-100 (Future) | 25838,00 | -2,5 % |
 | DAX | 25605,05 | -0,8 % |
 | VIX (Angst-Index) | 26,23 | +21,0 % |
-| Gold | 3704,80 | -2,1 % |
-| Öl Brent | 89,56 | -0,4 % |
-| Öl WTI | 81,37 | -0,3 % |
+| Gold | 3684,90 | -2,6 % |
+| Öl Brent | 89,08 | -0,9 % |
+| Öl WTI | 80,78 | -1,0 % |
 | US-Zins 10 Jahre (%) | 4,93 | -1,9 % |
-| US-Dollar-Index | 105,69 | +1,0 % |
+| US-Dollar-Index | 105,64 | +1,0 % |
 | Euro in Dollar | 1,08 | -0,4 % |
-| Bitcoin | 47302,98 | +1,9 % |
+| Bitcoin | 47179,04 | -0,5 % |
 
 Angst-Struktur: VIX 26.2 gegen 3-Monats-VIX 25.8 -> **angespannt** (kurzfristige Angst höher als langfristige).
 
@@ -37,39 +37,39 @@ Angst-Struktur: VIX 26.2 gegen 3-Monats-VIX 25.8 -> **angespannt** (kurzfristige
 
 ## Weißes Haus (Präsident)
 
+- [Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/) · 10.12. 22:39
 - [Protecting Americans from Foreign Extremism](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/) · 10.12. 22:28
 - [Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief](https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/) · 10.12. 21:41
 - [Congressional Bill H.R. 4624 Signed into Law](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/) · 10.12. 21:26
 - [Establishing the National Compact to Defeat Violent Crime](https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/) · 10.12. 17:14
 - [Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/) · 10.12. 17:14
-- [Providing An Order Of Succession Within The Department of Justice](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/) · 09.12. 22:07
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [Iran's IRGC claims it captured US underwater drone: What to know - Al-Monitor](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnRXMU5YRlFJbnhFbmM4d0VSVXd1X1hxQmlrN192SU0yQWFSN2xKNEpLSUVidmUyd3hibGtEY2Y2N1k5cERjLWNZOTd6SWl4NjA0bUg0YVZVbEM0cDlyUG9aMGY4elNDWWRhaFZwZ3dLZXhIT21xVmpaQmFaaEFIMHhQTFFudi1sRmZDQ0ZJN21UZEptXzh4Y1RUTG1EVXlvRDhhZFM2bw?oc=5) · 10.12. 22:53
-- [Russia stocks higher at close of trade; MOEX Russia Index up 0.20% - Investing.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMm9Lay13Tlg4THJXUXJHNDRfOUZDc2YyeXd4cUI0V0ZKS0N5SVRfcDRncng5QS1ZX3JVcEFCR0hPUzVxQXBpN05RM0tJZENKUXlnVFNLbWZKVzF1MzF1NzVtUmNoRkg4MDJibHJnRTYyNjIxa25ablA4dTNVbU1FTWlONHl2UVcwdER3akR3OU9uU182UEd2LTcydUN0TkFsTEZDeWNERkZqeVNGaDRqRDR2M2dZbXhUbXFhWQ?oc=5) · 10.12. 22:28
-- [Trump is betting he can starve Iran into submission - Troy Media](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDlOUXR2UWNYMkJWOTlfM0xhQzUzdXFUcFFmRXN0aFlGaEVsdjJWMkowZ0djNEwzQUp6cGxfNlhCTHZsUkVKN1FpTnE0Tm9iMFIzXzZFMHhRekFxT1NRaGdKczBuUFc3TDEwVnY3djlWOFVvSmt6YndpRnpCTHNJNS16NzZrbEdJZDVB?oc=5) · 10.12. 22:27
-- [Energy briefs–growing impact of blockade on Iran and oil prices - Oklahoma Energy Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2pnZ3RtOTl5WkJjYmkzNzI2dHRGWEdDYlJHVkM0SWlCRXZHOEFSdWY5ZEstUnROdmxWUEllT24yVWNMZHRSYl9kVzFEWkNxM2VDbzVCdV9KOGpoWjdiYzFaYzl0dEVaNjVBbjhUS3g3VjNWVEtfV3Y4WDFEWDAtQmE5bXpqRG5CYWRrbkhEeExNSWZBNFV3NV9tOEQybVU?oc=5) · 10.12. 21:26
-- [CENTCOM Says Gulf Partners Moved More Than 2 Billion Barrels Under U.S. Protection as Brent Futures Hold Near $90 - Energy News Beat](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNjhYNGFQbXFIVlBhYlJwcFVrLUdMVmhEdlpiV0xUcXFjSUVGWkxUOERVVDBmTlVfRzVfdDZQTk1EbUI1WDJXQ0hHNk8zSzFYSkpYUnhUcll0SGhTWnpoazJ3THBaaU9xd1Z6OUFkYUFLSlVjby1zUGZuekFMaHUxZVN4TFI2dVlCODl5TUxsckRpSUxVSWpqQkZ1Q0ZETE0xT213eEZUd2NvMno5Mnk0dUNrb3pmWVlXbVVwb0I5aUt2LUhOYzl2NWNHT0pBMWw2SEl0YTh3X2I4bEhSRnNpWmxn?oc=5) · 10.12. 21:20
-- ⚠️ [Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5) · 10.12. 21:20
+- ⚠️ [Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit](https://news.google.com/rss/articles/CBMimgJBVV95cUxQNnJ2bGFOU1NmWldNdDU3YnF6SHJ3S3JHdjNON3RNZmlUUjlaaldTUGlzRGhIQm12cGRNNWxMSmZyejRwWEtTZzBuRUtQQUJsZmhwb3JrUnd0LTZiMUNfeWx5OFlUTlJTSkdQWExjY1l4WWRtakg0aFN1NlRKT2hUYjJGMnUyUFJnbVhvYURQSXdOVmpyZ0wxS0hEbjZLdkFiUlN6NFN5SDNBTzJpaVBsVFFlbkQ2SGk3eVJvbU9JeWhpMXlra3hqV2dwOXl3RVJOb1MzOTFvLWh4dHdiZl8wMEo2aGpoN1BjeU5RUFQtc3NELXg2NXJFOEVjRURudzRVcmw4MWxnTlpMTWZGeVVIMHNZeTFib1lRYmfSAaICQVVfeXFMT1hadnRyY3VjT0U5UlJBZWpkY1RibFFCR3RiZjRIX2NKS2VIcG9GNkpNSHZzVXJRSGJrR2pqRmR6R2c0bEtDcDdCY09WMl9FeHBrQ2hPWjNrbWoyeVZOX3ZHNHY0dUQ5YllKZjJPR2xISlBMckNJNjROZkVQVmlic0loWUtpU1lEZ3RtMF93MDZ2ckdDWXVIWGpjZ3FPWGk0bWVYcEd4R25obm1nTjdYdC1DRnQ5UUhnd05KTVNyTWFFS0JTSXItMnRaWXU0RWVlMVFXOFdKTFcyY2ZBMXpiZmJFcGdqQ3ZrYzFGaldCVDZsVFFKdE9IUVVMejRpampXUHFoUzg3T0VJU1MyWlNrT0NJTUdzclNmZ0tUZTdHa1Etdmc?oc=5) · 11.12. 01:50
+- [China's Oil Demand Faces Sharp Decline Amid Green Energy Transition - PrimaMedia.ru](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xZ1llMmo1dFBoR1JnUnliYXRRMXVzWkh6MXdwckpjeEd0TVZaYURSVnVFTEpiR1NhX2lVeWI2eG5YazZKNmE2d01vaw?oc=5) · 11.12. 01:19
+- [Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5) · 11.12. 01:08
+- ⚠️ [Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran War Is Now Testing Their Oil Alliance. - International Business Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3Vkb0VHYmZTYUprVUUyRlBxbzc1QzlwNmRxX1h0d0FIVFpuRnJZSVFVVE5ieUVnX0puRlI5YjhBQ0NtZnQ4Rl93cWhkY2FBM0FIQUM0QkdfMkQ0MFB3b0lobnc3Q0xOQWhYbVdfZXJJTUcteDZxWTNxN0E4MDRaNzR0eGFrZw?oc=5) · 11.12. 00:23
+- [Iran faces its toughest budget in decades without oil income - Iran International](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IWno2Yno2TlVRT1lQc1d5SmtCdUY4bUFKQWdGVURlam9UVkNpSG1TVUQ3b2lsNE16SGJjYndRaTBIUnpJSFI1UHpHN1pzeDNncUE?oc=5) · 11.12. 00:16
+- [Energy shift to drive sharp drop in oil use - China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5janN3bWVPZGE2aGcwRnZFc1NIZFVQY0JFQWxIRWgzdHZkRWIzLU1jLWRuc2hHUEM4S0FseDNLYjhoczMtZ0M1MjZlT08xS09CYnJsTmstYmx6SU56RjE5QjZhbUFhdkdLbmRVUlFKN1RFSjJmRE9jRUhaaGw2dw?oc=5) · 11.12. 00:13
 
 ## Zölle und Handel
 
+- ⚠️ [RAW: SC: ANDREWS: TARIFFS 'UNSTEADYING' THE ECONOMY - Local 3 News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeUZndnJMOGVmcXpZRnVsRjVwNTNxMEhqZEdaSUFKdGZSYlZMT1NfNWo1S3pDSm5zSEw2MTRPMzZ4MmNLWUhCaGswTDBkaENnOTdrTjNpX3UzdTZsVnFtOHhqejJVSVFOWW9XWDgxOWtkdDdTQUxBUUFocU84aHVhNDFzTzFVMW5CSGl4Q1ZQbU5EdjdCTFRvekxrVUJYbjh1MENkYjYtaERmVmJMMEdJUnMzOHBRNWx4MnVodHRFVTJOdGJQV2h5VENKLTVZWURfOTNxZW5B?oc=5) · 11.12. 00:56
+- [What a trade deal with the U.S. could mean for the Canadian dollar - Financial Post](https://news.google.com/rss/articles/CBMijAFBVV95cUxORXNLbC05SThnM2JJOEJLV3A3dUtRWUhCcFZISzBJYUJ3RkQ4bEhNTUhlLVE3MjY0NTdZaUVUMURPRmlsSDRRY0dwQVN0OVlwRFJsV0lRcUgxMTAweXZrZWxLcjZqdlVKS2FxLWVTREN2VWVMUHAxWG1Ua0dva0tjaEFjSGc5Q2NQQXZGbA?oc=5) · 10.12. 22:59
 - ⚠️ [Congress Will Tackle Tariffs Next Year. The Only Question Is How. - The Dispatch](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGVxZVlxMDlOR2NFNWQ5bllWckdZMmItTlU2SGRsd05uZEJDN25UdXpNU1c3TnhSajRZQVFOVllyeTdTb2hZVHNnOXZfd19OaHNYQkZlekNVMmh0LWUzRXhtWC04SDZuOVdrY2NpQ0poTzAxem5YYm1nX0stenFTd3o0WmdwZEVnMzV3?oc=5) · 10.12. 22:02
-- [What a trade deal with the U.S. could mean for the Canadian dollar - Financial Post](https://news.google.com/rss/articles/CBMif0FVX3lxTFBTVHpVSzM5NFROQWZjZWdkRkExRjNEMDhLSFNWZy1rTkR2ZzQ1U2lHQm9NVWlkRHBDR1VrWXozOVBfZEtDa0E3NUtkVU11QjdqWFpRVlY2a1haSjEzejJobElfLXFWTHNLcmFDSzlkWjJpZjk4OEhuZEtHMjFpSHM?oc=5) · 10.12. 21:03
 - ⚠️ [Higher US tariffs erode India's trade surplus: Report - The Economic Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLXVMSGs1MHhVcGhFVHc2MFN3V3pYZ2J3Skoza0l6R0ZlNHA2RGFpdS13aEw0UHI1bmpHR3pSTzFlWmlnV251b3ZvN0NFZ0FCWUtIRmlEaEFsOXNkbU9KQU50N0RldzhDQ0ZHSWNOb3NnOE8wb1NCcFk0R2R0RWdob0ZNMkNvMktpR0FfZ081Yk1YZ1E4dkJkRFNXNUVGN2VyeDctTi15djhFZXBJTlJhNjBkQ0Z1dGpYc041UGQya19wd0prSHRFZDhtNVdOWjQtVkNfZms0eU80TmNCNmxMMTlIN0dJSjVxLUl2NEhZZnpLZW1RV1c3eUNVeEhsUdIB9wFBVV95cUxOb2JORHlLWDgwUUpfTE9KRzNScjZtUzF2M0JQTEtYTFkwNUN4MHdnaHdqSUpaazA0STJ2UEtSODg5WjR0OUxjeEp2NzNydXZEdm5oMF9Gd1VBejNqVFJrRndvT3ZvRlpfWHN4UXBVTmlzX1hpOWhMc1IxY2JkMk5xTUtwMF9WWnFTRVFxNnJvMjJYNUJVOERyVWpmT1dfenVjeHhOdmQ0SDJNNmY2VkRqQkRzcloyMHRsYzFJT0xwc1VQYy02QzJOc1lXQ1hFaTlPbmR3eEE3NmgtTDFGdGJDRlV1VG9oNTlTdUlEOVdhaTNLRG1IaXBv?oc=5) · 10.12. 20:30
-- [CEA Nageswaran optimistic about India-US trade deal, says agreement could happen in near term - Moneycontrol.com](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV25uakZDbVJqUkgtTEZFeG5Vd2laN28zYmJVcG95UW5SeW92OW5CUFluVktBelNHdm95NVgzTW8ybjF5ODdqa0ZKQXlUbkhQN0FGYlh4QXRMbU1rN3ZNQkJEVUZXdXBFR0I0bWJYZWdNYVZGZXZ3NWxBcmlUc0w4QkM2a0RDcEtzSVRPWWNITkctVDdjMGFqMTJzajk4UF8zTk1rZzhNXzQzeE5MNUlKZEh1bEdwN0NPZVowc09HVGJ3amVXTUV5M3FuZU1haGVBamNqeXFYbVI3Ums3ZDktMHV2STR0QnprUG9jQ0xB0gHzAUFVX3lxTE5VMlJ4SDZwWG5VdHV0SmFXYXZfUjB2WHlNSTBLV1dMMjBLN2oxS2RtUkVtV25XNVlFM3ZCQW1ZQ0pWOXBEUGVuU0ItR21IY2E2SmpUdjhPbnRXQVNQd3Y3UlNUVEwxbkFkeHFtMVNLb2RWSk1uTXM4d2JfSWRaS1pLUERqOHRuNFBMVkIzbEpoa0d6dDlTYklZM1NNWjUxNnRISHNMOEZlSnpMZl90MWY5NzVqYjhYUmJOVkdkMGNVUHB1alZPVWI4Q09ZbWhRVl9LWVBVYlhta0ZzWUhOVzVGRTBEUHo5VWhPeFUwM3RYWTRGdw?oc=5) · 10.12. 18:38
-- [India-Canada Trade Deal To Be Sealed? Envoy Dinesh Patnaik Shares Details - NDTV Profit](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnF0QTBHRGN4ejl0dVZYSDRLWkRxbDltc3cwU1A3ODhoX00yVWNWS1ZDU2ItelRyUzMySllfNERqeW9vaUFLZVBpS2RfS3BZdWRIT1pUWGhvdldzYmxLMlB5dGN1UDAwM0FrcjVuUW93a2dkQ2ZFU2Z6MXFxa2l6V1V2TEtqTmNORkJidGE2RkNHSGtFRDVaTnBpYkZNbzdvWE04eG95QXRwOHk3RHhoVkNnVmpoR03SAb8BQVVfeXFMTTRobmFGc3J5UTJ4czRIdklJUW5HVkJPOE04eldtNjQ2ZDJnQnB4X2U2N01jQmljZXRXWGtyVFBWXzVYZUtXQzBiOGFtVmlxT25VaUVMWmV0dGpYVlcxNlYwRkpIMmlicFNhSHd0eDR2VzN5MTVicEs1QWVVb01PMnNsem5pU21Oc0tlR0pqZldmVVcwX0lHRHBheE5HeEJZSVhENzIxRmNrUmVNNzYxQWhyMjdFbXBmYTBYdlQ4SW8?oc=5) · 10.12. 18:22
-- [US markets down as inflation worry grows - BBC](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jWnNQLUozakdrTHhiamdvZF9BcHJ0UVVMa0otZ1dILW85cW45TENYMHNvN2VWN2w0V1lhREMwWndpVUI3YlRSajZwOGxnWTdsUW5Bbk51MXU?oc=5) · 10.12. 17:05
+- ⚠️ [Kash Patel Purchased Chip Stock Fund, Including Nvidia, the Same Day President Trump Paused Tariffs - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1BQkZZSzUtd2NYamVhLWhwVXpSRkRvbmZQNXU2SG5QVmtXZEc5SlZ3d21wajBiM2x1T3JObmlNMUI1V1NONV9LdWxGSmFWYXl4ZzBaQkdrME53TWJnczRuX2cwdjl6VTRzaU53enFOa1BnNDlodC1lNXJzb3FTTHk4eXU3YkNqRW01dXROdHhDNlVTbl9UMDM4eDA?oc=5) · 10.12. 19:20
+- [What a trade deal with the U.S. could mean for the Canadian dollar - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYzBNcW11V3kxbjVmX2dheGtKTUxyWjZuMmVRU0lEZ3ZxNnhCWmpNdl9mMjhTT25LOVpESFlrSW1zaktlaGoxejdDenRLRHlzR0lrc29uZkJ6ZE44dUt3QXlrcElfRjY4Wk1FT195QU9Bb0NpWFc3VkZhVFg?oc=5) · 10.12. 18:49
 
 ## Fed und Zinsen in den Nachrichten
 
+- [US inflation fuels rate-hike bets, gold steadies after sharp decline - Crypto Briefing](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmlwdFdBMDBaNV9CWkVyYWduWllncmxKZ0ZMUUhBWGhkOTZFYVBZbjRaTFdDdUNEbkJqQURmaTZLQWRBNm5fQUxFZDZmZnRXbURneG1qMXV6WC15cnRYSjZ0cWxSR1M4R0JIOW1pd0dFVzlnZWZIME9KV0pTcExxNXpQeHg2ZkNqQmU5M0dvZm1mcUVGM2NDelZhRQ?oc=5) · 11.12. 00:59
+- [Fed Rate Outlook 2027: US Inflation and January Decision - www.equiti.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFhNTC1Tenp3ZnN5bkxfbHhKNHVrRi1RS3hmQU5ab2tDRk1ZWXNEQnRtYmNOZ05Wd1RieTBzTnNfWGktMUpkYi1EaFU4SmtJYi1xQzk1RU0tWjhkZXlVQjVMTEdCVGhsREVwNDhyVjdPbFc5aWZYbHVkVU5aNWUyLURxNjlyUU1nUEZDVmpBOXE4V0M3dkF3RFFsVWVpak9XLXc?oc=5) · 11.12. 00:41
+- [Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets - Bloomberg](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5) · 11.12. 00:35
+- [US stocks fall as inflation fuels Fed rate hike expectations, AI woes hit tech - Crypto Briefing](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWFNpajRGVUZqdUpCZmVyMkN3SHdqTGh5dXZrU2lsbGtyODdJMHpiMkJjVHBqSUxJRVllZmNLQUswdnEtRWVTMFlFR0FqenFhQmpoWFFIVjJNb1FOOGNuVGEwUTNZTllLSEZ0anNkUzdJN05uVUpfdXB1LXJ3Yk5RTG43TXlid3hZd2ZWek5FSjlDOGpZWVJBOXhlZ19VSlBDc2x1bWt0c00?oc=5) · 11.12. 00:34
 - [Gold, Silver Under Pressure As Fed Rate Outlook Shifts - Forbes Middle East](https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0tsSThBX09mQXVaaTFtal9XdmxsaHUzYk1pbkJYdjJFSGx5MlJTR2x5MlBrYkp5T3AxeTlBUEQ2cmZpN0hjb2FhZDJIYlQ1RmJiSThQQ3lqV3ZtU2ZMd1l5VHpMdGJLcXZJZHU2cGE3REJsUjl4RzVUbUJHVWMyMnhjbXNxRzV4ZE9vYnZRUm1hM0xvZE5fc2gxbldUOWlnTjU3cG9HRmVDajNNQzVqYQ?oc=5) · 10.12. 22:44
-- [Trump Blasts Fed Rate Hike: Stock Market Wipes Out $2.3 Trillion, Says 1-Point Rate Cut Would Save $660 Billion - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9aemg1S2p6dW56MGV3SWRMQWlSaTAzbnpyM1p5NTBTX2xMcUVVcFphb1UzUFR2dDBoLXVJdHh6VWpjTmVfNHl6WVJIbWpjdk40a2VvbGRxNTlzbFBralZOY04xbG1uU3Z3djYyYmRJWEpoU2pjeGc?oc=5) · 10.12. 21:35
-- [Rupee ends flat, forward premiums slip with focus turning to Fed decision - cfo.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkpRYVZjSlBBR01KY3p3Sm5TV2k0RGNKaFJsd2hTSkxQeG5DZUpieFBGNFROeFJ3QkZIekJNYUp0WVNiRlRoSnpfX080MC1PZGF3anQzQXQwR0tmal9NSE9kUktLS3lvc2xpazF3MTZsUFZTZUw3UVdtWkJia1RsM18wbUloQ1dyU1pVZE52UU4tZ3RXaVk1ZVIwMjRLY2l6UkpGajZ4a0pib25KUzhSWjJkWi1ZY05vd2lVVVFpWFNjOW5VT2VJ0gHMAUFVX3lxTE1FX2NiZGl5RmtQZFlMTkFRV3VOQlNSek1YZW1RbWVIczBKLUFvMmlwU1RtWFdlVl9kdmVXdUo0NnBnc0FIVXN4YWNvSjBJQ3Y4cnUxTlM1YjBjNGlTY0g3SEpmN2RPbzY2bWc4UlloS3hrT05kMWc2YnFQNENlbmVkdFdycFdEb0w5M2RVV1VjUnpUWTFETWxMd0YxbU1yRnhKaXBNZkNtV1FxQXNWUnhzZ0huNU90S09BN2hqeEVLNy0xa19LTHlyN3lqRA?oc=5) · 10.12. 20:52
-- [Trump says Fed rate hike erased $2.3T from stock market - Breakingthenews.net](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFJiSnJFSFdoM3FTSkFGUDZZbGZHVzkxLU1FaGRITzJiVDZSLXduSm1hZWpmX29ORzNfR1hPSGl4TncwY3FhVzBQN1ZyWlZ0b1piRHF2WFd0dnEyTFRjVy1lYWh5alB0WWhJZmZkX0doRk8tMHlXQXJfa3BSMkJEUF9XR1Rtc1pDWXhhWnR1NGtZNEZBMUd6ZzFZTHZCaEhCZXdMSXktZUY?oc=5) · 10.12. 20:39
-- [Trump: The Federal Reserve Board just drove down the Stock Market; Their Interest Rate Policy is INSANE! - Forex Factory](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSllPVXZINW5nYkRlNWxHMk9xR3NDbjF2ejZrWll6THE5c29kOVdJd0d0endqZEJJM3ZrZkdhTUJiVlo3S2NyYlFrZDU0cm11WHdoUE9GR2VDY05zcGNXYll0eGRUQm1TNm1nMXFKZFJIVlZrZDZqR2VZS1UyYm9mSFZ3ZlBqWWl4ZzBmLUp6Y0hQb2fSAZgBQVVfeXFMT2o2YjBabHhGVzI3bkFlVXhYNTRsSWViTHZ6Tk9nWXA4WlZVRFJCSXlONGxoOEZkWmZKVF9fa3JUUWoyTXlkWEctZmVtZEExQW1iTF92RjQxQUNyc0U2UkVmaWx5cHFvSEFZSFNlbEl2alN6MDluRy1lVjhRU1ZSNWtkS0tBV1B4bHluTnVMbk9lSHlZcUUxQWQ?oc=5) · 10.12. 20:12
-- [US Inflation Holds At 3.7% As Crypto Markets Struggle - Cointribune](https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0Nla3pSLVFRRFFUMUExY0FOOFFIQ1ZYa0hLYmVZell1Q20tX1ZzcU9zMEhCSF9CYVFjODFEenZmZjFmWnh5NlZKajMzejU4SkJXT2dobkRVNWJfWVdoclAwZnlJN0FOaFZBYzZLT18xdkdROXdfTTNZRl8welN5eE96bElLVlBzcFc5Qw?oc=5) · 10.12. 20:05
+- [Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets - Bloomberg](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTFtbTFQSlZBQUlSTmhPbU9kQTNOUUNveEttOFVoY0thYXFLZGlZdjNLNjM3YzBMbW9Sc2VlSnNKS1FTa2k2bGc0cTVaZHVTS180OURzSFY4dkdsS1hLUHBweDk3QUZFSVdCM0tEbVlidW1ib0ptak1STy1VUVJFdTNGSDZtSmgweTA1a2hHano0WE1YSVk3d3RxVFJ3ZXZBRThIRHNkYlZLTkRTc2FNM1pB?oc=5) · 10.12. 22:07
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
@@ -81,7 +81,7 @@ Angst-Struktur: VIX 26.2 gegen 3-Monats-VIX 25.8 -> **angespannt** (kurzfristige
 
 ## Was der Paperbot heute vorhat
 
-Konto: $90.181 (Papiergeld).
+Konto: $90.205 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
