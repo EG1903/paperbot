@@ -122,7 +122,7 @@
     "grenze": 0.2266,
     "ruhig": false
   },
-  "run_day": "2026-12-10",
+  "run_day": "2026-12-11",
   "swing_alt": {
     "vola-1x": {
       "start_wert": 50000.0,
@@ -149,9 +149,10 @@
       "seit": "2026-11-09"
     },
     "sp500-ibs-3x": {
-      "sym": "CASH",
-      "qty": "0",
-      "seit": "2026-11-24"
+      "sym": "UPRO",
+      "qty": "204.684334511",
+      "preis": 109.690319,
+      "seit": "2026-12-11"
     },
     "sp500-wr-3x": {
       "sym": "CASH",
@@ -215,6 +216,14 @@
       "nach": "Cash",
       "qty": "170.519559352",
       "preis": 126.23
+    },
+    {
+      "tag": "2026-12-11",
+      "teil": "sp500-ibs-3x",
+      "von": "Cash",
+      "nach": "UPRO",
+      "qty": "204.684334511",
+      "preis": 109.690319
     }
   ],
   "ausgleich_monat": "2026-12",
@@ -222,22 +231,22 @@
     "nasdaq-3x": {
       "an": false,
       "sym": "IEF",
-      "datum": "2026-12-09"
+      "datum": "2026-12-10"
     },
     "sp500-ibs-3x": {
-      "an": false,
-      "sym": "CASH",
-      "datum": "2026-12-09"
+      "an": true,
+      "sym": "UPRO",
+      "datum": "2026-12-10"
     },
     "sp500-wr-3x": {
       "an": false,
       "sym": "CASH",
-      "datum": "2026-12-09"
+      "datum": "2026-12-10"
     },
     "gold-2x": {
       "an": false,
       "sym": "CASH",
-      "datum": "2026-12-09"
+      "datum": "2026-12-10"
     }
   }
 }
