@@ -1,4 +1,4 @@
-# Briefing 12.12.2026 02:26 Uhr (Berlin) · 20:26 Uhr (New York)
+# Briefing 12.12.2026 08:37 Uhr (Berlin) · 02:37 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -13,17 +13,17 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7082,75 | -2,1 % |
-| Nasdaq-100 (Future) | 26348,50 | -0,5 % |
+| S&P 500 (Future) | 7068,75 | -2,2 % |
+| Nasdaq-100 (Future) | 26322,50 | -0,6 % |
 | DAX | 25315,60 | -2,3 % |
 | VIX (Angst-Index) | 23,25 | -0,0 % |
-| Gold | 3753,40 | -0,8 % |
-| Öl Brent | 82,74 | -8,0 % |
-| Öl WTI | 76,95 | -5,7 % |
+| Gold | 3743,70 | -1,1 % |
+| Öl Brent | 83,04 | -7,6 % |
+| Öl WTI | 77,20 | -5,4 % |
 | US-Zins 10 Jahre (%) | 4,88 | -2,4 % |
 | US-Dollar-Index | 105,49 | +0,8 % |
 | Euro in Dollar | 1,08 | -0,3 % |
-| Bitcoin | 47348,96 | +0,1 % |
+| Bitcoin | 47545,25 | +0,5 % |
 
 Angst-Struktur: VIX 23.2 gegen 3-Monats-VIX 24.2 -> normal (ruhig).
 
@@ -46,42 +46,42 @@ Angst-Struktur: VIX 23.2 gegen 3-Monats-VIX 24.2 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- ⚠️ [Oil falls on US House vote to curb Iran war, Netanyahu departure - The Business Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEVqTm9URng2Z2c2SXdDeWo5eUtpMnB4bXZtaVNqYjJLWlR2YjRrZ25EUkw1b1lEc0lxU2R2N0ZJUFJ0X3Rsd1duQVRzRk5NZ1J1TXBfZE8xMXJoSkdINERROWVMV21Gd3BKcGhucjBldFc1NHNESEhkVnFJeXpTQXNqbFROSjd6bzhsMW9rSjJBcmw5R0RES2Zxa0tpT3o1N3ZqNDI2LU1qN0xo?oc=5) · 12.12. 01:39
-- ⚠️ [Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war - Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YZWc4N1Y4MXZiWnlwVkd1WlQzVTIwa3ZXckVQdERCV2FjUUFlYjY5MWsxQ1UzcFJ5WHlZRHcyZVAtN2NfNnVwbXhrNHl3NnpsZUxleVQ5Ukp2VFk1Tk1N?oc=5) · 12.12. 00:37
-- [Grains End Lower Following Collapse in Crude Oil: Market Fades China Biz - AgWeb](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3o0WDFvQzBURlp1MENPZDVqQ2pQNnJhZWltU054SmhJMXhhV1JrcXZpYlJ2YkpudzB3SVdqTzJ4dUpCaTdDSkRUakRIY0VHZlphbFNzT0NrcjJ2QUVhYkRkNUYtTG1VbVotTWRpR29aM1M3NHZfLXR0OEZSc3hxbW5nc3c0ald0MWpJYXVMN0pMaHVNRC1Sckc5Rm5mOG8?oc=5) · 12.12. 00:32
-- [Delta Soars 7% as Oil Falls to Four-Month Lows on Easing Middle East Tensions - TIKR.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9ZSi1GbWxIU1VmdW53VWFMbzF1YW9JVHZQcE1ZemVFb2lZZ280THptRFhvWE5oWW1wRmV0eF9VblRieVpDcHo4dHR1dTBRWklLNDBLeWR6WVQzczdLbjVmWTAzd2JWMkhDNUVBZHNVRUxtZlJ6dFljTzhkaFJfWl9aRFdDU240dWdiTV9zbk5SamJadmpfQ1B6d1p3WElXb0xrNQ?oc=5) · 12.12. 00:13
-- [How Russia’s Oil Outpost in India Is Sending Fuel Back Home - The New York Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1QmVZWGdwMzlUeUNVU0RPeHJJVjlGamFGV1FrUWJWdDlYd0JielFHeWp6SHBqbU01ZFpLLWlTZFVyTGNRQWJZeWFCVHhvNXNYY0V1OFFrelNSTkVzemxTbFlaOVRDX2wwdnJOM0pVbkVpRF9FOGNIVHZvTGg?oc=5) · 12.12. 00:08
-- [Is Iran’s Oil Periphery Turning on the Islamic Republic? - The National Interest](https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1prSktSN01NNmFaazF4RVQ3QVduM3NzZWNIaTVWc0RtWmxFQmdnU0QxSm9ZQThOM0dUVGtPT0FZQXFnSjRhV2tnQm5PVXB5RDdqNk44MkNkZ2M1UnZmR21wcnRWZVdCRkQ2dVdMWE41YWF6cllxUXhFb1UtT1gxeTk3bUt2LV9ESVZWdUFvTHpvSU1XamgwR0tqSTZhUnlhaUNOcFJwYm1ScF8w?oc=5) · 11.12. 23:30
+- ⚠️ [Iran war and energy price surge could weigh on stocks, The Globe and Mail says - Digg](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OUDVFSjVpZmNNazdCcjdDTUgzMnFpekZWLVdOZFlZcl9LdU5YN3ZEcUhBeGhfSVhMWHJpVzJiNXdaQ1ZsODJmRkt5Zi1EMlNvOVE?oc=5) · 12.12. 08:18
+- ⚠️ [Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz](https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5) · 12.12. 07:55
+- [US Naval Blockade Collapses Iran Oil Revenue Sparking Escalation | Naval blockade - YouTube - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE82ZzE2SEZ1Y1lOT1BsT3NoSkVqeEJyY2szdTFMUlBBdVJ0MUMwR2pNNzVUeFJSOHZMTU1N?oc=5) · 12.12. 07:47
+- ⚠️ [Crude Oil Falls Over 6% as US Vote Eases Iran War Fears - Business Post Nigeria](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHp6bGVLNXc5SG1ZV1NmSHpuSXJ5NFRTV0ZJem9jUFFmRC1iQXVkS3dQc3FJcktjeUFGN29jSUI1SjVVUlJuYklUUm5nT05oOUJ2N3NkdlI0YjFHZWRWUlktdmk3d0JZR3FxeTBGRVQ4NDJianZIOU1tRy16SmN4WjJjR2NDbzRHb1BORFZyejE?oc=5) · 12.12. 07:38
+- [Oil prices fall more than 5% as Middle East tension hopes grow - qz.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZU1DVEY0ck5vWFJDelRvQm80eE1xdUR0VmR2aF9LaXhCYmM1MHJvVkllVlNEVzdkNy1haDdiVktaWTNFcnVwVW1nMUlOVWQ1Q0xiYzlHUjN1bHhsb3VqSmdOTmJna2FjRjBHUENUb3QtX1UtTzE2eEFJbFhhRkliSkNIcmxRUFpaZERYclZPSFc4OG5Pclh5R1dmM0U4VmRodmpLTm1HTVpPOGhVaVBnTUJsSmZ0ODZDWVo4LVRGcEo4azladVRB?oc=5) · 12.12. 06:46
+- [Iran’s Pars PDH project reaches 31% completion - IranOilGas](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlN5c0ZmV1lVcFVqeVZpQURiWWxocE5vY1QwNG5wdkNyYlBUcnprN1BGTzl4RjNsaFpRR3cxNUR4dldsZG9xLUp0TGlad00xU3l4LU1VQTNUNm5iUkR2UWtQUXo4R0JPbExtSUJJSEQwUEtmUm02eml4Z24zcy16eXVyc3p2UWE0TE1VdV8zdUtILUstNXotQThzRWN4ajYyblI0dzZnTkpjQkV3azc4SFZiZFYwSG8?oc=5) · 12.12. 06:02
 
 ## Zölle und Handel
 
-- ⚠️ [Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjNUdi1oTUpnelJmUHF5akxTeWd2OXpaYk5QRHRKMjdHMzFpVExNc0NSRzdnU1RCZ0dhM0hoOUpSNS1KSkVJYjdJU3h2ZllWN1k5QVFpbWhOUHNZWURRTzVObi1TSnBqeVBvdHRmeHh0M05RVHc1X1BmUl9MWkJaQ0t4ZTU5OUd6eTJFdWNobDlpUkt4bU9VdmtWT2s4NGlyYURxZGRhMkdNV1FRT1lyTQ?oc=5) · 12.12. 01:01
-- [5 Questions About The Economy & The Fed - A Wealth of Common Sense](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTXhNbHctREZRc3U1WUMzWF9jbS1WWUpWeWlsYUxzYVI2WkhyUlFCanRtQUFSazFDX1diaWdJYUJIZ1FXdXdpSkdIYWJ2MmcwemFiRUhBRkJoOW5tbEFFQ0lwbDFqWDVMRDgtSm5FZlB5X2xxcGIxb21GNnMwZmZlcjA5X3RVZw?oc=5) · 11.12. 22:30
-- [Korea and Mercosur resume trade talks amid farm sector concerns - Chosunbiz](https://news.google.com/rss/articles/CBMikwFBVV95cUxQazNLMTV1cDI2MmV3SmJnRnJMVlB6TUZWYWtJcGZkQUZSMnlNdjM3RDJ4aUdnazZYVnBEdVBqWm5Pal96YVhPbkhBNVhGbEVpbXkxTUQ0OWpRTnNzNDVMcmk0WEowTDhCY2d4TVl5Y3Q0VW4xcFREeGVnNjluMTA4clhwZ3ZQZ1ZlWWhWZXpoNkNkdVHSAZMBQVVfeXFMUGszSzE1dXAyNjJld0piZ0ZyTFZQek1GVmFrSXBmZEFGUjJ5TXYzN0QyeGlHZ2s2WFZwRHVQalpuT2pfemFYT25IQTVYRmxFaW15MU1ENDlqUU5zczQ1THJpNFhKMEw4QmNneE1ZeWN0NFVuMXBURHhlZzY5bjEwOHJYcGd2UGdWZVloVmV6aDZDZHVR?oc=5) · 11.12. 22:00
-- ⚠️ [Morgan Stanley says brace for AI to reignite the US-China trade war - Business Insider](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5) · 11.12. 21:50
-- [EU-India trade deal divides Kashmir's farmers, carpet makers - DW.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjFYVFdwWVZNSEk5cHVtdmh3YWhXWHBkcVItZ0l4Y0IwckItWWNlOUlydElfV2NsTzJZbHpSVzhTZWVYSktqTFBlWklFM0JKNDBTS2ppZVRZc2hkLVNTZ3dPTXhMX2lQR1hiMUZNYUpNYVZxVkZkS3VCNFhVR0RUZHhuZXVySEY1Zi04bldSNnljUVNZVXBhamxkQQ?oc=5) · 11.12. 20:46
-- ⚠️ [3 US Steel Stocks That Could Benefit From Tariffs And Onshoring - Simply Wall St](https://news.google.com/rss/articles/CBMizwFBVV95cUxQLU16aHd3OFZORlpneDRHeGU5OE5IYWdsZVBicDZjcnN3SGhBTDhuQXVMN2tTZXNVd1NaZHBBVFlVNUZfUHhtRnduOFRWODJYU19Nd0hSWWhhRnZwVm5taDA0Mjdiem0wUFZjalVIMXFVUjdvTVVJWWJzSy03X2pNLWNSaXdFb0ZrSkpvQ2M4dEt3ZC04Mm1ZSUo4RWNzbGd1WUVDZy1zaVk3SWhGQ056Ung1d3lPaTZpQmJydm5ualgtVWJkQm9pZ0xwZ2pVNDTSAdQBQVVfeXFMTXlpTlRCMlZjMW5Kekp3SmUyUGdPWExidVpGRlQ1V3RfTGFVT2FiYUZmVU5wRnRNTkFST1FEYWJ2MlFaSWw5Qkd2aU8wTDBvQXpjVTRDa01RUnVRZmY4XzJVUFpEZzJRSUxIWGpVdjYtcGJGblVJNlRtbzEyMHJBeVN4bDltQTJudEpCQWM5R3NTSFlCUkEzVGxyakpQWm5pZE5ja3AtTE85SmVlaDhVWl90NzZRUG5ycG9EYjM0c0FsMVVBOEI1VEg2Ul9mX3NxSmNaeVU?oc=5) · 11.12. 20:12
+- [New markets in energy, AI, critical minerals: PM Modi says India-Canada trade deal being finalised | India News - Hindustan Times](https://news.google.com/rss/articles/CBMiggJBVV95cUxPOWJnTzVlbjg1aVVBVy1YLXo1MlU0czl0ekZCSWFnNnNVaVNlQ2ROUm5CRlQtc1pqUFlYNXRKVzRzeTdIQnFEREhwN2hwZEozQTRBT0llazMzbTd0QVdNY01qcnhuZlJ0VlJWdk9LVXE2OTdRQWlfelBsbWtaeVNBdTF6QjNHRGgyN3ZUNjNQLWdZTmVUNExMRWR6dFh2OVBJMGZwX2hWaS1QZDI3MVhRWWZMa2ZBYlF2OFJGaFFHOUZlVEkxeUZZY1c4bmlhdnNfVWlqV1BBenVZTVh5V05TOE5vNkx4YnNEeG9PamxxcEt1MWVxX3ZFaTA3U3NGQmlrWWfSAYcCQVVfeXFMTXdJMXlkTi1QQ2pyVnRReV9vSlBGNnpGQmQtYzlZd3NCYWRPamMtTXVLREFEd0d2d0M3a0VGSVYzTXFmRUI5cnlEZEpfUHp4U1BudzlHYTAzNEhrQ0owOU9yVm1GanJCRWhOdXlTeUtwa0FlcHJtZ0tUckVUaHpGV1lVS2FPczQ0QzFvbUFYNEtfQ0NERjA5V0NjMGRKRHgwbWg2QTF4Y0N5Z2N4a3JBaFRkS1Q1aXNaMnc1MTE4QkwtTnpxUjZBRFJLQ0FxeU1iSWR4RzZHdE5PUlRMSW9TZ3NqMlV4TnhxWDVWS25vZXpIbDBXN1lpYi1ONUZVSXRPdDV5X1ZBUzA?oc=5) · 12.12. 06:46
+- [India-Canada CEPA Nears Finish Line: PM Modi Says Both Countries Finalising Trade Deal - Times Now](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdGhzN0RXOC13enM3dmZxSVpWUVBqamRPbER0Q1VlS19xZjhacmJBclN6cFN1ZXEyakxoNlN2eGdGQmJtcFVUNTVIUTRPejM2YU5nMUVlWkM2eTVuTTFnZ1pVRDV0SU5KTVlSYWs5TXg1VXFUNHRUbWNHRE5MbDNjNHBmME43N2xzei1jaGlZSGRiUGx6clg3NXNqeU1EaDd2X0FSSmR3emVmbnRSbEhpbkFFU0FRMGlzNFRSeEFuNXpaWDhsWGEtcnoxd1ZkS2J4bDNuSWtRRG1DQkFFejVpRXBlRVUxaXdIc3RVbjhR0gHzAUFVX3lxTE1mbG9kcHhXMmNHVW9DVzJmNHhSa3pYTWstbjFFNFBwZFk5MzBaYkFUQlNKRWhTQUc4V0VXbklGYzI2NFBncUJVSlhMMEU0dWd0WG41Z3pMeElqQThBd2o4QW0xRUQ3R3VCbGVPeVplWU9rMUNPb3JXZGVWeWN6SkJTemUzbUJ1dTVRcXlxaGYyQlBySEFaR1JqOERydEdvQlVEUTBWWVJIWGQxbzZNdjNWRGJlQlVnb05VRUZrb20tMHVNRWswRk15eFRnUWtxX2RtMzVHMVRuejR0WjBNNmFqZmNlZjVFRTE4S3JkOU16cVJnQQ?oc=5) · 12.12. 06:13
+- ⚠️ [Tariffs, tensions and trade: India's T&A industry fights back - Fibre2Fashion](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmt0YmlWeGhCRER2M0U3T1RiWWFiTFdQSklWY004ZXpyWkp5MURDR1djVmFXVHJyZC1uUjFZc0M0dkpERWdUTllOeFR3Q0NPVnpnOXpjdkk1azk4UmZ0OTZLTTVEbzhsRGRQbG5tcTltSUhQemUyRWJrRjVBODB3bTY5UGxhVk9Zb2FJdDNKX3h4Y1kwMUdCQXUyeVRzRlVrU2kya1lFT1ZpaWJwenpBTEpvYnRtUjB6QkVOdGtnWVY2dUNIVDh1eUpB?oc=5) · 12.12. 05:01
+- [New markets in energy, AI, critical minerals: PM Modi says India-Canada trade deal being finalised - Newstrack English](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk55OHVmZzYtN0xvOElEUUxMd1hpMGM1U3I4R0ZDRHlsRFY2WEZDM2s5cUZPT3VSbkN4VllJYWFXeFhIYlRZZEtTdFhZblhmVjFXbG9MLUhpOW1QR015ekNqMndxWG5TY2NrTWRadTRwTXNfN1pxc1pQakR6eU5jZ3I2M2daM0VMMlBNREIyX2RhQkhJakdlN0VxdGVlTUNTZHdzMmd4bUgtTnB2RVpyY2dhQzRULTZ4V0FHVmtZclU4ZHZJQmZSZWtwOVJ6SndLUlNJQXRNWFZraGvSAeABQVVfeXFMT1d4Q09rNUFBWlkzcnFPNGFieHVMeU9qNkcxZE1hY3RmT1JMbGEwTnNlS2RwVEhtd2xiRUtuSmtDZlp1SEY2MUc5QlphcnpqNkZ1Q3dLb09CcTZRQWMwWUk5c3hYbjhqMldPRjZvQlZmX3dReU82LTYzNTZWZnhaaDVRTjNyRmUzQjEwakRlY2x3ajlzczZ6RHBPZkhuVk5MNjVicE92TTNoa091c01iZWJHWnJGN2E1QkpCa0xCQ1N5UkI5Qy1kTXlzUUdSM2ZvVVdXWG1MYjRET0haN25PT2Y?oc=5) · 12.12. 05:00
+- ⚠️ [3 U.S. Manufacturing Stocks Retail Investors Are Screening As Tariffs Return - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTB3RDVsZngwTHBuZmtXZW1HYUlJU0R0bjRGdmtHbWVZS0J6ZFFsVmUxMlhmNjlxUnl3MDVNTGNxWVBockFOVGYzUUlMTWtsZmZoSzV1b3ZlYVpTYjFHSGdmYlRzckh0QU1UaTY0UFhOOTFYWFpLaFJFem5NNnZKd1cxVEhlTUJ3ekl1SjJvSmp6c2RUeF9UZld3Yks?oc=5) · 12.12. 04:15
+- [India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions - WRAL](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaW85YzhlVzVNSzBIZ0dzbzlWWlhYc2h4TGN0UUUxR2FXYzd1S2xqWmxYQXRnU2hHMlk2SDF6NURqUlpRRHNUVDFxOE0tQmpZREJYRUJDNEhmMXZjNTNzZ2ZETGxZX1VCQVBVSXlKM2tWUFBuR1Y0cEF3ZkVpeWF3bzUxUkk1X2o4ZkJKWDdreHh3VjBZRkJwNC1ZTVdlS3RrSlhkREJIeFA1YjdneXBDNEYtemJvWDVLOWNHR2dGOXV6LUx3RERiM093?oc=5) · 12.12. 04:08
 
 ## Fed und Zinsen in den Nachrichten
 
+- [Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - Telangana Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE1INjh2TUtrRkkzQW1za0ZURHRoRU9GWkRuaWVNUDZhSGh1b0xRdEkwTnVCbXJoZXNoMVZEbHlGc2JWeEZKenRJdFBtRHdVY1o4TnJlX2hZQ0o0WUVMT1cxejdPZ1d1YnVrQV9Kb0V0SQ?oc=5) · 12.12. 05:47
+- [Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Stocktwits](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmtqQWRTd240azliRVNFUGoxMnFySnhqd0x1Yl9tM0E4V1R5bEYzNDVXcHJkcHlpUUJNdEc3OE8yRngzTFFoTTU0Nzg2RDN2QkFGOHlkWDJnOTdWU1B6UVEyTm1aZWR4MWV4NE5LVVF5cmk2TWtKV3JpN2oySmZETUUwcklQTHY5Qi1DcTRvZFgxTDJOTTlHZ21abmwzWVFPZW9ZcUpQcHc3ekFIaXpWdVotd2Q5VlJkaTNmNW1zLUlJeWV6cWM3MEJ4RUNwSFhhVGJpT3V0YWUwdHJFOElYcnV3dG8zdDB6U0p4aE9ndw?oc=5) · 12.12. 02:39
+- [Federal Reserve Resumes Money Printing as Crypto Market Shifts - Coinfomania](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN09pWU1Zei1Tam83Nk0tVDhmS2IweUozc1hnajNpVFRFOW84NEEzb3lnakZpWXpaT1hxYjF4Yk05QUEzV2Rya1VNTEx6OERnclRremJYc0NFTTJ5OVlibUtFVDB0a2NxNUhzYVlGajQ5cGdRWDl3UU1mQUtjcllmbGFuWWFJTUY2SDIzSUxyYUQ?oc=5) · 12.12. 02:18
+- ['I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom - MoneyWise.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5) · 12.12. 00:35
+- [Naira Faces Fresh Depreciation Pressure as US Fed Rate Hike Threatens FX Stability - Nigeria Communications Week](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM2ZUcVEyYjB3eWs5R1BJcTZONnBzRDJnbjlpb01yUmFEQ2RvUmY4NHVESDFPc3QyeTVFMjQzUDFaaEw3aVU4bWNNb1ZnQ2g3V0kzMlN2U2VmUVNMNW5lc1NhSFNsaXZVcjhvZlVKbTdQdS1aNFI1Rnc2a2hPaTZEVXRFa2QxZGZVM1FSXzdGbGk0UWVpYUVxNXZrbzRDZjY2aEFGcmx2VjlTQkxNWHFFbHRjM0gxWEVibUFQU3lXZUtQRjc2LXJteFdyQTc5UEJESVdOUA?oc=5) · 12.12. 00:05
 - [S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - www.stonex.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3V4cXdsRU9fRzNKeHIzMkZtT1RBdGZZRTlIc0owb2YxQ3lOY0MtdDVCbkhFaFRyRS1GMWFoZUlQRU1UUFEyVnpXMUFtREJtS1BOM2poeFhESG9GcF9oSXhVM3NLZlBBc1dSSGlVV3hSSUc4a1RWRExKYVlfTTd0dWw2NVE0VkxfNGVMNm5RLWcteGNDai1nRG9JRTl0OVdiMFpuX3dnTklieXV1Rjd6QkxrdnBPRlJSeGtIY1N5cGJDUQ?oc=5) · 11.12. 23:49
-- [Federal Reserve Restarts Bond Purchases, to Buy $10 Billion of Treasury Bills Before January 14 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zNDBETFhsTmE3UktfN2JVRmFHRUpBVlBTMmpnUnNFdHpCV1pLSDlBUmRZSi05bDJZVU1CQmZpeURPZEZLRXVYY09QME9oZ2J0SS0yVkhRYzJKd3MzVVNHNlBYVWcxUDFsMXlxLWxqNy12TGJlVFE?oc=5) · 11.12. 22:35
-- [Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets - Bloomberg](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5) · 11.12. 21:54
-- [The Fed Effect: How Interest Rates Shape Crypto Markets - ZebPay](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzlfTF8xcTRXdDNSMHlWOGR2SXo0TXduOTVJRlJhaEpZbGpGQ09tVV83V0N5NFR6U2l6bm1rWHdxd1BrWGgzZTZfZnRCSklEUXpqdS1QaEdETnppWGVqMm02RHJ2QWgwbDgwYXZVTGI1LTFIY3RNMnppTWdqVnQwcTBqbDlMWUxr?oc=5) · 11.12. 19:55
-- [The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm9Fbmw3aWZ3SUNnMjM3TmJJazdPMlk0ZzUta0IxZnJZSDZvNjIwZnZXNkd5SG5ONnE3RGFwSVhiVVpaRzZ5S2hBa2RvYktlSUdKZ0dCS2dCUnVFMlJENDhiX2RzNDZoLXY1LWRSZlFQXzItYk5ReEFzeFVVQmVNcmF4RHFSZ1EwY21xMlV1T2FWUm0yeDVOeW4wQXZtRUU?oc=5) · 11.12. 19:20
-- [Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5) · 11.12. 19:17
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
+- [Retouren werden zu "Mystery Boxes"](https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html) · 12.12. 08:06
+- [Was der digitale Euro bringen soll](https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html) · 12.12. 07:48
+- [Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2](https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html) · 12.12. 05:00
 - [Wirtschaft vor acht vom 11.12.1026](https://www.tagesschau.de/video/video-1699784.html) · 11.12. 19:58
 - [Marktbericht: Ist der KI-Boom zu Ende?](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html) · 11.12. 18:12
-- [Pflegereform im Bundestag: Wer künftig mehr zahlen soll](https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html) · 11.12. 17:40
-- [Statt Automontage: VW will Chips in Dresden entwickeln](https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html) · 11.12. 16:15
-- [Spritpreisdeckel kommt - was sich an der Tankstelle ändert](https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html) · 11.12. 12:32
 
 ## Was der Paperbot heute vorhat
 
-Konto: $90.329 (Papiergeld).
+Konto: $90.322 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
