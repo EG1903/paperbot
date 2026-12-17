@@ -1,4 +1,4 @@
-# Briefing 17.12.2026 16:01 Uhr (Berlin) · 10:01 Uhr (New York)
+# Briefing 17.12.2026 20:40 Uhr (Berlin) · 14:40 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -12,72 +12,74 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7174,50 | +2,6 % |
-| Nasdaq-100 (Future) | 27273,25 | +4,9 % |
-| DAX | 25076,71 | -2,1 % |
-| VIX (Angst-Index) | 21,58 | -7,2 % |
-| Gold | 3692,00 | +0,1 % |
-| Öl Brent | 86,97 | +2,6 % |
-| Öl WTI | 80,55 | +3,9 % |
-| US-Zins 10 Jahre (%) | 4,97 | +1,9 % |
-| US-Dollar-Index | 106,38 | +0,4 % |
-| Euro in Dollar | 1,07 | -0,6 % |
-| Bitcoin | 46019,50 | -3,3 % |
+| S&P 500 (Future) | 7239,00 | +3,5 % |
+| Nasdaq-100 (Future) | 27544,25 | +6,0 % |
+| DAX | 25175,51 | -1,7 % |
+| VIX (Angst-Index) | 20,39 | -12,3 % |
+| Gold | 3728,70 | +1,1 % |
+| Öl Brent | 87,63 | +3,4 % |
+| Öl WTI | 80,86 | +4,3 % |
+| US-Zins 10 Jahre (%) | 4,98 | +2,0 % |
+| US-Dollar-Index | 106,12 | +0,2 % |
+| Euro in Dollar | 1,07 | -0,4 % |
+| Bitcoin | 45880,84 | -3,6 % |
 
-Angst-Struktur: VIX 21.6 gegen 3-Monats-VIX 23.1 -> normal (ruhig).
+Angst-Struktur: VIX 20.4 gegen 3-Monats-VIX 22.2 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
+- [Federal Reserve Board issues enforcement action with former employee of Heritage State Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm) · 17.12. 17:00
+- [Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm) · 17.12. 17:00
 - [Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm) · 16.12. 15:00
 - [Bowman, Introductory Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm) · 15.12. 13:00
 
 ## Weißes Haus (Präsident)
 
+- [President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights](https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/) · 17.12. 17:02
 - [Congressional Bill H.R. 185 Vetoed](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/) · 17.12. 05:58
 - [JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE](https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/) · 16.12. 23:53
 - [President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami](https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/) · 16.12. 21:30
 - ⚠️ [“Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool](https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/) · 16.12. 18:41
 - [First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law](https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/) · 16.12. 13:12
-- [President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America](https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/) · 16.12. 04:20
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [Iran hits at least eight oil tankers in a day, sources say - Internazionale](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWZfdDZVZWE1RzZhaTlscUZNNXBlSURFcXJ6c2VFNVJ3WWxOVnh6ZDc1VzQ3RTBtbVY4b0pOVFprTVUtMUlLYjNYdndsOUlUY2FCc0NmY0JMREdhSnI2Ykd2UnJRbDhTX3l5VTlRUk1KMUpIU0xpTDJLY29RdC1qOEw5eFNsQjd0dFFmcmRxLUo3NmZUQnJDalFubFJOMmg4MVNLdmhSYVZIUDRIM2xCNGVMcE1vYVhFbVMxLXFB?oc=5) · 17.12. 15:50
-- [Trump’s oil-for-fuels swap with China would be a win-win, analysts say - The Star](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHNxajJDTTBoZDlRTGpmMWwxV0p4eDlXZmRzTDBZbDdWNG5NV0kxZFVEbzFYRE5iMEJ5dUlKRE1EcmNNUDZzcWJEak05V3dXQXhVcmFqdVNWa2hLenl5SmhJT1B0am5LRW5QRmkxR1lqMGFRRzczZV9FeWFFNGtoQXlVT1FoblNidGZ2aEhUVV94Y0xyWmVIaHMzLXNaUVVubWdtbWVJekR0ZWRvVGRzMzhKRGo1VVV0bXlJRHdnYURobGZpUUZoTlJTUQ?oc=5) · 17.12. 15:43
-- ⚠️ [Russian-Insured Oil, LNG Tankers Face Services Ban in New EU Sanctions Package - Insurance Journal](https://news.google.com/rss/articles/CBMifkFVX3lxTE54QVl4YnM5Tk1qQnMwVzAwWDFRX2J3U3h3STJnd2E5eDkyajBWYjhDNlo1dWdHdG9wRzhuLUxyZkw5WnNHclBPTE03UVZpX2FQR1hXYzhvbWYyYVFGVmtESW41dDZTQktTLUNJYkpzQkg2YkFWVWFlUnloakFRZw?oc=5) · 17.12. 15:39
-- [China confirms trade truce extension as corn, wheat and soybeans rebound in Chicago - AgroLatam](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWFBeThYTlBiY1NJS09ud08tbVo0YzVYTnNqZmROWTlsRnNOWjZLdnVqa016MzZvZmJfUjU2ZWJ3U1V3MmtIdjdLdEJCeEpZbFFLU2JjcHIxaVlxZ2poYk9kdG5xcC01UkR5VFhidXl6TjltY1FobmhwZTd2b0phYUpQamE1SlR5OFltRGZwX1JnaGw1OWtZMHdpLUV6cnFaOFlDTUVJbk96WjZEdXJNLV9WcTBSVjh4Mnc?oc=5) · 17.12. 15:26
-- [China has found a way to replace expensive oil: this raw material in Russia also has an abundance - EADaily](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYTdDVXU1OGhSbzFpQUF3N01fN0RteE1hWjRKT0JscVJZaVNQcWk0bkZDWHRDR09lZzljVXp5SzJNdUdaSkJXSW0tU0xHN1VOdUtvc1pUVmhsME10NEtLamJfdkp4Skcwamg1ZGJZVDNZS1d2MTZEdS1pM1FISjk1WnlHR05Wa3lkdzVtVng4ZnB4VWZTZVZibVI3dy1faVFvVElScV9GdmZydlFtYWI3a2FHcFdkVjFiMm12MDBWaTFOUTR4djN4N1FGWlRZeWRO0gHUAUFVX3lxTE9LdnFtR3E1T1hKTFFKRHFVbGVzWGNfX2EzZWhkMVpiLXhlVkRaVVh3RFZTcVdxUENQSngyWlY4am5CcnRMZ0Z4UXBHWmRGOXZQZWhud1VES3VBVWtrWnBGRUFDYWl0YlMxVTJTZXg0a1I5SXNNQmI1THNqWm15SE1Rd1dfZ2U5dzlIQTQ3Sl9reE5FU25OZnVnOGJlOHhZbk5DU01QVElpVk40WVVxRmxGV0NrcE5fdm0tWmJ4bjJrVURPMGUwSzNmcktLbHd4cUhWOGhU?oc=5) · 17.12. 15:15
-- [Nvidia and 3 US Chip Stocks for the New China Export Rules - Simply Wall St](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQUQ5TkxINGowY1FMX2JIRmxhb0hiMmdabnMtWmdOVmxnSlYyTTg1YVd2SmxoSVhYQkRhOGJLUGN3bDJHdlBKblhnOVY0MHVGVDhtZS13V3Z4RHdLd09lSFBKTmt0RGxhVGQ0T1NYWF9tZ1VuUHJhM1BQT05QckhLY1Y3WVhHZnIzbnJyV2RuSlNjS2JvSHB5c3VCV3Btd1FLRmtCM3dIUW9VTXpBUmNkS1pxcE5ScUZxT0Z6MzV5OUduRlhscjJKS20yOHIyZUxGbG5V0gHYAUFVX3lxTFB5dHhkb1FQQzF5X3hNcFhxdmlJamxSMnlDd2x5akUwd0tfcGJyd1NVR3dhVGViWDBLd2FjLVFIa0cyd1cxZ3lGNEJmeW9xRmxVb0RGcVJIZU9FVFNQVjZlWFo3RTljMk9mRGxKR1BkYklMVndRZ3IzMUtxeWdJU0w1emtsOUVMeVZGWUg4eHZpNDA0cEJPWkMtWmktMTFzMDZERW41ODlES1FSMGtZOTJDNGhvUFFYcXFmYlFLZEpfM2dpVEJTSVRTQzBtbk1GUHlka0ZyYmtfSA?oc=5) · 17.12. 15:14
+- [US in early talks to send oil to China for refining, energy secretary says - Al Arabiya English](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTEhrc3o1LVhLRzZId3BzSXduWHdCRnNGZDgxbnU2MnJGa1ZjeGd4NDZOdmlvMHRFMXZsZTBXRGVhWWhSZUE4ODN4ek44eUhRUlA2dl9tUXBkRVVRMExGcWxDSjVYSVNuSXZybnM1UEpNdlBwYnpJbFRFNExFeXlINWhZSFprUEZ1LXRING5jZGRPNkF0RF85aC1uUjVkTXJJanFvTmVITm5PVHRSY2V6QjJUUGNuOTBJNkFsaDA4UFJKWDBUaVlQRmFR0gHPAUFVX3lxTFBJeGhvU1lRdHFJR1hvRThtcW9zSHJJOV9nLXVhVGhoSzVZWWtrcUU4cGhKT2ZDRnEyOUE4RnJPdkl5dUcwOE1wLVVkRU5uNzJsTVFyQnRHNmkyNmw1dXo1WUVHRW9jZEFwLThYUTJLRVZWWnZRMVJubnNUY3NzM1R1UXJiYlJtSGhadDVibk9nLWwxeEV4M0V2SVQxZTZWRGRxTC1ZVHZzZU5oTzc1Q3d2Ty1MYmRsY2FzTmpWNTRPWF9VN1JPY0kzZE5mcUhxZw?oc=5) · 17.12. 19:57
+- ⚠️ [Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2Y0RUd6akxMeUh1MWdNQVo5clpBeUVTYkxLejNudi1kVHlRTHlHSWNnTkRNNHRfeWMyT09rYWc3TVlxTDk1VWJnVUpJbW94aDRqTVJPUC1UVVNnZW5BMG5yeXViQTIwZWVZOEwyb3E3c2FHbXVMNi00MEtWZFM1MFV0X0JLdmpUU0o5Tkl4R2hDeW54MXZkZGplSmpSSnFJOTVZbnk3ZHlPY0dTZ283LWk2allDU0F5T0dNejBkYWFCWXZVT0dYRVNZRGM2RnYzclZtOGVIQmM?oc=5) · 17.12. 19:54
+- [Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China - NBC News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5) · 17.12. 19:50
+- ⚠️ [EU Targets Russian Oil Products Imports in New Sanctions Package - Energy Intelligence](https://news.google.com/rss/articles/CBMickFVX3lxTE1jMWc5bEpOeEo3dW9FUlEwcnFzU3h4Z1BiTkl3WTg2TS1HZm1kNUZ6TWpwSldNbGxNQmpqNkZ0OERyZzBNbTBGYTJGanhTTE9MS1l6VkVJSlpnTXpGb1l5NEo2OE9HeF9RUU9oakJXN1BoZw?oc=5) · 17.12. 19:45
+- ⚠️ [Oil prices rise on renewed tanker attacks - Oil & Gas Journal](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmczcE1SYWZyOXRVRTFLT0w0a29MTHd4Y1N0R0VwMzQ3VGl3eUZKNmgwNFVVR2lQVjZwNGJsUzJMWE13ZnN4ekFMM0NvMkl5YWxXcW5KdXdycWd3aTNoSUNNcnJZem9kLWlwMjRqZHltd1JXdnBzREJPRXRPRHV2bGxpd0JSY3pNS3R1LXhQTFBTTDJDMWU2Nl9xSThQOGk0Tmt1NEhWX2M0b1ctazlZ?oc=5) · 17.12. 19:41
+- ⚠️ [Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war - Ynetnews](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xc05MaFEzcUlzelRRaDZxcmZEajhydm5nX3VIVlRJdlpBWV95b3FFVUt4bm5uQVJVVnc5UzRESjk2dG5Ha2o5ZGw2eFduZmt4Nm5hakgxVQ?oc=5) · 17.12. 19:39
 
 ## Zölle und Handel
 
+- [EU trade deal puts more Indians on global value chain - The New Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ01OSlFOeU5vQjMzZ3JpSGIyX0dUOWZTRnN2UGEydmZnWHNHZk5rbUpDMWxfajZPTnljcldGRXdzX2dKOVMta1AwZE00LVFYSUVYM1VXcXR2ZFhjMEEyb1ZBZ2NlQUZYTk9LTzQzVEhZZ1VvcUh2WXM5MXNoT2pBT0wwZzVNNXlBd1IxYlBpaTFXZFBNZTBFYldTck9sMTdoOWdscWFwbkRtZ9IBtwFBVV95cUxQc2pVUVdzREJWYmJlVDZrdGZGekhFRVJoZkhzdVlwWUNzcWlic0FJQWF0aDZqcWhYTGtCdE5YdW1EVXhzXzB0bUtWUVR5YVFSbmFXaUNfRUlCdElUalQ1TTJfXzhGN3QyZXkzNC0tbHBXS0JncHVTZ2N2ZjR1TzNZRnVsVm95ZDJ1WnVPNmsxY1VLMFNBR1VTd2h6QW9fY052QXRndTIxblZTTjh2X3NNVDZLaFozNXM?oc=5) · 17.12. 19:31
+- ⚠️ [Only 9 Nigerian States Have Defined Electricity Tariffs Despite $29bn Power Opportunity - Freedom Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUlUd1IxbkE0QlZpanR6YnJrNHo5UU5QcWRlR2VEM25pcV9lMHA3ZG1WeVhIaDZ0cEFQNTRUcnRwMjZtNDFHNVRFdHhkSFdiZnV3d2VHTk16V2NtVFMxUnhyU3R3SXp5WFZyc29Rd1R6WkZpYm13cGF0NmxGb3pJOG1ENXJTN3JEMmpnclJlczVKQndCOE1pcldkbHZ0eVZCOExXMmpiSVQwTWRqQTNBV0dJcWhLMDA?oc=5) · 17.12. 19:22
+- ⚠️ [How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5) · 17.12. 18:17
+- [Top10@10: Sensex recovers from day's lows, EU trade deal brings competition, Adani explores aviation entry - CNBC TV18](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONWFtSmNOXzdwaC1KZks1cFJlUnhJUDhIYVZWcmtoX1FPNFdwS2wydFBkcEQ0c19BQ1huZG5IUlZIaE1pSHJpOFI1d0t3TjcxV043QjhGTnNFSm9tdVEwQ1RjQi1URUI5b3hzU0VFa00tZ01RMk1OWmFRWUlYU0RfYk9lYzZLWjFOMnAyUlRwWExZSFhJNVg0Q2xaZTFDNk00YlJNZEMyRjV5QTNRZGwtSFdwZ3NwQ180NzNUVEFGRzFKWHpQSWtMR2Jwa2dWMklDUmdZ0gHTAUFVX3lxTE41YW1KY05fN3BoLUpmSzVwUmVSeElQOEhhVlZya2hfUU80V3BLbDJ0UGRwRDRzX0FDWG5kbkhSVkhoTWlIcmk4UjV3S3dONzFXTjdCOEZOc0VKb211UTBDVGNCLVRFQjlveHNTRUVrTS1nTVEyTU5aYVFZSVhTRF9iT2VjNktaMU4ycDJSVHBYTFlIWEk1WDRDbFplMUM2TTRiUk1kQzJGNXlBM1FkbC1IV3Bnc3BDXzQ3M1RUQUZHMUpYelBJa0xHYnBrZ1YySUNSZ1k?oc=5) · 17.12. 17:30
+- [India-US trade deal: Govt sources take critics head-on with a fine print defence - The Economic Times](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHFWbFNscGhxN1lFQ3FHaDJ5Z05HWkFYVUh0a1F1SHVsWVB6ZGpjXzBQcjl4VlJEeXFaY01CSDBnUEhkemVVU3FzRU9RN1RLcTZQWEw2NlNWQWdCZ2hYZ3M4blk0YWY0d0l2UXpRb0Q3WWJQUVJ0amw2aUJlODN4TmFqUEM3SUZMbks5dlVnVTZuQUZ4WC1NcVNBRWJSSmV2Q0lxek1GcGZOb1UtU0s2YlR6X0FoUFpYbnhXZjNVTGtHVjdoTzF4LUFkNWZKVmRFa2wyc2Y3N2xwQWVPU0hDOGtnS0RlT3RZVDlDVWl2S3TSAfYBQVVfeXFMT0ktQUFfWFh3TzRuaUJDdnFPeVptUU11bkwyOHJibzhwN0QzbG9zSmFZTUZrSnhLSzBBMzh4dVlMZ0pucjh2Zk1ZVzZJeDV3b29pVDVTM25WUlRmM2NxR1NQc0Q5ZmNvUDZWS2k5dDVBQnpMQnNfNy0wNlNHVXVqVlVpaHI3R2ktdWtxUFlURWVwZl82Smg3bTM3WXpNMF9xYlR5bFZPbS1COG4zdXBzS1ZoY3oxeEhKeFNTazRqZElRbkl3c2I0anFuRWhTRzdweGpCdTYzbE9DcG14Z1JfLUN5cDFSYlotNU9xUm9WcVlQUmpGS1Bn?oc=5) · 17.12. 15:49
 - ⚠️ [COMMENTARY: Canada’s Economic Troubles Began Long Before Trump’s Tariffs - EnergyNow](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb3JxU0h5cGpxQ2V3QW9LaDM2SkFhdkJaODRqSjRDYi1vTGJuVnBzMHNUMW0tQjF6NkxSTGJoLUJLd0ZQTGxMSFJXX2NYTkRpTWVUajlSMlJtelo0bjgtZC03Qk9TQnFadFRxTm5haDNnMkJweGNWblV5UjM4dkVRakZ4T2NoaElTSkMtSFVXZGw1dWJqNGlhNXNwWWdHeDVC?oc=5) · 17.12. 14:09
-- [India-EU Trade Deal: 50+ Stocks That Could Win Big - The Economic Times](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXVqMElSZnVlWFprYVRpbUJXMVNzWWlRbng5Rm9zX1FGQk1Sa21YMGlpN3pTX1Qyem5peURpcW1JWkV0MWdsVGQ5aGw2RXV0bXBKYkdreko1Z3VWRTNLSE8za0ItVzAzbTZPbGg4eWtYSHhsWldlaUh0bWpvYi1rdHJ5a2JPWHBiQjIxQ2dubDN6ZlZXSW82YUNMQk5Tcl9fVVYxZ2FMOWJQU19GaWFVU0VwN2VybExicVlpVtIBwgFBVV95cUxPd3d2cG5PR29DMS1OQmZsaTdtUmZsVmo5NEdxRlpzQ2dqWEZjT0o2Ulo3ZnYyT0hsQkpzUEIyNmZiaVQ5MU5hNmlWZ1NONEpxdXQza0NvS2c2eXlrNlBJbUtMNmpLX05Ydk5pLThiSUVVOFBjU0wwOGNVeE5wY0JZdFdBMDJFUExQRU5NMGVfYWdQWkF6Z0RMS2NGdlB1RlZBQi1vN2JRc201V1YtTk9oRV9yYjNiemFuNmxOV3hEMm5kZw?oc=5) · 17.12. 13:39
-- ⚠️ [Power sector: Lagos leads as only 9 states set electricity tariffs — Report - Vanguard News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVFleUN0Mkt2WDdlc2R3VkVkX1FOUmV4OG1LVVJyMXVTa21xYUEwdUhsY0xWWGNXNHd2ZkdETTN6MWV2THVIa0xDVFJKUUxDRHNoS2s1UVZkMU1ORlJOd1hVWldYXzZQMmV1MEpKZ2dPWHZDV0pvN3VJZzdXREw1bEVsUTJza3h0QWlxSUw2MkFpaWxPYVVLVFNwbUJnbV92LXc5aXNXazZ0N19VX3fSAbMBQVVfeXFMTzdfVHFITE1Ed01fNVcya3NXbFk2Q2FJSnM2b0pJQzhnc2hjNmxnMXBwNF8wbno5cjlPTV9hZy1fRUpzVEY3d0ZTdUFhd3l1eG9pbEVEVXlRVkFCaF95eGg1NndyNjRTQ3RSLUU3cUMzUnFHeFYxbFFfaFJLd3lUZ0lWaGVQODBnMUVwQUFQcmcyQWQtS181M0NtUG1VU0JkS2FsaEx6NVl1aF9nUnVpM1luVkk?oc=5) · 17.12. 13:38
-- [India-EU Trade Deal: 50+ Stocks That Could Win Big - The Economic Times Video | ET Tv - The Economic Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmZlTzNDUHlMdEZDQ0ZiODNDcDloMHBnaldPMEZWMUx6dk5nWXp1ZmZza3E2by1XVG5FM2RkSHJBUnd6MFBmVUhZMDljak00TTZ1VjlDVnY1dXcwQWF5LWpUOEQ1bUNGa1ZUSl9HLWkwczRpVzRhcHJEMHRxRVlLRUtYVjVTZUQ5dVQyaFRxTkQxQnZmVVNPVTFJWHY3d0RwQy1CRnFLNHZUUG9xQjhUMG1acW9MTXJJSXB0ODZR?oc=5) · 17.12. 13:34
-- [From "Dead Economy" Jibe To US Trade Deal! CEA V. Anantha Nageswaran On Jobs & MSMEs - Business Today](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcTJrb1NpeDhhRHdGeThuUXkzU25fZVU5T2JkeFlGWFFkX251U2MtNnVJdldZLWtlMDdIangtS3VMLTFQNmMtTVZHeHBWNlZLdElqeVVoZnNDcUxmTEh2cVZzMjJKSDJCMVltQmtlQXRmOXFxMmwxQ1Y2TklIQlRxVXdGbXFzRW9IdzRiUFZiVjBsT0VneVRKWW4tZ3lvMzlFSE1nVXVwRG4yOFR3NDBibFNvQlhMd0x2WjFoYk1NNXd6S3RyRDlkc2VrYjlHeU9fYlVHT0U2UElldWRQdmdwZtIB5gFBVV95cUxQbnNPZV9XWkxrUE1iX0Y2dnI3cFFkRVBVZ1d5MVExMjY4VVdEa1lJN2R3RHY0RjFZYWV1ZjZBUkIzbWRkWWhtTnRaV3lsVElhS0hPZkp6MVZHMlN3bVpPcEV3SHFGcXp0czF5U1N2eDQxZXlTU0Z3ZXJpRVlGUmpkT3REbXhXWWdfMi1KdUlaMUJra2RXOEJQNjZLMzRSN3NPb1NsVHBkOEpnLWo3MEdURGgxdURYTWszc3V4blpWQndpMXotbmFsREoyQkN5akxRSGVDVHFWbHg3RzRuTmVjZnptQ3BwUQ?oc=5) · 17.12. 13:33
-- [India-US trade deal was never hanging by a thread, says Piyush Goyal - The Economic Times](https://news.google.com/rss/articles/CBMiywJBVV95cUxNd2k4LW14Ry1GQUlCTk1CdUZMVk5HaGlxbHEyR2RKekJKMVBETGNWSVVNQWRVUXlhZ1VvSUY2TS1Sa1FIbFd1R1hod2NZWEF5SEJKOXJkdlhUN2ktV19rSEF2Tlk0RUtKSjZWNERxUF92NFM5NHdqWDV4emotd0dtSVNJR1I2YVQyUUd2YTMzV1c4cDNZaWNwa1BIcklYSlZoRXdPSVVlSkR1QkVHaS1iV0x6MGZ1bW9acWg2WHhMYnY0cTF3U0xUMTEzZ3FkNHRGYXQ0U0cxWlpuWVkxMkZBTFlkRjlsbHh1cDE5UzRPeFhTSkp5aHM5anJUX1RrcmV1ZU5zSXlJLWluSjVZbkJZN3ZRNHhkcFVHekZxbnE0WG1wT28wY0dXT3k1LTg5MEVpeV92b25MMGFKUlFMWVgxaUxlaER3WlZ2OHFr0gHnAUFVX3lxTE1NVDhQN2MyXzZvMXZ0OEV5SU04QWpNajBRZWxlNE1DWTJXVWdsbi1USk9zMm9VY2NDMm5sbl91RlhVOVU5UEsybGhuQWZSZXVkWHBDQXBNVllROVVnN1dGam1IR2NERGkza3RFSHN5ZHVCekNYc21GTGpiei1HYVltSDdzSHBCSkNqMnJ0bXJBaUVVUXdWT3ZZM2UyelAtZG9kZTBxb0lhd2NsWnlmcTZxZkJMYUFVZUVaNmdMVzdab0JwNTlhVGVsTWFVS3RHRnNHdE9wMWU1NW91RkE2dkZEaHZOVEZnRQ?oc=5) · 17.12. 13:23
 
 ## Fed und Zinsen in den Nachrichten
 
-- [Gold rises as dollar weakens amid Fed rate concerns - Crypto Briefing](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbElyS29yelNaZHI3cFd5TERNU3FNenpLT3IyQWE3MUtUQkV0blViaUM5bk8xaG1yZzdwT1FrSEZQSExlc2VrUlBNNDRvMW9hTFNWYnZWRTNTZGI2SldNVF9GTGMyUG1xS0ZzNzBBOWZqN3hjSWFZajlWaUhCcl9CQVRCeldkQQ?oc=5) · 17.12. 14:35
-- [Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai](https://news.google.com/rss/articles/CBMicEFVX3lxTE80cEkzT0YzWFA0X19fQXgxQWFhT0ktUnJRRlpldGtSNDlJSVVrMy02aXg0ZzNTNWlnUkNWdF9tZXpIa2hlamVOQ2VtYkV4S2ZxeFZ4UEExd2ZvZFg2MnpDZHpZN2JKZEZUclpLdHNGc08?oc=5) · 17.12. 14:29
-- [Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5) · 17.12. 14:11
-- [Gold prices consolidate as markets assess Fed rate hike prospects - FXStreet](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2Y1RXEyYVFkNmZWRlpCSjdGRGszNHVNNGJoWi1Delh3LWxNUjliVmt6YW9SaS1JNFljUnZqcUNGSWhlUEs3ZFg2NkpGVmNPMkM5UXl2SVE3QWNPY0NlREU2aW5tYU9BODRHZzFHV2kwUUhVUUYtM2RGRkloamFNSjA0ckUwdDc1dnNNRnRXVVVhb1lOV1pEZFpIbTFNY3pYZXZxdG4yYXZwRU1VdGF1ZVF3?oc=5) · 17.12. 13:36
-- [US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai](https://news.google.com/rss/articles/CBMiekFVX3lxTE1zcVEzYjgwN0hvNTlyQjBVRVV2U2psSXBZMGNaOXRlWUJkZkNoNWJaZ3Q3RG9GSHQxSzc1dHlsR1dBNTkwWm9CRW9aTUtjVHVuRFJ1WDZPTVdyc0NDTTBEYmRUZVlhQkdJQUdTVWRVaHhRU0tHUG14dHZ3?oc=5) · 17.12. 13:27
-- [US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai](https://news.google.com/rss/articles/CBMieEFVX3lxTE9LM1ppXzJSOXF1ai11WmJKYV9CYnF0MDhFNHpIYV9zaTk0b01TZng4VW0wTE94RHA5Y3M1SjlOV3p2TDFpSzdib2YxcHliMUhWRmdtRWwwdzFtTVF6WU8yNDVzZlgyZ3gtRFo4ajFnUjQtalNyRUVnaA?oc=5) · 17.12. 12:57
+- [Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5) · 17.12. 20:08
+- [Gold steadies above $3,650 as central-bank decisions and US inflation data loom amid yield headwinds - VT Markets](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc2lYMmZjSDZFTEZiMlJlX0ZuMnRwb1BZVUVzTTJya09Cb0FXRTc4T2x4VUgzc04xcFdiWXVjQ0twcFN6bktnV1pPNVRkMGxzUDZSME5iamFlOVhlRFhxbGR6ZmpLT3FaUURjSll2a2kwWFdrdDI3V25TLThLR1hROXFKV1E3OGNJMHlyTlBIWDlOTktLTnNqRzRwRk9iU2FmOXJhdHlXUW8tajJ1XzFWQUlUM2U3ODdxOUh0RDhLTERXcTgyZk1uRWFqSHYtYWNNcjE3UVJiTmRkVnZq?oc=5) · 17.12. 19:05
+- [Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run - Crowdfund Insider](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW55ZmJUN3lzN3R5cHFBdUdTcTZlRG5lWW5SaklPS2ZmbzRqd2NCdW5OUThkOFRIdUtCeVk4YmJhVnZ4cktXNjlLcGxpUV9CamM3bnZLWHVnempWRVFmSDBJZTJIT1lBUFJEb0p6SVdVRGh1N2tOV0N2UTh1ZVcxYjI2QXdEbTkyaHdvQ3BxN1JXd0RTWUN3SUNreEl3U3RZS1JxNnlyWDVSUFQ4T3JpUEdmQUI5bUFvUWFObFpuTU5hUXUtam1iSExNWFBOVTFubUticTR5bFZIdnZpMDM1b0MwaGotZXVOWnc?oc=5) · 17.12. 18:39
+- [Why Are Gold Prices Falling? Market Experts Explain the Key Reasons Behind the Decline - LiveChennai](https://news.google.com/rss/articles/CBMickFVX3lxTE4tdXM3STl5TGV0RXFTOVR4Zy1EU0NMcTJrNmtkVEFSQW9zUUY4Qk1kYmFfTHdQTlhJM0ljVDFLRDZVQm5PRm5ZUjdkd2pKeHZKYVcwUGotRGpsVXJyU21WS1JhbjlreWN6UVk1TGtuQV9FZw?oc=5) · 17.12. 15:43
+- [Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai](https://news.google.com/rss/articles/CBMickFVX3lxTFBHa0xXem9reXVpRmVleFQtSnNtOVBsNEQybEFxdW8zd0wxYUF2b29oMkgxemgyc0xiSWpWV01GeWFoTGRmV3B2Y0hKZHZqQmN3U244RGN3a25pQWVpd2pTbXVCVkxnUUhlcEtfcHlqN3VmUQ?oc=5) · 17.12. 15:23
+- [US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai](https://news.google.com/rss/articles/CBMiekFVX3lxTE93c19nbTNMTXdEYUY1VjBBWS1KMlVGdkM2bTkxa0dGNE1vTTBvWkNwLXZhMVJNRENGMG14cmFUZEV3YmJoY29TM3lJOHJaMFhrU25OWlI2d2dMSmNaWWk1QWowNF9wQmZvbmQ0V1hZWWw5ZTBGdDEtY0xn?oc=5) · 17.12. 15:05
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
+- [Wirtschaft vor acht vom 15.12.2026](https://www.tagesschau.de/video/video-1703242.html) · 17.12. 19:49
+- [BGH-Urteil: Auch Cookie-Drittanbieter können haften](https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html) · 17.12. 18:52
+- [Marktbericht: DAX auf Erholungskurs](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html) · 17.12. 18:11
+- [Energieriese RWE wird von vier Menschen aus Peru verklagt](https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html) · 17.12. 16:12
 - [EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation](https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html) · 17.12. 15:40
-- [So schlagen Tages- und Festgeld die Inflation](https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html) · 17.12. 14:36
-- [2026 sind laut IW weniger Wohnungen neu gebaut worden.](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html) · 17.12. 14:01
-- [Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht](https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html) · 17.12. 13:52
-- [Bundestag beschließt Beschleunigung des Glasfaserausbaus](https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html) · 17.12. 13:48
 
 ## Was der Paperbot heute vorhat
 
-Konto: $90.603 (Papiergeld).
+Konto: $91.143 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
