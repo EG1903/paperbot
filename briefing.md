@@ -1,4 +1,4 @@
-# Briefing 22.12.2026 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
+# Briefing 22.12.2026 21:47 Uhr (Berlin) · 15:47 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -12,19 +12,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7376,25 | +2,5 % |
-| Nasdaq-100 (Future) | 27755,50 | +1,4 % |
+| S&P 500 (Future) | 7379,25 | +2,5 % |
+| Nasdaq-100 (Future) | 27766,50 | +1,4 % |
 | DAX | 25939,93 | +3,2 % |
-| VIX (Angst-Index) | 17,55 | -26,2 % |
-| Gold | 3609,50 | -3,3 % |
-| Öl Brent | 91,37 | +1,9 % |
-| Öl WTI | 84,44 | +3,6 % |
+| VIX (Angst-Index) | 17,43 | -26,7 % |
+| Gold | 3612,10 | -3,3 % |
+| Öl Brent | 91,47 | +2,0 % |
+| Öl WTI | 84,56 | +3,7 % |
 | US-Zins 10 Jahre (%) | 5,01 | +2,4 % |
 | US-Dollar-Index | 106,12 | +0,1 % |
 | Euro in Dollar | 1,07 | -0,5 % |
-| Bitcoin | 46417,99 | +1,6 % |
+| Bitcoin | 46596,33 | +2,0 % |
 
-Angst-Struktur: VIX 17.6 gegen 3-Monats-VIX 20.2 -> normal (ruhig).
+Angst-Struktur: VIX 17.4 gegen 3-Monats-VIX 20.1 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -74,7 +74,7 @@ Angst-Struktur: VIX 17.6 gegen 3-Monats-VIX 20.2 -> normal (ruhig).
 
 ## Was der Paperbot heute vorhat
 
-Konto: $91.092 (Papiergeld).
+Konto: $91.094 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
