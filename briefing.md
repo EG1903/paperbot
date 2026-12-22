@@ -1,4 +1,4 @@
-# Briefing 22.12.2026 15:15 Uhr (Berlin) · 09:15 Uhr (New York)
+# Briefing 22.12.2026 16:48 Uhr (Berlin) · 10:48 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -12,19 +12,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7382,00 | +2,6 % |
-| Nasdaq-100 (Future) | 27822,00 | +1,6 % |
-| DAX | 25920,86 | +3,1 % |
-| VIX (Angst-Index) | 17,76 | -25,3 % |
-| Gold | 3604,20 | -3,5 % |
-| Öl Brent | 91,45 | +2,0 % |
-| Öl WTI | 84,63 | +3,8 % |
-| US-Zins 10 Jahre (%) | 5,03 | +2,7 % |
-| US-Dollar-Index | 106,15 | +0,1 % |
-| Euro in Dollar | 1,07 | -0,6 % |
-| Bitcoin | 45353,11 | -0,8 % |
+| S&P 500 (Future) | 7377,25 | +2,5 % |
+| Nasdaq-100 (Future) | 27758,00 | +1,4 % |
+| DAX | 26031,06 | +3,5 % |
+| VIX (Angst-Index) | 17,33 | -27,1 % |
+| Gold | 3629,30 | -2,8 % |
+| Öl Brent | 91,30 | +1,8 % |
+| Öl WTI | 84,50 | +3,7 % |
+| US-Zins 10 Jahre (%) | 5,01 | +2,4 % |
+| US-Dollar-Index | 106,06 | +0,0 % |
+| Euro in Dollar | 1,07 | -0,5 % |
+| Bitcoin | 45519,99 | -0,4 % |
 
-Angst-Struktur: VIX 17.8 gegen 3-Monats-VIX 19.9 -> normal (ruhig).
+Angst-Struktur: VIX 17.3 gegen 3-Monats-VIX 20.1 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -38,42 +38,42 @@ Angst-Struktur: VIX 17.8 gegen 3-Monats-VIX 19.9 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away - Benzinga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSU5ZTnVPQ2JyQUc3Z0RwNWdiTXl0QTZqdWRDbzJUeWN3Q3A4cWdrVnNNUU5VX1RmYnJIdTR3bGhVNndBNE9PS1JkaE93b0F2dmNIUWEyaWhkY211cmo3VWxRMzdlMVp0Tm5sdlZPS3FhYUZONlpHQnlZNEtNcGdpRWxIYXA4TS1jeDdUM3N4RzBOYjJfcFFVcWl2NXM3Z3pPR1dybVRQZmw1cUx5aVVLSWJ5ZDNWYU54aGtoSy01TDFkRi0yMVFLcUNmYzFVQmpHelp4QVlsQ1N1WHJsUmc?oc=5) · 22.12. 15:05
-- [Oil prices jump over 3% as Middle East tensions threaten supplies - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeE01Z1RUZzNCemJJeUcxQzlTTER2QjFkSU1UZkp3MEVYN1FHTjRoMGlFZ0NRNmVHcFV5R2NTcVBsYjNTSUZaM1Q4VmM4NHV1ak56ZFZmcDVxbnVfd3NMcUxPeS1QMUpiQXZYYW85TVRfVlhfUVlCbGRwRzNPNUpqaWp3MDVfWlEtdVhMeTk4b1RuUl96LWlNM2kyRkgxaVNSLVhv?oc=5) · 22.12. 14:56
-- ⚠️ [Oil prices jump on ship attacks in Middle East - Transport Topics](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zdGZXMFJfLW5yb0xqRWVqVjB0ajh3RmlSX2FNYTU0NVZQbGZsYXlEaThheEMtN2hIN29YenRSQVBtcmRTVXJSVFEzODZsNXlyVnBUTEJhX0xkRnFValRSX0I3S1BCQQ?oc=5) · 22.12. 14:45
-- [Oil prices jump more than 3% as Middle East supply risks intensify - Economies.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXhsbE5qckdvRGFBUTNMLW92MmZCRXNKOVJ5NmFOdmcwbC1Fbi1LQUJVVF9Gc1JvdGF2ZWI3RndYU3RyYkhDVktqLVBfdURRVHpDcE5aNGxEYWtEdkt5dmNmSnQ3QmtrWDkwZDR6M2YzZGpOZElVMzliZWU2OTFGY1FLaXB1YTQ0djVQSk9WYkFZdzZWd1B1YmZZS05QM3MtY1RxWGtXemtHa0NuUU1fTlVXS0lONS1BZ3c?oc=5) · 22.12. 14:40
-- ⚠️ [Oil prices jump more than 3% on escalating Middle East attacks - CNA](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmtIYzBFaS02X05fbl9vUnFEU1lrazdwVTZ1aDNZSGkwSEh1QUthWHpiYUxodG0wNlBVUk5VZUpQX3AtTkctNUI4SlRfU0FraWpwMFlUaFRZbGx6LU1PWlU5UzBJU2pNbnRpb29XQjRiNlFzY3BDSWlOM0t0dWxEdzREYjlNckdwNGlqU1Q4SDk0WUpyV2Z1STZ6UDZldVE5UnhqRQ?oc=5) · 22.12. 14:37
-- [Oil Prices Ease As Higher Saudi Exports Offset Middle East Shipping Risks - Arise News](https://news.google.com/rss/articles/CBMimwFBVV95cUxPczdNMFlzaWNWRzJNaTgxQWhwTzFWVXNVSXhOb3h0YWxDVkliT2Zsel8xLXBCRHdRbmVmNXpJWVhfQVRFZjg3bWFfQ0pKVld6VWNPLTJwRW5ONU9URGRDekt5NE5RbnJPc1diUElpb1E2WW9EbmJMbURKNmd6YUdxSDVlcm1xUGdIdjlLOVlIVS1hZzl3Si1mTE9xYw?oc=5) · 22.12. 14:26
+- [Armed Forces Take Largest Share of Oil in Iran's Current Budget - IranWire](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeW1ubE84dFBoV0FQNTlPeXRPNUVRVElnMExhUFJiU0xQVGVPWXFiOE5fRThJT1pfRHNKS3FVajNjcHJ5UEVCMUZpOG5IT1hwbklpSnRtQ3FOZ2s1STdhNjVkeERYYk56SGtSVDFCR2VvQjctRGtLajB2SlhYamV6NmtVNmUzVF9sSkxyU21lVlhQeXNKTG5NeXR5TXc5ZktG?oc=5) · 22.12. 16:30
+- [Oil Rises as Escalating Middle East Shipping Risks Threaten Flows -- Update - marketscreener.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmRMYUhScUdMQWJ5WmR0ZkN6QldwdXM1WnNfMGZMNnBRS0FLS3YzN3FudUxNVlpBQUc4WVB0d2lvM2E1ekRMVFhFX3RzbFJkUWxSSy14NVVNRGhmV0VzT2FUUmhkZHQ0NnBRMkVrLU9POHRqSGQ3Q0l1UU1xSWZaSGhEbm5pRkVmaGN1Yll6QnJpaU5FcURUV1c3MDlxYnpBaG9aTHRmVXR0WjV2ellIVExlT3R3cVlMSHJjTGZ2OFZrU3c?oc=5) · 22.12. 16:20
+- [Iran’s Revolutionary Guard reports explosions on 4 oil tankers near Strait of Hormuz - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW1VV2FkS3QxNzRTODVNLXkwSFhxc0o4U3lUREhNeTFFbFdsU1RZd2pOdU9JemFtdl8wRklwS2VxZzRVamhVbDh1MmJxam8tYjJGMWFjbjN0a2g3Q2haRWNRTjFfSXVvVTZ3UUpCVFBRN1VibU5PczdSOUg3ZWxrWkpWTXIyV2hfT0hHY1R0VE5HS2ZBcUh1QzRzRW8tcjBZN1AwZW41VFduTTItbDNlRFJ4RXAwRXZnTVRCWFEyZkl5alY0NlA2cQ?oc=5) · 22.12. 16:11
+- [Nasdaq drops 1.1% as chip stocks fall on China export bill - Quartz](https://news.google.com/rss/articles/CBMiakFVX3lxTE16UHlKYmxpd0pUWGNQTFRIbVVOaDdBVkp4S1FZM2VvS2VaVThhOFpvek14cld0ZzlQNFp2Wi1IaGVyaEt0MWpEUFh4TDVJNnNvX2dwa3c3QS1sSkY5aGxramRHVUctSkpnV3c?oc=5) · 22.12. 16:04
+- [U.S. Stocks Struggle amid New Restrictions to Curb China’s Access to AI Chips - TipRanks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb29DNGo5QTBFTGljODRYcHFyRk0zRU93NTBWZ0NaVXNsa0RrMjRfWmJjTjl2cUtQU1g3QWpaSlJtZUk5SUIzSG1JNEVfVVFCTTJxbElYVlNOazlBYVBCOG1sd3FVeHh1Q0haMTlDVlRwN19LSHFPUzZWUzhZZ1k2NndIYkhCQUZvY0hvaHI0YmJCUEpZMUZ4SURybXNVNEJKUlNxY05KUGw?oc=5) · 22.12. 15:59
+- ⚠️ [Prospect of renewed US-China chip war hit stocks - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3JaYVZqbFBpcXVldUVFRFFoeVNNUURDc1hha2hQbnJLd0hJaXFseWZEZV9rRXo1RVVtQjNHSW9vekdmN21fWC10UEM5T1FlWEd2ZlkwcHdvZmVLa0JJR2FMc3JUOWF4TzM5WVJ5WmNwZFE0c05OUEFWQXZ4b3U1NUZ1bUVwc0RVODUyNGdRSkg1Z05MQ1hiRW1id1hueGNjLTUyZUxqNXY?oc=5) · 22.12. 15:55
 
 ## Zölle und Handel
 
+- ⚠️ [Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands - The Guardian](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdVdZMDBmR01mcVJxd2dvSmxxWm50QzhoMkdwU2JmQzlvRHJuekR4eFVaTGdEc3hJVzlFMmZkNHZoaVpCWUFjemdiZnBrOEVicGhVYTV4dGVlTkR5dTRFNTVWTG9jYWx3ei1TWDExWWFVMEhEWlZKb2dPV0lwWmFfbGtJZHBvZzhmUVZGZkhTUlppd0dkckg2M19VZmVxLUtUZWFQMElWOEZaeS1qUHdTQk16RjQ4QmpxazRNSTJtMnI5Zzg0VkVtMUt4UGZBdw?oc=5) · 22.12. 16:02
+- ⚠️ [India Will Cut Tariffs on Eligible European Wines to as Low as 20% Under E.U. Deal - Vinetur](https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3J3ZHlqZDgxY3RZeTFwNHhPQU9JdTJIZmhJeGlhVTZIam5iUEIxdkNXTWoySUg1S0o3b0I2cjNhN2dHQXZ1WjhPcnREUTZRek1rOXJsM1lubV9nTEduYl8ySW9TMTN4R1hXcTB3MGVmdTZ5YXBFMHJ6a3RQQWYyRUZYNTVRZEdmRzJBakg3MTAzLThHVDNMcGxsNHRhMVkzcmt0UkQwOXJETU1fTHhmZmoxVi1tbGpfLVBzLWRta2ZwdWh20gHKAUFVX3lxTFBuTGxjM1A3SG10ZHVuWnpPeEVzUkhZaUJnZ0ZKWm9CY0l4aGJUMU9NLV9OeXVETU5yTTVGamhxVS1nZmdFZG80ckozQkpBSTVucjdzQUFFZ1VhVFJ1ZUJmVzdnaHdmcjBCODlqTFBEbk1pMWhhRnE1UFBjX2NZZnFnc0hvRjVCdzBwelRqclowVGRHb1JoVzluVXN3RkRPNUNYUl9va0tBY0pzaGozVkVtbXItRHRBLVVKd3ZISG5QdlpoSncwZ3pPUGc?oc=5) · 22.12. 14:51
 - [India secures significantly improved market access under US trade deal: Goyal - BusinessLine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMm1XbVlmbEFxMjQwcWxwU1dMWUFvNVVBcF9DdEkwTHp4ek1SaDNlZUlNSDJkZW1tUGw0RUo4Zm95SDJPVjFyQWdNanVPdHNrcllNUnZ1R09JejdwekRpc2hvSDhjalJJM2NRcFRXaUdVQ3E2czVHa0pnX0tybzgzRTd5dDNyY2g5LWpDaVV2bUFuZWdPWm56MHRyUG5oSFJ5SGxBY0hlR1RwMmI2UmxUcTVKMVJvNXNVMUsxaC14UU5EMjM1Mnc4TDZBNDJ0RF9xZDk0Y1RHbmPSAd8BQVVfeXFMTzRTUDVXNHU4MjFIazExRnlSTWo0aWdkSUpfTGo2VXVLU042RExVemYwVXJJbVZQaXpqX0dkckNwY2dFVHFZQ1laZy1PU2s3anlFUElUOU1WMEpPZG9icloweXBvUjVSWGxKaVlYSTVnb1lmX0xpUFJJNHdSQmQ3Mzd4SUdCcko5MWYzM29QZjRGNU9FU1JJeUF4RUdibFFTTkljdjEycnVRMWNWMDZPLXJvTXl6aVYzQ08yTk1QVzRMajJISVI5NzNhXzZfMHVrZUhTc1B6VGNkN2E5eG1sVQ?oc=5) · 22.12. 14:47
 - ⚠️ [China’s semiconductor association urges government review of tariffs on US chips - Crypto Briefing](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnRwZ1BXU3lRQ1JkSlY2U0lZd1BER0lfOTM4bkNXUkZmM2NZS3NmREhoY21KZkJpSUljVWEwU0lsNjRmMU1PQ05hRXlXbmtWQ0VfZFUxQVlrREJJWlNZa3ZxSDdRN0NUaW1zSXJQYVdxd0pZQkdOTjJBMTB6TWhtVQ?oc=5) · 22.12. 14:44
 - [CO2 Madness: Berlin Charges Twice, Brussels Fines Trailers - Steel and Stainless Steel News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FMU5uc2xUUENma0FpbmNRREpWWXlWNkxGazZOMGRmT041ZENCeE1KWHRLTF95Um5teWdtdkJpM1lIRWViOXJValllQTAyNXVZQS1pOW1SbXVQcEM4cmFXcDJYT1RHVmRJdFB0dEhPek41QmpSUzZ3RjZ5dw?oc=5) · 22.12. 14:06
 - ⚠️ [Analysis-Canada diversifies trade in tariff-free sectors, while manufacturers struggle - KELO-AM](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzdjTXBSRWgzVE5WQzhiUHBmZWZRWTFPLThRN2doak9fZ09KcmFRS3VXdWJZb3BLbUNZMTlDRVNUR2k5Y0lWNWpLb1ZNeE45dTRjbE9ueEhVNTlGejROWHBVLXpCNXduMDZBZE1hbU1iWE9zMWpac0Q5S2xBOXNINXI3b0phN1AwRlA0aGxMQnlBd1JOTXhTLVdTVWltQ3QwQWRQdzBMWFk0NHJPWno1NjZ3MUc?oc=5) · 22.12. 12:40
-- ⚠️ [India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI - The Economic Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxPdzdvVk5ob0JiWmxEWGdFbHVpcTNwbmgxVG0tc2xhLVo1QVhfRW5iYzB5WGpqTXVodENSdndBdVVzUjVUNkdmaFJzcm14YnZnUWFkVk9uNmJ3T2pIVmtUT01zc2RkYllLWVAxbUgxTTlDeF94TDRubjZ3ZnFhMU1sNE1MYkRDdVBuZHNzcVRlUm9CQWMtbE1JakhXak1Penp4cTFHYXdoM1Ftd2NOV25vSTM3SnhQZHFDR1FSMndUX3FpNmFMX2UzYkFxdTY0SlRVNkNLdjBsSnV2ZXNmZmR2VnRrLUVuSnJaMWlWR0QyRGgzY1RnTmFnZzFkV0h6ZzhfSmlDSy1KWG5jRUVmTVHSAZMCQVVfeXFMTUN2X2R3bThPQzRMMWF3LURhZjdUcmoxcTFKZXRaVF84OC1GbWZRV2gwV1oxd29GeEk4dmRTeVdYeU9ueWptRlphVjRTMkRYb09RS2E3T2pRUEs2Q3Zta2hMUVhsazZ1ZmVCbEVLSW8wb3dOT19QM2JzNnlmTVgzRG1ZT1lWWGhaalVSQ1NkY2t4ckozVGxBZlAxM2pvZTFmUUJkM3JadFNQUVE2cGNGZVJGN2tmeVlwQzhkZWh2TkNqN3h0aXYxX1J1TGdXVUJFWm1pUmhSTTE4N1AzalluQjBvUGFJTUlpYktJbmhrM1prOGU0WFAyVVZKRkZ2SW4tMENIUkJNbDE3X25jV0dLSmkyMk0?oc=5) · 22.12. 10:31
-- ⚠️ [KEPCO Freezes Power Tariffs for 15th Straight Quarter - Seoul Economic Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGdGT2ZzNFh5VW1DcGlvUEd3ckplUUVMdUlpT2dmUmtTUEZPNlJXUVNUU2paTDJKM0NkakNoNDB2azNGTGhWODk2MkFhZmNqc0dyRlFHdEhxVFhYUjR5UmNaZGZPT0ZLMkdLb3pqMkZ4d3ZIRVpmdFctSFFpb0JFd19UTmd1VFVhRThmZkhRSVRzQmltdjVWY1pBQQ?oc=5) · 22.12. 09:57
 
 ## Fed und Zinsen in den Nachrichten
 
+- ⚠️ [Wall Street is Betting On a January Fed Rate Hike. Moody's Warns Americans' Financial Resilience 'Is Not Infinite.' - International Business Times](https://news.google.com/rss/articles/CBMif0FVX3lxTFBXZ1BHOVhtTWY3aDlKYkxxR04zNmI4c2c0aFNHM0NGcFZMLVJybWVJY1VmOUZORXdDdWdzdXNpMWdSVVRrMDNuUzJRQzlEUmRJOWZ3NlhVY0VSQU5lR0lFMWJyVjZ3S1lmcmlKNmlYNUxpa0x4X2xSMFJwcENCODg?oc=5) · 22.12. 15:28
+- [Euro subdued ahead of US inflation data release - www.tmgm.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnk2TDJYTVJWdjhsQUNLeVo4X3pNMHlwOEJBUy13QUhLMjVIVlpieXZ2cVFOd2lVdDZjRk54Yjc2OHFKbWU2ZnJVU0VzRDZLaWU5SEN0RWFmdmpGT1FxN0xqU0NkSG9BY0VGX1VnMVhOZllyWmNqRXgwRWlwMU5zTGdXNnl1V2M3djhxYVlUa3N6ZGhSclBGT2J6WklzczIyR0lkS2JPT1AxZUdsTFQwcHkySmloWENPRnRaM1pwRQ?oc=5) · 22.12. 15:16
 - [Euro remains subdued as traders await US inflation data - www.tmgm.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVdFTk1GTnJEVGFCVmpHbUtNUFR0aDE2anpUZ1huMjdFbWdSY1hJcG5EZXBLTW1DcEZ4NWtNQTJKNzc3MHZIZXJYZUF4ekEyMDMwNUFTMWhwZWRiMmpZcVVlaGhPR214WXZMczUtRXRUX0hBM1g5bmpiS1RlYkZXR2lkbXBBclZoYWhDVXdvVWJHR3JBcUpvM1hxeDV3ZTM4UzFBWlVKVVMzUWlncF93S2hIRzVaQTUtd2dodW5tVEkzUQ?oc=5) · 22.12. 15:12
 - [Euro finds small relief ahead of this week’s US inflation print - The Business Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnZUU2dtUVBIeG1PakFMczlzZndrWktXOTlrWGVGTlVmTW9ocktLTjFFMURfOWEyS0wwVldVaGZZbE9Ub29HTzR6bFpxX3hDeEdqcEl0UE91R1lnVVpUdWtOQlZhcExuWmxxNUxxMWhTU25KZ1FiZ0JCUkwwSFRwUHFpaVZ2RGtDMHFSOXNMN3RwWVRfbHAyczlIM0VxdzRMQXZTT0RYSWo?oc=5) · 22.12. 14:23
 - [Dollar steadies ahead of this week's US inflation data - Reuters](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5) · 22.12. 14:21
 - [Gold extends losses as dollar firms ahead of US inflation data - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5) · 22.12. 14:16
-- [Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai](https://news.google.com/rss/articles/CBMicEFVX3lxTE80cEkzT0YzWFA0X19fQXgxQWFhT0ktUnJRRlpldGtSNDlJSVVrMy02aXg0ZzNTNWlnUkNWdF9tZXpIa2hlamVOQ2VtYkV4S2ZxeFZ4UEExd2ZvZFg2MnpDZHpZN2JKZEZUclpLdHNGc08?oc=5) · 22.12. 12:52
-- [US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XMDVUVDVIU1cwLUlNZzR4QU1EakNPNlBxVHZEcmNlUmc0eWRkOWZxVC1QdERoN25SRDZCeUNQUjlBU0JqdFNxbjN4NWJyVkhDMmJ3ajBKeGVSRXU1LWhxei1ZaUhra1lTMnNTV3pHWV8?oc=5) · 22.12. 11:57
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
 - [Marktbericht: US-Exportkontrollen sollen auch Europäer treffen](https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html) · 22.12. 14:19
+- [Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?](https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html) · 22.12. 14:16
 - [Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an](https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html) · 22.12. 09:30
 - [Frühstartrente für Kinder: Worauf Eltern achten sollten](https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html) · 22.12. 09:17
 - [Wirtschaft vor acht vom 21.12.2026](https://www.tagesschau.de/video/video-1705268.html) · 22.12. 07:38
-- [Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall](https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html) · 21.12. 15:53
 
 ## Was der Paperbot heute vorhat
 
-Konto: $91.075 (Papiergeld).
+Konto: $91.080 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
