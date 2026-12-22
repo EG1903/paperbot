@@ -1,4 +1,4 @@
-# Briefing 22.12.2026 07:01 Uhr (Berlin) · 01:01 Uhr (New York)
+# Briefing 22.12.2026 14:24 Uhr (Berlin) · 08:24 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -12,19 +12,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7403,25 | +2,9 % |
-| Nasdaq-100 (Future) | 27999,50 | +2,2 % |
-| DAX | 25786,97 | +1,7 % |
-| VIX (Angst-Index) | 17,00 | -33,1 % |
-| Gold | 3619,20 | -3,1 % |
-| Öl Brent | 88,26 | -1,6 % |
-| Öl WTI | 81,33 | -0,2 % |
-| US-Zins 10 Jahre (%) | 5,01 | +3,5 % |
-| US-Dollar-Index | 106,24 | +0,2 % |
-| Euro in Dollar | 1,07 | -0,7 % |
-| Bitcoin | 44760,05 | -2,1 % |
+| S&P 500 (Future) | 7367,00 | +2,4 % |
+| Nasdaq-100 (Future) | 27720,75 | +1,2 % |
+| DAX | 25860,32 | +2,9 % |
+| VIX (Angst-Index) | 18,06 | -24,0 % |
+| Gold | 3590,60 | -3,9 % |
+| Öl Brent | 91,82 | +2,4 % |
+| Öl WTI | 84,78 | +4,0 % |
+| US-Zins 10 Jahre (%) | 5,01 | +2,3 % |
+| US-Dollar-Index | 106,19 | +0,1 % |
+| Euro in Dollar | 1,07 | -0,5 % |
+| Bitcoin | 45146,95 | -1,2 % |
 
-Angst-Struktur: VIX 17.0 gegen 3-Monats-VIX 19.9 -> normal (ruhig).
+Angst-Struktur: VIX 18.1 gegen 3-Monats-VIX 19.9 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -36,36 +36,45 @@ Angst-Struktur: VIX 17.0 gegen 3-Monats-VIX 19.9 -> normal (ruhig).
 - [ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES](https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/) · 21.12. 22:29
 - [Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!](https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/) · 21.12. 21:30
 - [Presidential Message on the Seventh Birthday of the United States Space Force](https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/) · 21.12. 02:42
-- [President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories](https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/) · 20.12. 23:13
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-(Quelle nicht erreichbar: HTTP Error 429: Too Many Requests)
+- ⚠️ [Oil Surges After String of Ship Attacks in Middle East; Brent Futures Hit Two-Week High of $91.6 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMmp1N0ZoRGdkbGIxT0N5VHF1Y1ZKNzZfWmptd281d2taZFhSaVRRcmc0amNjX0VtNDZjMTBfUnRJLVF6LWNHZUdfZE5QRDl1WVpoemVhdUpBNTRKQmt5VmRlTi05WjMyZlVNMlFpSlRVblZ5R1E?oc=5) · 22.12. 13:55
+- [Where Could Oil Price Go Without OPEC+? - Rigzone](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTZta1FWa1FDZGl0UzllczB5M2g3UFNuVVhXSTBtQTlCa0s2c0UzYzYtZHNDOGhyZ2dybVc2ZGIwdi04RmJYakFPMkt1VVY5VjVEeHlaeW9aTnlzNGF2c0VCd0o0OXBNdHlTcW9OcVBGalhHc25PSmVoRHBaT3BfejRJY245LVIxNWxnTU1LaUdHVjJYSkdIeFln?oc=5) · 22.12. 13:48
+- [Current price of oil as of Dec. 22, 2026 - Fortune](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ2t3MGlwYTdqZVFLMEpJUEZ2OGdaQjdBQmVGNE5TWXZiMDdoRFJXNDJ2YkhTNXA5a21ERjdlNUw3bXRtN3RHMEZYY0NuUnJoYVVqaEdxYUxORm1GLXdGdjZB?oc=5) · 22.12. 13:45
+- [SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill - 24/7 Wall St.](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5) · 22.12. 13:43
+- [Taiwan stocks end 4-session rally with 2.16% drop - Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ySklvN0dPZlNjdHVYM1FSajN1czhfaTU5RVFvQ0t6NzJ5LTc5OGtDQ3ZNTmVBUjlXR1ctVU5kUmljZmh5ZGo0SXNBd2RDMUpmcHMyeEwyYjM?oc=5) · 22.12. 13:38
+- [3 AI Hardware Stocks With Lower China Exposure After US Chip Export Curbs - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLajRkYlM3UllscnROVF90NzhSZmxkVVVMQ2RpbjVaWXA5VVN0cUlMbC14SFg3OVJhcjNVT0FvSkVHYXZxdzZBalRIQ2o1WWV6ZEE4SnM3cjRXVXNrWHhuWUFfRkdlYXhiMHRDdk9weGR6WjNpdnk2QUZYaUZvNw?oc=5) · 22.12. 13:11
 
 ## Zölle und Handel
 
-- ⚠️ [India's tariffs: Are we walling ourselves in - CNBC TV18](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaUQtdURJY20wd2U3TEhCS0ZabnN0V3hTc08xNkRrUFNLRDZ3U1Q1S25XNkxKbmNnVDlGaHRTZlZ5aXZ5WTFlMzRNNjJNbWVrNUZtWVhJQ3pUS25xQ0ZYMFdKeE9XZzlaY0taREItVlFzSm9UMlFaZ1hINmNjSFE5dzB2c3JWVWpoMU5UWEtqWnJhRk1zQ0xVVVZRWTlsT0RtWFZpU29DRXFDVGM0N1NJbG5IWmZLcTh4QjdrSkxncVhKbVRvRlVNWHlKMC1La284RHFDcDZvVnUzUFRHSGpuVG1sUG5kUWdwVlZJOTR4TUpydVM3SnF3TjhhVUpoLWFlR09kTjFMVjTSAY4CQVVfeXFMTldnV2FJMmxnVkpKVHYwekliLThwc3EyR3lQWGNrSEJiZXhxLW5jQzdKRzA3YmVuM0NBYXk4QjVTSFh6RURLNHBsS0YtTzBKdXhNU01na2hhbVh6UG1oei1WOUVCZUJ2WG1jTFdud3lBSnlfQU1KaXlrakhZU0dMdVlHQjMxaTJzWjVoNWoxdVZqN01iRmZJUmpITWhOZ19EOUozYk9iNU1uRWhxa2U0RDVxTkp6cHJ4Z0U0NVczLVNuVTdGNi1JX1NaM2o0Z2htTkxGWU1QRFpHN0o3TDhOLW5URHN0WE5YeHRDMVllbzN0ZlA4VWZqNUxVcl9zeVU5VXBvcHFubUMybmZIZVd3?oc=5) · 22.12. 06:55
-- ⚠️ [How Pakistan's Import Duties Stack Up, and Why Lower Tariffs Reach Shop Prices Slowly - UrduPoint](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnRPbTUyZEo4WHlUODlvenAxYzBXUXJBejVJY1pCWUVNQ19DdDdWN3JkN0h3LTJYR3luVURRSEJIWG5TRFZpeU04ZG1ac1Z1N2s1dnJSbU5VdnF3ZFJ3ejA1Y2VSNEg0YVlGdmFpaEt0NS1POFM1ZncySEVVajlrLWRZeEhicTllakg0MTVsNXp0TTI1M0JUd1VrWUlobzA5WHIzcWhPZEdUa08tUWZfOFZLTTdGRUpYZ2ZDRnpsYmJ4aENTdUc3Q1lISklOUQ?oc=5) · 22.12. 05:56
-- ⚠️ [Trump Tariffs: U.S. Imposes 100% Duty on Anthracite Coal Imports - The Coin Republic](https://news.google.com/rss/articles/CBMipwFBVV95cUxOblZrbWZydHc5a1A2NTZFM0pwUVhKMGVkOEF2TnZyazdtTHpyOWJxWUZWZzdQV1BrTEdFVlplb200Y2dFS1M0ZG81N3NReEVWd0I1UlZIWWp0ZTR0TWxzN0xFVVE3TGoxMDlfNl90WWZSd2QxM0hoMERORjhkMTYzSmhzQ1p6U2ZXYkc3eHVQMEViQ1JMdDRzZGRZMHlmVjEwRkFjaUpzVdIBrAFBVV95cUxNTGJjYmJycjRSSzZtYTZuNzV4eEFQazVjaUJYU05mOHFkNUtoR3QzNC11ZkNCU2JOT255VnEzMHZFTjAzTW9iQnJNeXJPcktzWU9LVnhndFhJakt0Y042TlVRb2EyNE1UZW9jSVg2MXdvcUQtNzU0QVBIWlpNNUZKdFgwNkhrRl84Vl94bWxGdzYwWHBESl9PX2ItY1Npc1psSW9GcGRYU3RUdzhi?oc=5) · 22.12. 03:00
-- ⚠️ [Electricity Tariffs for Q1 Next Year Frozen at Current Level - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GRkYtblF0QldPZzhBRUF6ckhJSXBTOTBROTdWVWtGYTl1ME9tWjQ0ekh6WFcybWVZX0hWbDFGN2pia0RvOE1lMWw5TkZldlVWSGkwTzlDTktVallhaFFiTFpnNmpTbU95bHd3ZGdn0gFmQVVfeXFMTXI4SF9CQkt5Z2llZWtfRHJDLWl4RkR3dkt4QnNtUXNoLWxfcEhGZXFRdXRQcnR3OXZTRlA5SlJacklmaWZINWN1QUtfNExBSUtIOEE0ZDRvOUdkeFdMUVl4cHh2b3lB?oc=5) · 22.12. 02:29
-- ⚠️ [Trump Tariffs Hit Mexico’s Auto Industry as Exports Fall and Pressure Builds Ahead of 2027 - International Business Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kOXFOS25fOGkyQkhEY0FyRDFVVGZoMGhXWDd4Um9TcW5JY2xkc1dPNmlIOVB0QWZXZS0zblRmdmxwdWpKd1JNSERqZElsYVBETnBPWHZGdE1maUZwWHBKS0ZnUnl2WFBrX3Zoa1Nn?oc=5) · 22.12. 01:56
-- ⚠️ [UK and EU Delay Post-Brexit EV Tariffs to 2028 - Briefs Finance](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFRfcGlubWhMaVhQd1A1anZXRGtfNnVHU1BoYnUzUDRKcm9zZmk5bTdNdV9XUVY0d1RBTEJjbWttUGFFWVlqMXNKNHF1TTgxdmpENXdtMm1lVjhFVzAyMXU2Tmo4T2JjeUlSelBhODQwRUpYd3ZBSnJ6QWdxT3RGaA?oc=5) · 22.12. 00:15
+- [CO2 Madness: Berlin Charges Twice, Brussels Fines Trailers - Steel and Stainless Steel News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FMU5uc2xUUENma0FpbmNRREpWWXlWNkxGazZOMGRmT041ZENCeE1KWHRLTF95Um5teWdtdkJpM1lIRWViOXJValllQTAyNXVZQS1pOW1SbXVQcEM4cmFXcDJYT1RHVmRJdFB0dEhPek41QmpSUzZ3RjZ5dw?oc=5) · 22.12. 14:06
+- ⚠️ [Analysis-Canada diversifies trade in tariff-free sectors, while manufacturers struggle - KELO-AM](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzdjTXBSRWgzVE5WQzhiUHBmZWZRWTFPLThRN2doak9fZ09KcmFRS3VXdWJZb3BLbUNZMTlDRVNUR2k5Y0lWNWpLb1ZNeE45dTRjbE9ueEhVNTlGejROWHBVLXpCNXduMDZBZE1hbU1iWE9zMWpac0Q5S2xBOXNINXI3b0phN1AwRlA0aGxMQnlBd1JOTXhTLVdTVWltQ3QwQWRQdzBMWFk0NHJPWno1NjZ3MUc?oc=5) · 22.12. 12:40
+- ⚠️ [South Dakota dinosaur museum paid $4,266 in tariffs the Supreme Court struck down — and had to sue to get the money back - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzF3NTFMRjRwSjdfQmxERGo1b09iLXhCRkpHdGxzLUJiLUpNOEk4ZVRtbWN1a2hjU21vbWFsMV9VMjBQeWRjT0RCcndzOGRMbVRnQl9nTVNBWFdMT3pia2ZiNXBvWnJhRk1lYVBDeE5lcnZkVTFMMUlhTVh4ZmVmNDlDMUlOalFzdjBib0lEeTFwVFc2VUUtOEJBYktHUkU?oc=5) · 22.12. 12:00
+- ⚠️ [India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI - The Economic Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxPdzdvVk5ob0JiWmxEWGdFbHVpcTNwbmgxVG0tc2xhLVo1QVhfRW5iYzB5WGpqTXVodENSdndBdVVzUjVUNkdmaFJzcm14YnZnUWFkVk9uNmJ3T2pIVmtUT01zc2RkYllLWVAxbUgxTTlDeF94TDRubjZ3ZnFhMU1sNE1MYkRDdVBuZHNzcVRlUm9CQWMtbE1JakhXak1Penp4cTFHYXdoM1Ftd2NOV25vSTM3SnhQZHFDR1FSMndUX3FpNmFMX2UzYkFxdTY0SlRVNkNLdjBsSnV2ZXNmZmR2VnRrLUVuSnJaMWlWR0QyRGgzY1RnTmFnZzFkV0h6ZzhfSmlDSy1KWG5jRUVmTVHSAZMCQVVfeXFMTUN2X2R3bThPQzRMMWF3LURhZjdUcmoxcTFKZXRaVF84OC1GbWZRV2gwV1oxd29GeEk4dmRTeVdYeU9ueWptRlphVjRTMkRYb09RS2E3T2pRUEs2Q3Zta2hMUVhsazZ1ZmVCbEVLSW8wb3dOT19QM2JzNnlmTVgzRG1ZT1lWWGhaalVSQ1NkY2t4ckozVGxBZlAxM2pvZTFmUUJkM3JadFNQUVE2cGNGZVJGN2tmeVlwQzhkZWh2TkNqN3h0aXYxX1J1TGdXVUJFWm1pUmhSTTE4N1AzalluQjBvUGFJTUlpYktJbmhrM1prOGU0WFAyVVZKRkZ2SW4tMENIUkJNbDE3X25jV0dLSmkyMk0?oc=5) · 22.12. 10:31
+- ⚠️ [KEPCO Freezes Power Tariffs for 15th Straight Quarter - Seoul Economic Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGdGT2ZzNFh5VW1DcGlvUEd3ckplUUVMdUlpT2dmUmtTUEZPNlJXUVNUU2paTDJKM0NkakNoNDB2azNGTGhWODk2MkFhZmNqc0dyRlFHdEhxVFhYUjR5UmNaZGZPT0ZLMkdLb3pqMkZ4d3ZIRVpmdFctSFFpb0JFd19UTmd1VFVhRThmZkhRSVRzQmltdjVWY1pBQQ?oc=5) · 22.12. 09:57
+- [India-Canada FTA to open markets, broaden partnerships - IANS LIVE](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1h5ek90MlBuTEFNNkdEWHZtYS1zXzJLUnlpbmtMSkVfUVNRVllTVlBoR0hhVEhmRTVjQVNxd1hxVkYyTFhUOEk3MldLWnVuX0RTOFpPTEd6Zll6dDlMQVJ2UFp6UmNQekJDRldfUGZnZGQyZ20wemFoLVN0ZFhtUVB6RHBVTHY0R0lyWUIxN0N5YWs?oc=5) · 22.12. 09:44
 
 ## Fed und Zinsen in den Nachrichten
 
-(Quelle nicht erreichbar: HTTP Error 429: Too Many Requests)
+- [Gold extends losses as dollar firms ahead of US inflation data - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5) · 22.12. 12:07
+- [US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XMDVUVDVIU1cwLUlNZzR4QU1EakNPNlBxVHZEcmNlUmc0eWRkOWZxVC1QdERoN25SRDZCeUNQUjlBU0JqdFNxbjN4NWJyVkhDMmJ3ajBKeGVSRXU1LWhxei1ZaUhra1lTMnNTV3pHWV8?oc=5) · 22.12. 11:57
+- [Euro finds small relief ahead of this week's US inflation print - Reuters](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5) · 22.12. 10:54
+- [Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - Yahoo Finance](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5) · 22.12. 10:21
+- [Dow Jones futures climb despite Fed rate hike bets and AI valuation concerns - www.tmgm.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYlgzanNGZmdKVFpoajRRZ19DT0x0aFZTcXZjTTR0MGxWMDVMTXUzWjQzZVFpUTBjNUFqc2R0UExZSkhYamlyM190bWFRNU93SGd6MTVoMmpTdGg3MktXSE1YZVRITFZPSFpiUXNFT1lvMnJhQzBjZnFXeEd6WkF1NHJWWTBYRXU0anNna09aWEV6cDVJbmRkbnJ4M2RrOFlqX1E4WHVJa1gyU05QRjQ0SFVjYjQwZkJRMVR5VVNEZ3JDOEUzS1BYVTgxNm1ST3Z2SDJKeQ?oc=5) · 22.12. 10:02
+- [Dow Jones futures advance despite AI valuation fears, Fed rate hike bets - www.tmgm.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMnU0dmNsQzNGcjJLNFktRFdHRXB0R0l1ang4dUxlS0FwOFlDUHUyWEVsWnZhdE1fUVZFUHFGdVBVYmhhS3duN0I4RjBNTEN0WlJMNEM4bThLQ3Y4WENRblR4bHVoVjItQ0pJdVBOMzR0V0JHdDRVeEpUNDNIcnYtak5jUy1hZDJ6ZEZEd0lVd1RlSG9vSWVIQU9SYUFMUTJDUkZNQkd6TzNva1c1R2NfNnBOY1BaVDMwc25yMlFOWkQwUy0wV0FlalhWRmpreVpzZ195c1hxTQ?oc=5) · 22.12. 09:58
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
-- [Marktbericht: Klares Plus zum Wochenstart](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html) · 21.12. 18:33
-- ⚠️ [IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen](https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html) · 21.12. 16:29
+- [Marktbericht: US-Exportkontrollen sollen auch Europäer treffen](https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html) · 22.12. 14:19
+- [Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an](https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html) · 22.12. 09:30
+- [Frühstartrente für Kinder: Worauf Eltern achten sollten](https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html) · 22.12. 09:17
+- [Wirtschaft vor acht vom 21.12.2026](https://www.tagesschau.de/video/video-1705268.html) · 22.12. 07:38
 - [Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall](https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html) · 21.12. 15:53
-- [Telekom plant riesiges KI-Rechenzentrum](https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html) · 21.12. 14:45
-- [ifo-Institut: Unternehmen planen weiteren Stellenabbau](https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html) · 21.12. 10:42
 
 ## Was der Paperbot heute vorhat
 
-Konto: $91.103 (Papiergeld).
+Konto: $91.068 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
