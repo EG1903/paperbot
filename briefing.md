@@ -1,4 +1,4 @@
-# Briefing 23.12.2026 14:01 Uhr (Berlin) · 08:01 Uhr (New York)
+# Briefing 23.12.2026 15:15 Uhr (Berlin) · 09:15 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -12,19 +12,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7395,50 | +2,5 % |
-| Nasdaq-100 (Future) | 27823,50 | +1,7 % |
-| DAX | 26327,85 | +6,1 % |
-| VIX (Angst-Index) | 17,17 | -15,8 % |
-| Gold | 3616,50 | -1,7 % |
-| Öl Brent | 89,07 | -1,1 % |
-| Öl WTI | 82,11 | +1,1 % |
-| US-Zins 10 Jahre (%) | 5,01 | +2,4 % |
-| US-Dollar-Index | 106,32 | +0,0 % |
-| Euro in Dollar | 1,07 | +0,1 % |
-| Bitcoin | 47193,11 | +0,3 % |
+| S&P 500 (Future) | 7386,25 | +2,4 % |
+| Nasdaq-100 (Future) | 27781,50 | +1,5 % |
+| DAX | 26284,74 | +5,9 % |
+| VIX (Angst-Index) | 17,26 | -15,3 % |
+| Gold | 3595,10 | -2,3 % |
+| Öl Brent | 88,72 | -1,4 % |
+| Öl WTI | 81,72 | +0,6 % |
+| US-Zins 10 Jahre (%) | 5,02 | +1,0 % |
+| US-Dollar-Index | 106,42 | +0,1 % |
+| Euro in Dollar | 1,07 | -0,0 % |
+| Bitcoin | 46877,61 | -0,4 % |
 
-Angst-Struktur: VIX 17.2 gegen 3-Monats-VIX 20.1 -> normal (ruhig).
+Angst-Struktur: VIX 17.3 gegen 3-Monats-VIX 20.1 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -36,36 +36,36 @@ Nichts Neues.
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- ⚠️ [Trump Said There Are no 'Immediate Plans' to Strike Iran. Oil Prices Are Dropping. - Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWYyMk9kd2t0eWJjYkZOOXQzTVhPR2ZKMUVUcWUtbXowWkVOU1Nvck5BUVZJSl9UdU5QbEI5M1B3MlpqblhWeFhzYTZ0a1UzUnNSVmpUa0ZPeXNfdUVvMjBKbVBOdGlibzhXS3AyRVU4b3BWNl96TTFmZWQ5OER5djRCdlE4SUE0UW1vODRkcw?oc=5) · 23.12. 13:52
-- [2026 in review: Markets rebound, China rises, Lilly soars, FDA wobbles, rare disease - BioSpace](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVGlzOGoyWTc1RDJRc09ZZldVQXpsVWxNMTU2X0thZmhjaE5wTmRxN1B2S1R6aENGRXJ4YjQwM3A5V21PVExQUkxZcjFkRTZjV1VnUzRhelVHemdPR1ZtQ1pUYzBqOGdRcFlvM3JKS3hPWjFOSWRjaVJTQzA5Q1h6QlM2VF9iYUlUS2JIS1FrOHU3MmpvWU1DWnkzdEttUVNyZjRIc0J6U3NMT1ZiWld5QVpxZw?oc=5) · 23.12. 13:47
-- [Global shares rise ahead of US inflation data as AI doubts linger - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) · 23.12. 13:40
-- [Taiwan Stocks Plunge 4,000 Points in November, Yet Retail Revenue Hits Record High While Food and Beverage Sector Ends 9-Month Winning Streak - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MSGNMZDJVTlh1RndPOXdjRDFoVWRHOHdSVG92Zm1qclFPTlF5MG9XOFNXQldXaVJrSWswQXh6b0o5OVBRRnZ1Si0yVGQwWGhaMkNLWTFsTUJmNDVLN3QzMnNsMXN6RF9tVi1FZTdCempzc2dSV0E?oc=5) · 23.12. 13:35
-- [Taiwan Stocks Plunge 1,396 Points, but Foreign Investors Buy the Dip, with Financials Taking the Top Four Buy Slots - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE96d29IaVQ2MW1nS2JfeWV2QWpnTWdUM1VQNVdyREhMdXd6MU51ei1jcmhUTy1sRXV6UnF1Q0ZHUTNMX2pvanlVaUFRUVdLTmlVYkZwNzNkVVZKd0VhU29zc0ZNY21zbVU4dDdJUTJhbXhCblVIc3c?oc=5) · 23.12. 13:25
-- [2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says - Türkiye Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnZpQmZGMi0zMWttSTBvTkZCNUVqSnBMOTZjbjA1RnpyTDhvZWZYdzNlOXY2dVlmaDlqeWlXdTVQX2s3d05PU3U1R3V0NFFudVZJazR5eGNUeGIzbGtnbWtvMWlPcWpHV2xPWEo4Vk02anh2b0x6cmdWdXpuVnd6ZW1qWm42MWVaZ21TTmxsVkdnNXlRVTZTd1oxOGV4Z3I0REJXblF6bXNfaHcxT3BlUnpBVkJkZw?oc=5) · 23.12. 13:24
+- ⚠️ [Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xfRTZJRi1CUzhLTnNHZ0FiREYxS0VNLTJCQ19jamxlYmdXa0h4Z0pEaU1Ub3hKTUFuUDJxTzMxa2lqc2hPZElVeEJ4SERCODJHOWczVnducS12RkdDcDhOak1iTW00cF9JV0xFMlZacTdpLUN0QUUzMl91QzJpcU1zb0xJQnpSVkRhZzI5V1Q4eWY0a1Fna203WS15VmpGOXYwVG5tX1gxaU3SAbABQVVfeXFMUHhYOTlTVTRaR0JOWklRdHc0a2RBQk5xeDQwT01oWlNKMEUzekpIV2gwWVJzTXRfdWNwSUp0bjJ3NXljNkxqaXRjMmtraUN1RWxlTGtXRW1aOFpwZlg4ZThOdmliZHk0bnBMLUNYWjZVWU1kblZrYmVOVzU2M204WFFtWHlseXhEOF84R3IwNG1tc2REM1FPSm9BTFplVk5VZnlRTG1UYkx5LTVzSmI1U0c?oc=5) · 23.12. 15:00
+- [iShares MSCI Taiwan tokenized ETF (xStock) Exchanges EWTx Markets | Buy & Sell & Trade - CryptoRank](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZjlNckRRV1ZlMm9UVmNjNDZlcUtmbjM5WVpBUW5UNnJ5TFdPT1piZ1kzdUs4bTNVczVvbWdmN0dZemNFVEwydjJfNVczeC0yT3RpUWt4SGVlRDJ3a29TR0l6SDJWT05OWUQwOUtjYWlXejlNSFQ1em1BYm5kX2tDdVk0TWs?oc=5) · 23.12. 14:59
+- [Rare earth stocks rally on China curb fears. Which setups stand out? - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjhpUnFsNGg3ZHk4ZVRxRjJrUWRpLTBmM1I1NEU4djBZenMxY2xIM3Etdmt1ZXh4QmhRUm9tcGJyLWN1djREdWJod21iWWJhSnB6ZW94d19rSjBzMmFfU0dDbDNBVEM5a3hZa3k2M2Z2bWdRTndaYnpPZWlES2daZDZSdkd4UHdoZlB0SHk5TF9VQXBJVGtLSjJ3?oc=5) · 23.12. 14:57
+- ⚠️ [Two oil tankers attacked off Iraq's Basra port - Middle East Eye](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZnZrYXMzOU9jM2RTc3lBS3dfcGhib2JCTjdwaFhUOFR4X3RsYng2azZvMFM2a3FQd01fNzE4V3hNSXJTODFkQnF2NS1WWVJ1UjZ0ZTdZTXk5cU42ekF4VGYxdjduOTMzOVlTSTVlSW5JNUVaNkNUMm80ZnF5N055TV81WXQxZlVWbzFXNktldURVamlGdWtSYUQ0OGpGcUU?oc=5) · 23.12. 14:54
+- ⚠️ [Oil prices fall nearly 3% after Trump says there are no immediate plans to strike Iran - Quartz](https://news.google.com/rss/articles/CBMid0FVX3lxTE03b3d4MUdNdE9HMGFKTXZISUJJckdyUGd3bkhwX1BBTHVoeFpTTFY2M0JVTno4WmFJdVlhdDV2ZXF2UEE1VmxTdDFNQVZpMlFGNndyc2hGYk1vMmlFVDdOSWU5ZWJYdXZmQVVjY1FFUERVYjhWWTJB?oc=5) · 23.12. 14:48
+- [Russia oil and gas revenue seen at six-year low in 2026 - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFBLNFRtWFhJUUtqRk9lLVltYy1DLXJ5aEdaVE5iOTBKckZ0Qi1jOTd1MDRic3ItWi1SMEhwTms5MW5SZUZxZXh5TGd3djlKV0NXSEQ5SDlHS0V0NWZqSXB5MVlsbnd6bVRMOVg4MllBRDh3SEk0TlRteHhhMkdjOE50RmxxdDlidVVDQnN5SVMwWXprMXJHd2NvaHFIWnhndVE?oc=5) · 23.12. 14:36
 
 ## Zölle und Handel
 
+- ⚠️ [Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0 - inkl](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaVdQTjUwVHdqcnNiVl9RYzB5TDJnMlRvWjQyVGNXSlc0cFJMUklDUXVxdHhJWVFZYjVXRmpXT2RqdE9jOG9TaWEyUEtWcDBhTkN4RW9ZYzhzU29DbXVISVhMLVVKeWJzSHQwZXpycmllSFNzUzlpVkdOeVVXbnBhcG1Qd3I2OXZlbVRZLUc5WW9FcHFyX2Z1WjFESnR4aXF0SjZSaWlCZlNSTGNHRGdlWFVPSVJPU3JHbFRQUUVPLXFjNjBqX0tB?oc=5) · 23.12. 14:56
+- [Canada's economy posts modest 0.2% growth in October, matching expectations - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhkdzBWQlF6clpXZjdZM2xxWmg3Z2tNYlNXdXF0QnpPa1hXclEzbzNPRjdpdVBkaGUwSHZwMzk4aUlaSGwweGlVbEJHZmhXUXkxdTEwZGdZcmlOajE5ZWdxUTNfQ0F0VDFRczlCcGtSeE1yVkZGN1VMQVM3a1A0QlU4clp2UWtpd0ZNZ0hUYklZMllpamRjdjdWYlZ4VG1WcmFUTHhORDRyMEM5UzZhcWw4Um44N3dnS2Vn?oc=5) · 23.12. 14:37
+- ⚠️ [China Reportedly Weighs Sweeping Rare Earth Export Ban in Retaliation as Trump Warns Chip Bill Could Trig - Benzinga](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaDdRWG9TekI4TXBGZUV4cTlxNUdKeFE2NEtNSnJHNk9TSnl3ai1YeG9vQ1J2UlZUTlJLYU5XblRtNWUxaTVTSXRmeWNwcmxPSndTUld5UnY5dzRSLWlHNmtWNUpSZnBXdGlyUUt2SGdDX2Q0ZkloOXpRQVV0SVZvOXVyUFJCLThmSHJoX2dxaDRDN3BHc1VTelBDYUJjaGRUSTM0STlWOUFLQ1lzaHFWZ1N0cXhHV3ptWV9PX3FHTmlYZEhFTFZSVFd5T1dQUUREMFJWUHlkQkY2NjFjRGVCZGFybUQyaGZ2c1dhVGJxU1I2RjZOMlR0NXczZk1sVk4zMEdqUlJITE94VFBCaVZlVg?oc=5) · 23.12. 14:30
+- ⚠️ [Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5) · 23.12. 13:58
 - ⚠️ [Trump warns China chip curbs could force trade war, hinting at veto - Axios](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5) · 23.12. 13:34
 - ⚠️ [An Economists' Festivus Against Tariffs - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDZDb3poTkZ5Z0pBS0lUa25YQ2pickNjQnJQelZpZ1Y0QWdxdVhwOFdhNmZGeExDTkt5RWJ3cjZjYmE3V3VVbzJvSnI0Z1lKdmxqYUtyMHJDRlBfODg4LUtKUG5HdXlNYVY0aGRkQWcwcHVPSHM0RDBWOFNDd2xrbEdXam1EM09YcnZ0eHRXdktEUFBVY0RMZGRWQ2g0U3hjWHc?oc=5) · 23.12. 13:30
-- ⚠️ [Experts ‌seek investor guarantees, affordable tariffs to grow mini-grids - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTc5bmZFTlBBU3dHQkRUSHdPRGMwTnQ2Rzl1dkpUcUlEX2FnbUdMNlhvZ2JiWGNJeW1lVENJNDZsRVJIZW5PdUdaLUMyWUFyOS0tcjFQcFBrV1F2clc5Ni1IYXNJYWthdm1kUDMtYmRfT21WRlBiRU1kcDFMTlRVSmkwel9qQl9kZERQdDF4RnV1Y0dGbUFFYVpR?oc=5) · 23.12. 13:29
-- ⚠️ [Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5) · 23.12. 13:21
-- ⚠️ [Trump Backs Broader AI Chip Sales to China, Warns of Trade War as Nvidia and AMD Stocks Tumble - TipRanks](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0czNXl6VFFBY2xuSXUxb2YxRUJrQkg0Tzk1OURXdVJ2Um1KTnBIWnJESVp0Q3A1ZElzU0h5bE1KMEFBZWFNYUNzZU5CMHFkUWVYcjZUOU4xYlpWWmUxRkx0N2xvN0NhRE5YeVRqdld4MmhwUGh1bm5iYTZUWnpZNDZUR2Y5MzNtZkI2ZmpWSHpqbTl1dWl4My1DZWVlYmo3ZXZZY2hQemNkMHRrdDRkUEY0a2NIZ0FDNzZWM0Zod1U?oc=5) · 23.12. 12:53
-- ⚠️ [Report finds U.S. auto tariffs had $103 billion impact on economy over two years - WWMT](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbG9Md0pXdHNmcF85eWQ4emtab0J3NWd2a2hjUWpibUl5N0pwMzM4M0s1clZGWG9kb0QzWnJxb29vYUdIZzdZWEdDY2xCSEY3cEFYaVVCYVVIeE5rSXpIdEFmSGhEaTJEdE50NTVURl8xT2UzY2FCNXRjdUNmSzJVSER0NUZlXy1Dd1lPaXNZUFJiVzZCZzhWSVVDeFpqQm8tVVltVHNfTGJJMURtbXRPczd2VmRtTVRj?oc=5) · 23.12. 12:51
 
 ## Fed und Zinsen in den Nachrichten
 
+- [Euro slips as US economic data keeps Fed rate hike expectations intact - www.tmgm.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTklSZnFnY0k4bW1EQUhfUUJSWDJtVDBYWlZ2cnRxTVhwTWZpODVmOWRWR1o2blQ3LTEzRUNXNlJqQWtOcjJUT1hpOEZBUE5YeUtOeENyMmpYSWwtdUotcTk5X2dfWElxazR0SWw2R1VDNlhmLXJUemx2QVdEUFNITVk5Q1h5elYtYTd6RUM4QnowN0YyYWZBZDhhN25keTdVWTQ0SGlQd042bEw2c3JZLS1FbFB6dkgzV0tXY3FhME8yM0Q2bVlvVjlVbWRCZjdzd3A5YmJR?oc=5) · 23.12. 15:03
+- [Gold Rises on Dec. 23 Ahead of U.S. Inflation Data - BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMickFVX3lxTE45WjlWSkxmNG92d08wS2pHcFd1bUxwNmcwV0M1VGdVc095X1g0aEt4M1o2dGstZmloZzRZRnF2cWpuUnprSXE1ME1VS1lvZjFNYy1LUkluQzlXNThLcTcxbzE2NHVoSmFXZmFic0VrR2JRdw?oc=5) · 23.12. 14:56
+- [History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom? - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmpITVlxVEtTRlRsWmp6TmNsbGZUcXNLSl9hMnBJcXF0VUNxMlFFWWlhZE9NY05pSV84ZS11X3BoMm1vbkljWk5SVWgzdUl5ZGFaSXRDdjlYa1A3emppNC0td21mbThkdnNmYkJuUGQyNy1kdE0tZjFwZmdQNzRRTkZIb0xBWTBydTRHVzhyRHVhdzd3RkJF?oc=5) · 23.12. 14:50
+- [Monthly US inflation slows as expected in November - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5) · 23.12. 14:45
+- [The 'Santa Claus Rally' starts Thursday, but it has a weak record when the Fed is raising rates. What inve - The Economic Times](https://news.google.com/rss/articles/CBMiswJBVV95cUxOb1hjLXNaMmp3TmtUT2xGcTg2Y2VnZlB5YV9OZDh5ZTN5UVdBNTUta0ptWU9OVXZuU1dPc0RrWUx1ZHp6RkVhTHc5dmNScVlYdVZzeUptWkhIa0NiZnF1NGlmNkN3MUJDbWlsTmVFRTNiVUFIOER0TFVFaWFLc0FCMFhsUmV0UXo3Ql9WTElnSVluaFdoS0tITVhCYk1LNi1Ib3lzWDdRUE9PQ0RiTUV4bFhlcndHUWZZdFNJbUxZTnp6OWhZY1U2OVRoRnA4d2hFWHFabTVpRnFzTWtuSHR1Q0Vxc1pwN2NfNHAzOGJ5eFp2LXhUbXBCQi1peXgtQ3R2dk9IQlg5ZFg3QTBSdUFQbXRybFpSZGRpOUY3RTN3TnlLSG94cFNIY0JKUzJhUjQ0cF9n0gG4AkFVX3lxTFBQTnZXMmJoMTFjRDFqQ1RjbEt0cFo5MXpkdUFKdkY4d29helFYb3pld04yS3hEWlNEakhIT0ZCeFdWNFQxUVNONWR1cjcyb2Rac2kyNC1FaUk5V2U4RUM2NTd3c3JiNmZCWk43aGZfeldQZ1BoSjFBeWZ4UFM3UXNpOUE5bk54QjkzS1VJZTNzX29WVi1sZGpxUVhZaFdUSjlHVmtyYzIzeFY5dlJFSzBhcjRyb3FIUjlmcG10LS0xNDhVbDdWZ0VSZXNCNE5aUWxEVWdOWGlRVXJPNExqRXhvSVdMT1ZlVGdsQ2ctY3A5NXBQeThaZW8ydFVmM2tCTDhvRXdNUFRlN1E3SjZsMklsMWhQWEl3V0FXSTFEZ3RTcm5zMnZuUmtrWkM0TEtGekZiX1pMRTlpbA?oc=5) · 23.12. 14:33
 - [1.0662 at hand: EUR/USD nears 21-month lows with US inflation data in focus - www.tmgm.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM2tpNmhITUt5NDIzMXhCbUlJWG56Z3RBalRuQVhjUFFXdEdsZFoxVTZrWDNuUC1xbTNFZjAzTVozVkdjcE15Tlg4U3BzX3FuMWx6WmlSS3N4Rl9na3dvd2NTa3ZkM2p0cTlPX0RqUkdicF95cUc2Szk3Q1lHcWtBNFM5WVpRRndVbVY2aGlweXRyZ1QwNjJNRE51UEZtV1g1dDB6bVNTZUtGTHFNRjRySVlsSnlqbUlQSmF0X3M5ejJuTVUtSE1mNmYxVHFWZGFoTDRvLTZPcUpkdw?oc=5) · 23.12. 13:55
-- [Global shares rise ahead of US inflation data as AI doubts linger - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) · 23.12. 13:40
-- [Markets Price 60 Basis Points of Federal Reserve Rate Hikes in 2027 - TOKENPOST](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zTFhlbUJPd3Q5aHczcndHR1VEOTNBeFhXT0s5ZWpPVlFfUTBzZVFKejdwLTlHMlZqTXVKS1ctemMwb2twYXJQZklzVnJGVDVPekRVR240ME9tdw?oc=5) · 23.12. 12:31
-- [PCE Expectations: US Inflation Forecast at 3.7% as Markets Await Key Economic Data - Coinpedia](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnV0Rm9scl9lemloTzBlMlVvVmNDY1dPS0VXVUdjMkZrWFlxeF9YY3lFd25NWGd0QU5mNzFhckoxMDJSYUtKWlNiOVlZSDNnblAwLVdiR2VQdnkxMG1Fa0VQY1BaYkd0Q05lT24tY1lBX3dYVUpXSkpQLWx5UlYxaEZCbnI5NjQzM00ydGpiTEpqYkFPaUZUT2V3YjVhdXR2X0k1ZE4xajZ6Qng2cmR5cGxldEFzbjJHOGJqTNIBwgFBVV95cUxQMVYwT2pOYlhQQklkZFhqU2huN3lNcnB3VjBqZEUwSFY2Yy03Z0RxUEdBakZJZ3J1TDVocHlSMURIdlc1aERnM1ZIV1l6U1h6bU1uTmdZZmVzd1hPR3IwNFYyT2h1eWl0OVNMelQ5cVVsYVlSYWYyNW04SHVoMkxPcGJvbktOMzhUTnM0WkREczdfaTU2S0E1YUFsTnFRVTBnR0VkUHB0VVd3bmRlSGlpaV9LclpibkVNUWg1bWhCM2xidw?oc=5) · 23.12. 12:24
-- [Gold rises as softer oil offsets caution before key US inflation data - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) · 23.12. 12:11
-- [Gold prices remained stable as the market awaited US inflation data. - Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbkNFb29GUk1Mcjllb3RoX2FhWHZzOWNWS05ISWwyUF9NUXpXaFNQSU9wcENrSE95MG1rTHdHTGhCTFJ4OWItUjZ3elRFQVJlNTlkSnpna1VtVXRGeFRUbEsyb2VNeDVlMGpIRzJNM09PM3FuX00yNW94Y0VHVGo2NzZ2VkJQd2JhVE9CcGVNNA?oc=5) · 23.12. 11:45
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
+- [Marktbericht: Niedrigere Ölpreise - mit Folgen an der Tankstelle](https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html) · 23.12. 14:00
 - [Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht](https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html) · 23.12. 11:55
 - [Tesla-Fahrassistent erhält Zulassung in Deutschland](https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html) · 23.12. 11:19
-- [Marktbericht: DAX klettert weiter](https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html) · 23.12. 10:35
 - [Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht](https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html) · 23.12. 09:53
 - [Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang](https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html) · 23.12. 08:36
 
