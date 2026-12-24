@@ -1,4 +1,4 @@
-# Briefing 24.12.2026 21:34 Uhr (Berlin) · 15:34 Uhr (New York)
+# Briefing 24.12.2026 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -22,7 +22,7 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 | US-Zins 10 Jahre (%) | 5,03 | +1,0 % |
 | US-Dollar-Index | 106,06 | -0,1 % |
 | Euro in Dollar | 1,07 | -0,2 % |
-| Bitcoin | 48335,43 | +4,2 % |
+| Bitcoin | 48372,32 | +4,2 % |
 
 Angst-Struktur: VIX 14.8 gegen 3-Monats-VIX 18.7 -> normal (ruhig).
 
@@ -41,11 +41,11 @@ Angst-Struktur: VIX 14.8 gegen 3-Monats-VIX 18.7 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
+- [Coal tops $160/t as China port stocks fall, Indonesia weighs output cap - The Coal Trader](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNl8zTFBqaTNqRnNpb2w2MDFXbUFzdWJuOFdudUhScy1pLV92cDQxVGVYd0ZEMXpjdDNoTjFDbGZLOUlVV0N0dHU0c0JrMXU3cEdIaGxjcENsYW5VM3B6RlAxanJvQ3VyTHQzai1hbUIzVlVEZXBhdUFqVVFwVGo1TlRlX2JWTVZJMWNwZVp1UmJ4VnRYa3dqTmlaZmM?oc=5) · 24.12. 21:35
 - [Iran’s Legitimacy Crisis - Commentary Magazine](https://news.google.com/rss/articles/CBMicEFVX3lxTE5Sa1k0TExUYllINkJ1MWZjNEotQU9GTGdBV2JNS29mRzI3aXdNWXl2NDAxa19teU1OWVZrRkFvRF9EUjlOdjdab2RmOFhVVjdYbjZleUpmZFVTN2FSMW9UUDE3NmdKSTNMUnVHZ0ozaVM?oc=5) · 24.12. 21:18
 - [AI capex stocks make up 85% of Taiwan’s equity market - Crypto Briefing](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VTzlUYUR0Z1hEWENRQTI5eEN2Q1RHSHdiaE12Nmp2YW1nLTEyenhiYlRlVmNlMk9NbldiNTlDYXIxTHFHLURuMHhmT1B6aUdoZG5pM3FGMjhIWFJqcE1kSEdsRnJ0Y2hqQmZWUGJSUjRBRW5DZ1dN?oc=5) · 24.12. 20:45
 - [Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters](https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5) · 24.12. 20:41
 - [Stocks Supported by US-China Trade Truce Extension - Nasdaq](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5) · 24.12. 20:26
-- [Oil Futures End Mixed Ahead of Holiday Weekend - WSJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5) · 24.12. 20:21
 - [Crude Oil Prices Pressured as Supplies Flow Through the Middle East - Nasdaq](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkc4eFpNeS1ERXJJUTRlUGtsaXR3LS14Snh6dDcwNjh5cHRPZG92S09hSGVweHpwRG1KbkdKUE9aV1ZKVzZySE9FOXJ2NGFSU0Y2TVV6a09Cd2JDUUpPVUJFYnhZNjU4NGY3Rms1WjdDREdSeGhxeHRBa2QwV3VYc2prNEFFWE5BVHFfRWVLREdQYnExa2JR?oc=5) · 24.12. 20:08
 
 ## Zölle und Handel
