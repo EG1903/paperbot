@@ -1,4 +1,4 @@
-# Briefing 23.12.2026 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
+# Briefing 24.12.2026 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -12,19 +12,19 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7428,25 | +3,0 % |
-| Nasdaq-100 (Future) | 28071,50 | +2,6 % |
+| S&P 500 (Future) | 7457,25 | +3,4 % |
+| Nasdaq-100 (Future) | 28185,00 | +3,0 % |
 | DAX | 26305,62 | +6,0 % |
-| VIX (Angst-Index) | 15,84 | -22,3 % |
-| Gold | 3631,60 | -1,3 % |
-| Öl Brent | 88,52 | -1,7 % |
-| Öl WTI | 81,42 | +0,2 % |
+| VIX (Angst-Index) | 15,68 | -23,1 % |
+| Gold | 3660,90 | -0,5 % |
+| Öl Brent | 87,64 | -2,6 % |
+| Öl WTI | 80,74 | -0,6 % |
 | US-Zins 10 Jahre (%) | 5,03 | +1,1 % |
-| US-Dollar-Index | 106,33 | +0,0 % |
-| Euro in Dollar | 1,07 | +0,1 % |
-| Bitcoin | 47206,93 | +0,3 % |
+| US-Dollar-Index | 106,22 | -0,1 % |
+| Euro in Dollar | 1,07 | -0,4 % |
+| Bitcoin | 47651,61 | +2,7 % |
 
-Angst-Struktur: VIX 15.8 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
+Angst-Struktur: VIX 15.7 gegen 3-Monats-VIX 19.2 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -32,34 +32,39 @@ Angst-Struktur: VIX 15.8 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
 
 ## Weißes Haus (Präsident)
 
-Nichts Neues.
+- [Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research](https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/) · 24.12. 00:25
+- [PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/) · 23.12. 23:47
+- [Congressional Bill H.R. 11270 Signed into Law](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/) · 23.12. 23:37
+- [President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture](https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/) · 23.12. 23:11
+- [Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/) · 23.12. 23:06
+- [Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/) · 23.12. 23:04
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [Easing Middle East Tensions Hammer Crude Oil Prices - Barchart.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVJodTVwRzVtQ1kyTkZmWHZlQVlJLUFjbFBOajFabGRIVFFzM3gyaU9yRUtJRGg2UG1tNUlqekJYZkU1OWRCMWpzNHk0dzhzUm4zODlFRlhUNFdFUWtTTHNxQVJFb2c1MGJSc29rYWZtb2tDUzhYNTFrX0lKc1VfNk43Z0dDSzZWS2xkaWg2MFFSVHRNOWwtaGFFbw?oc=5) · 23.12. 21:14
-- ⚠️ [Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera](https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2JSX0NmMnRJbUF5T0ZPUm5haURWMVRfVTY2dGV1SFByYUlsSFJpSUJKdDI2RDlzNW5ncVBUOTg5ODVGbW9fNFkwZnJ4THBhcnMxWTR6OVJMenpLQ0V4bXNQYVJxc1B3OFZyeGhvb3dqWkdRVjY4VlZ1UDdXalY3QnF3Z0xnN0hZT2VHYlJkNGw4WERSMkppYlN1Y0Z6UXRFUXRsVGZWQlZFWmpsYlVkR0ItX3TSAboBQVVfeXFMTWVDSG1sUkZGM3ItSEZwcTZGVFo4dEdIV3ZNRmpZc0QtWVpkVWZ3RGlzcklYcVk5cWh2ejVaSmVPVVh1ZVRjTllodEVlaHA1MTVCOW1wWVZvOHBxUUZEcEVXV1NZTnFRQWZiWHBmeVdYM3ctb1JodmxlSlFzc0tyNGtBclA4eHVudzJzd1ZjT3JETF9DT0F3aDBMcUJ5TWpDSnZPbWd2bF9PVU5DVU9xU29SODd6XzRuYzJB?oc=5) · 23.12. 20:58
-- [Russia’s oil and gas revenue heads for lowest level since 2020 despite Brent surge - PrimeXBT](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWJuMUFiMW9jYUdkemtUanl4aW9LalF3Q091UmhKcFdweXlEZFZyb0FVNlRsR212TXBXaXFxSEJHcHBuM3A1TlBGZjN5UnpOcFV1bk5wMF9Vb2ZLZTJ1ZEMzdERZUEI3MGdCREJITmI2UGdpeElkU25HNl9GWlNGSTJOc1gxN1FFOE1QcktDVHp6cm9rRkdZYkNvc2VrcV9oUEVvOUVQUW9QSEk?oc=5) · 23.12. 20:51
-- ⚠️ [Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5) · 23.12. 20:32
-- [MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban - Barron's](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5) · 23.12. 20:20
-- [Israel's NewMed goes after producing oil wells in Venezuela - BNamericas](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTdUaHhLVmVwNzlkc1N5UFphT0pqMkhpdldHcTdlaTYtTkswTXY2SDhKNVMxNnowMEpyOUdyaGF0ZHNvV3NTaC1UemV4b2xwdWVSR2R2SzZKU3B6RTAtQTB6NFFoWmJtSnRnbjNKbEtzLWlxUC1YV01IeE9nemR5aUlsNTBZVExkWDNEZW9TYTZFMzMyYTJRRA?oc=5) · 23.12. 20:12
+- [Oil prices retreat, but Middle East supply threats remain - Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSENjZXBfN21fcWNta1J1U0VFczI0RW1yaXFPeUZuZTZvN044b1VpY0x0WE5KTTNKZmR3dlc0c2lhcnpsR2l3enVUSXJoOExpcThaanNpalpLVDBWeVZ0Yk1XNHN2QXk0WDN3dEdMT3FabjdxSHFrU3RiWnBmeUlxdjZQVQ?oc=5) · 24.12. 06:54
+- [Iran Government submits 2027 budget bill to parliament, assumes $85/bbl oil price: Sources - IranOilGas](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaEd3c2d3UkNwLTlOUWNXUFdjVlZBOU9sMHBDQ2thS2VaZWI0Q003dnphQkFYSTVuX2duN2tpNlc1WXVfdkFZbGpOazMzUjU1bXh1bWdkcVVlOTFSS3p1cDNud19obHhfUFpPR1diNUJOLWw4VXFEN0VrSHZCeVlpYlpHLXBpMmV5NVo4SkI3MW13aEhFRllBdUQydkFLSDhGdVBZMC1KU1hnaGVSQzhyT0xYNXhZb3d3VGpGNkJ5Qkh2X1FiNmFxY1Q0RkY1TDA5b1lacUdhVXVJSDJuWU5mVHFKSng3Tlk0MTBDRUhRNA?oc=5) · 24.12. 06:49
+- [China stocks slip to near 1-1/2-year low despite US trade truce extension - Free Malaysia Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamJhWWk3bDFXeWNOTzVqbGpOLUIyYTUwS3RyZ242VTFkOTlGY1gzVHAxNzZSTVoxMG1yN3R1YWJMR2xlSFhTVGFIbjByX0ZnNEtsc0xHVDdJMFRkZDZnaDdiaC1wYUlGQVZ4S01PLVJ0eThzRmpOSzNaVFZJZXlYcUM1cUZmY0ZTbWxCbzBJVDRoQ3FEVnZKNU05dHNhRVJQUTNOdXI3X3djTDJNQW5zR2tYTnpUUTZ2MWpNOWJkblBnTnZCQU1MR2R1MkRvYnVPUUE?oc=5) · 24.12. 06:26
+- [Hong Kong Stocks Rise As US And China Extend Trade Truce - Finimize](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVW1ORWFDZE9HaHNleUQ4ODJ5VzJvRTUwWVZNR2NiLUF1b3A1ZDN1TFpQeWVLMEw2VFQtQzEyMlozMjRfaXRUS21TNHlncy1nbFNPTE51MGRsYzBfaVhTZlFuempLbzItc3JydzhmM1plMlFwTUt1R0ZvQlBOTXZad2E3TXNLOFYtbDU4VkZR?oc=5) · 24.12. 06:12
+- [Asian shares advance on US-China trade truce extension and a rally by US stocks - Toronto Star](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYnYta2M3WWtjVHdhcmh3dDlPamJMU0VLbXBwWGlKRU51V3lwT041dXpmVG1nX2l2Wk9GZ3BRWEVxV2NQUTZpNlFseDlScjlGZzdjSnRRSE1kNE1ZY1Y2eWRyU3p0a1VWWnBJNVhXTG9iRnBNUlc2aWttQWplWmsyMmF3OFNuaVJKR1pxcVJaRHNnNWNhdzVXSk9YYmw1dmZESjZxYkFVbG1jaDNuX1pWTGtnMmxnZlVtbHh6SGk1cTNRaFpPbnlpVEVDc3FaZXIxZnpPN05pb2Y3ZGE3a0lxdnJYVUxrZ3k2LVN4dWNrbE4yc2dZNDhB?oc=5) · 24.12. 06:05
+- [Asian shares advance on US-China trade truce extension and a rally by US stocks - The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDd4U3UxWVhQWUZleVEwUWlyeHpJZ3MyeTZ1SnQ3ZzlMMVk2RFRHWV9EQjVQd0lpRVd3QklfTW1ITFhrd0tTdFpMLVc1al9sRzhSc2xYLW00NjN6Z1pkYlFKT1RCSThrWl8teUNoWnhVSHBLNFVPeGlhVERJWjlraEEtX2FzcDZyTW5qMm9pMEdfbDdQNl9HSlBn?oc=5) · 24.12. 06:03
 
 ## Zölle und Handel
 
-- ⚠️ [Nvidia (NASDAQ:NVDA) Stock Rises as Trump Warns New AI Chip Curbs Could Trigger Trade War - Stocks Down Under](https://news.google.com/rss/articles/CBMid0FVX3lxTE55WE9KaDQzUjdrN085V25JV0tHaEpvbHRwc21NWkFzM0tZY1Y0WDgxRWJYUlhUZTM3ZGVmbUhWdk9zVTZkZUlPSmhqXzFzSFJ3VnAxUWwzcXhSRjh0NGJwb3h4Um1kNldRU3U1RXRiZzRmeV9lQWp3?oc=5) · 23.12. 19:45
-- ⚠️ [Intel Stock Slips Again as Trump Warns Chip Export Bills Could Spark Trade War, Chinese Orders Remain in Doubt - International Business Times Australia](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbm03WWdoc0R3SUFXQWJ3ek9xNUhxOWZXYU1meHZ5eVBhRVhyd1hmaENTYk1iR29RcWY2b29IXzFDdFhVdmFfaDZxdzYyQWVwMWlfX2FIVktYaVBqMS1tVExScndETWY2NHhhOGh5TGhrbXM3WHVlOC1XamNKaTV1bUZ1YWt2VG9RVmxz?oc=5) · 23.12. 18:08
-- ⚠️ [Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war - MarketWatch](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5) · 23.12. 17:59
-- ⚠️ [Morgan Stanley’s Zentner says withdrawal of Trump tariffs would boost US economy - American Journal of Transportation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2tJbHF4amJJaHdNa1JESW5PNTBsdUx4b3FTM0lNR0lOR216cUpQQ1l6RTl6MkRHZDUtc1BnTVBDaFZyVWdOb0xkOExYVmhhd1JldkU0dzMwc2E2ZUpCX3VBV1ZhVFVrcDlFbVNnd0NuNGJraDBYZ1UzNmdQZ25SeDRMbl91X05yZ2dCRmYxYmU2M2pZUVUtSTM1WjR3bDJRQkFXQWc5dTJPTjlyWXJMSFBXLWdPdDAx?oc=5) · 23.12. 17:26
-- ⚠️ [Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5) · 23.12. 16:39
-- [Canada's economy posts modest 0.2% growth in October, matching expectations - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhkdzBWQlF6clpXZjdZM2xxWmg3Z2tNYlNXdXF0QnpPa1hXclEzbzNPRjdpdVBkaGUwSHZwMzk4aUlaSGwweGlVbEJHZmhXUXkxdTEwZGdZcmlOajE5ZWdxUTNfQ0F0VDFRczlCcGtSeE1yVkZGN1VMQVM3a1A0QlU4clp2UWtpd0ZNZ0hUYklZMllpamRjdjdWYlZ4VG1WcmFUTHhORDRyMEM5UzZhcWw4Um44N3dnS2Vn?oc=5) · 23.12. 15:26
+- ⚠️ [Chip export restrictions could trigger trade war and rattle stocks, Trump warns - KEYE](https://news.google.com/rss/articles/CBMi6AFBVV95cUxObzVHMXVyTF9nU1pyVE5XWHN3OWoyb2ozOW1KZ2ZOLUR6ZHc4aEJTN056TXJUY1RILUttblNIbEFzZjJxV00tV0JvY2RIRlFrNzFhRnhqN28tYUV1LWp5WXh3bHFKVjhNNUlsaGZkUHp2NW1VdjVPWTRJTUFybDVlTlZ2cGV2TldOcko1NGQ5QUppRkhKYVlwdHlIM25xaFVKTjhBVnhGOTlndHNseU1sWHFBY2N0SDdMdTNXWWxUbjZXMllFMVU5d3J0alhzX19XQk1OS011ZkZXM3JodnZMRXl0X21OaGlk?oc=5) · 24.12. 05:19
+- ⚠️ [Chip export restrictions could trigger trade war and rattle stocks, Trump warns - WJAR](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc1hRVnhZLXJ0alNHVTNiQnpEbUFnR19ZNURFX3ZySi1jSXhadDNFNUF4bVdoS0RNT0lfNW80QlpVYnM0emhvaU53cTViMTRYbzZsNGoyV0RfYXVmazBXQXNzSUpEa0dHRGktWEhHa2s0blFkSXliV3NMZTd2cVFwVFF4REw4MmFDaHlxWFQweTZhN0tWUjZxM19YODNNUUJjb0pBV2NrTFdYYVVlRDBiSzI0a25DUFBWVFNMeFZIMlJhN24xRWpMOTJ4UFZvZVd2WmlIbWNxTU9yV2l4RTY4YUJueUV5a2M?oc=5) · 24.12. 05:07
+- ⚠️ [Tokyo stocks up in morning on US-China trade war pause, easing oil prices - 毎日新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE1EVXZqU3RqYXZLNXpiNWl1MXppZHZ4TjlLdTYzUlZ5LWNXR0lrUGxqU0tzMDJueXZ5cENZZkdwWVpYdXlldjQ2Wm5uSWNVMlpNSWhXcGwwb2REeHBCR0U3VFVXMDFMaGdvNllTbnh3azY2bEE?oc=5) · 24.12. 04:35
+- ⚠️ [Chip export restrictions could trigger trade war and rattle stocks, Trump warns - WPDE](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd1lEeWtnXzd0OURGRjFyMmZOcUsyR3J2NGVkNGdtVUhEWTZITURDcnk2b2dKMk1Md1cxUVRPdTdIRVRidDF6cm41MVI5YUg1WmhQbzRBWDZsUVhiNnRXakFOdVU2TnBPWTdJWmR4dnNWVkwzTFBOVmd5cjVQeWJpRGE1amo4QXFKZ0liWkozMDFMdTVIcERIZVV2M19lblVVT3RCeFdkdXJ2UFI1Y2RMNGxldmU5NUdfRjgtXzhHcm9EWG5qalcxcUNBcko3NlhzYWVlZ2NhUG1sbXltMy12SjVVMkVIRkh0OXc?oc=5) · 24.12. 04:20
+- ⚠️ [Chip export restrictions could trigger trade war and rattle stocks, Trump warns - KDNL](https://news.google.com/rss/articles/CBMizgFBVV95cUxONXcyM1FBRkRGekNObmhBc292TzRuRE5RdDVsSk1yalFaSHRka2hkcXBWc3hWUmFnTElDckNJQW9aZVlnSl9BWU8wN0RhS1VqazRVTkVIUENhLTlKblBCaEEtRTN2RG03cDdrZllRdzZoT3ZKSUlKNk5WMk50Z08xcnEwdzhCNFdzSmdxYXM4aFBSMmowcDJFSUN5WUI2SThyRE9USDRzYmQwNnlad21Ua2xkaFhjV2NiMlpTXzlob0RSS2ZQeGtjdHFCcVloQQ?oc=5) · 24.12. 04:20
+- ⚠️ [Chip export restrictions could trigger trade war and rattle stocks, Trump warns - KTUL](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGNibVlRTE5CdDBFNzhFaW1ubkotTGw2VXVFNVAzVkY3bFJiYzE2dFg1MWYxMnFicVVEM01LTDR2V0VZZU00ZV9BTDg3WmsyZkZPbjlfZ19pZ1lUQzFKeUpmSExDYmo1enJ6cEpLdUpwY08tamlidnA1SWJJVWZTSXdVSW4xUVdBU0F2QldueTMxNTVxUEdkRWp6NGVhRjhjNEhKaXVHOFc5Zl9IelJsMkZnVnlyMk5PRktYT3o5NFl6MEJKVkdrYzR0aE1hTTZqeWo5LTVaTQ?oc=5) · 24.12. 04:14
 
 ## Fed und Zinsen in den Nachrichten
 
-- [Gold falls as US rate-hike bets persist despite soft inflation data - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) · 23.12. 17:42
-- [Markets are 'okay' with anticipated Fed rate decisions, Kenny Polcari says - Fox Business](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ELUFrdXFySDFfSWIzYlFFRkNDOTdfSWRHcHlrQlVqaTVMZ2NUODJTc2pDVGlzUzA1ZTREc2hpOFZlTnlLRWRBZG00NVI1VHc3VVJDeWpFRk5BY28?oc=5) · 23.12. 17:27
-- [Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFNMNEpjelpCYXgtWExwTjkxcWNKVnBzQl90YnFlZXJpRU9fX1lKb3VzMjYyQUJqT1hJRVpxc2pPTGliNkZheXpCQXVHODg5Qi1WWVI5WGFLOHF6STJUVDY5ZUJCUEwwUEJyVUw0WVdQWmh3Z0h6ZG1MTUlITkx5YnZSLW5yT0tMUXF2MjZPYzhHZWd2aHRYRzB4NA?oc=5) · 23.12. 16:46
-- [Dollar gains as inflation, growth data back Fed hike bets - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5) · 23.12. 16:18
-- [Wall Street, dollar higher after US inflation report as AI doubts linger - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) · 23.12. 16:09
-- [Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp - Bloomberg.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTcyelBIWGxLZGRnX2VLVnNWMUpIWmFPOG9SNVNFSERnWGFZTlZhUzdycmxtdXRFU2FQUnJseG05aFA3WDRRYWlIeDZ0Yl9YQlR4dXRWZFhuaUhYLVQzZWZLUldWUC1lVzVCeFdCa3dYSTdQellpWkNXV0RxTEdHVk5jc0U1aW9yTjR4ckRuazhJS3piX3BCNnk0NW1Ud3J0eVRBQXM3aVRPQjB3Zjg3Z0Fn?oc=5) · 23.12. 16:00
+- [Indian shares subdued as US inflation data reinforces rate hike bets - Business Recorder](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZk1wR0FZdTV4RWQwbTR3ZEg4c1J5RWVxd0FEamdTQUVQODRRTTZlSHg5aFJRcUtJWVRYTWo1VWpFYVgzVjFkZzl6ZzV3aElYeTlYUXlLZTN2Nlp4bmZtQTFVMy1YV1dhZVZ4X3NQNS1RRG1aUzc3a0ZkZjR0VlAyTjJQZWw5YnNQaGhPYjZlaFQtWjhKUnZ5VDlzeUhfR0NPVkRqN0ZmREhtb3ZC0gFWQVVfeXFMTWRmU09LRXZQZTk2LWZGTWNkeC02cjczaU5uWWsyaDVKQm8ySFVKMlNXU1pJZXN4bDJZOEVIQjdNTkItaDJnUTRzYUJXUHdOc1RYaHVGZVE?oc=5) · 24.12. 06:26
+- [MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,000/kg despite rate hike bets after US inflation data. - The Economic Times](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMnhRWTFtblpOU1kySWdzU1d3Qnh4TmNtOW9lLXVYUUNJaklOcHB1T3ZxQzVncVlXdlJlVmdvWVF4S2lHanNHbHdtUUp0aGxvLXRhSjhBdnZwazEzc1VGNTZkUGJYM19ZQTJlZ0tmanRZcDN1Tko5Y3FhT2pOa0VzRGlKS2h6MTRGTkE4TUpHTk0tQjMtcVdoaWJLaVNYOUJwc0Q4cmZEb2JlcUs1QVRxZGZlMW9BeEdKNHNSdnZSQWY5a2QyNFpQdDhrbFdnVy1LaTF6MG0zaEdFRGRBemU5bzFXdHJveEhYYWU3TGY0OERXdzh6RzVOOHVrTXV1WUtnWV9RTHRBTWl1b19iUjJVbDI5dGNDSFNwM3YxazZjNnViRnhEckd4bdIBrgJBVV95cUxOQ1o0OUtkUUt6Szc5T3FSSmFVVGotdWtZTU83TURJLVhWMEVfdjhIWmNfRGoyUGtPeVloVHJhNWttV1ZxcVVCbndPc3FVWUs1M0diNFRsQ3Y3N3BpRFFzU3pvQU5zeHN5cDRnMm9GRGZHMENHUVpXRVFGTjM1Ui1GeXFlSXg4MUg2VjY1VV9mcUFTbWZRZkZoWDBxQWtIZDFER3M2OXBGcWVvYTRVVHpZXy01OGw3djRwUzhrODJvbExScnZId3ZUOGNQMDNCdUQ4NVRFU1pRaVNLbGRSdk9UM2Y0cUZUNnhEYnlTUVlKRVJfdGZ6c1RhaUZQX0FKc1huRVJURHhqcDVhLTJiYUd2azg2UU1qc2s2N3NhamIwLXAwVzVFWmtJdEhOSGhuUQ?oc=5) · 24.12. 06:12
+- [Markets Decline on US Fed Rate Hike Fears, Inflation Concerns - Rediff Money](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5) · 24.12. 05:33
+- [Federal Reserve Rate-Hike Expectations Reshape the 2027 Market Debate - kalkine.co.uk](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVrSDh3NVN0YlVGUmtTa040MXVTRzBIX0xabV84RmNOUnVCWkljSHNlWkFiM29qbHlJeUQ3cFFuZlNKeERPYm9ZRHR1NDJWbWVaS2MzS3pBdGpfZXJHa2s3Q2VsUTBVOWZCQUkxRmJYWGRROFZXVk9wLWR4cmlpQnl3MXA3TDR2QzFPQ1lXWVdkY2ZFclJBQVFiNk5KMTk4MUExbmJtZmdiZWtCSkE?oc=5) · 24.12. 05:27
+- [Sensex falls 400 pts, Nifty below 25,400: US Fed rate hike concerns among key factors behind market... - Moneycontrol.com](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXp0WmkzR3J0eFZHWnlQX0kzeFdQZzFaSVhrX3FMOEJITVBYaExTN2FLN1FiTFFLZFRLQnFVbXpKV0tVU2pzOHFZRlpkaGsyNWJlcnJUdW1DZUNjcm5mbmItMXNFdXFDbUE0RUs0aF9FdkEzMTdsck5GRVBCR0U0MHlKSmdYUHprQ0tERXZWa0JHdXdSRW5uQjNueUF6OTFRRl9VYkltbUR3LXBtZTlyZFF5cDNOMVJXVFZXM2xBTWxiNnFremdPR3pRQlVwQnh4U1VJamZNTWxBZVJpdHQzYllUU3hTa0lvRm1wbEdMSW56MlZW0gH6AUFVX3lxTE1wZWtjaUh0dmdlXzI3dVZZTFhEMDZibkZnLUhIaTdIM0gyM1JnZk1GWndvS2dleEo2VlRHdXVjUjRKdExIbVV3VElmOHVXaWVHbHJJMUxHb09Id2R4c1IxeGlnWVFRRVlRMjI3M1lTa2N4U2p5NGRXMFQwR1lrSzk1SFNaTEpLSXhfREN4SFZTbFd6WDhXT3FaaFNLd1piU2pmRkt5VnE5RFFQeWJtak82RGlSOXo2X0lpLXYzVExiYm11VXVFMUFCOVFqajhEejJnSHByaUh0VkRMVDUwYnRQQXNFZkVfclFlWVZtMHMxa1dBajZJdGJCQ1E?oc=5) · 24.12. 05:18
+- [Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Livemint](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLTM2Qm40cF9SMzZibmpKbzVKaDRJa2k0WXpvUENMOHBMeGhERkpzNS01QTRhSENuempUYjQybUdUMW9zMldnQ2w2OEFmNXVuWnJpUXg2XzNlSmRXd1ozQ3VPZHVvcTloTGJJUUo3ZUQ0M291YjFaMHpHTU9mMnRsS1NQTmhBZnBSb3pLcmNVc1BqVmdGZHR0RTRIeEFnakJHUGxWaTBENDZqdnhrNTN3UVRvWnA0MjJPQWlQVmUtSzkycXA3X1BnSF9WcFY5cHVjYzVtSFJJRjI4R1g5aWxpYmZMQdIB6AFBVV95cUxORkx3cW8tckZLUWJ4c21McnVPYTBva0lxQ2JXNFJIdHJ4V0RJcmtDOFhEODRUbkZmbFA5UDZ2ZzhVMGh6c2h4LVAzUjhyS2JkbTNObzFTQnRKRjJfdTF6QnR3OE5UZ2xEdkJsOUNuQTNYeTRMcE02Y0c0VkZEOElCYXBmeG9ZcUxSVkJMNFRsUThNTEhXYXV0U0pIS2ZsV2hNeEVZaGpHdG1KUFRZcVdLM3RZSFFDWDR6OWd0YVhzZ010QUtISnlrYXp6cFM4R0ZXcHFnUEJ5X2xXSHdkS20yN29XeVRVM1NL?oc=5) · 24.12. 03:50
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
@@ -71,7 +76,7 @@ Nichts Neues.
 
 ## Was der Paperbot heute vorhat
 
-Konto: $91.077 (Papiergeld).
+Konto: $91.092 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
