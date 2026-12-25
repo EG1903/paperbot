@@ -1,4 +1,4 @@
-# Briefing 25.12.2026 21:29 Uhr (Berlin) · 15:29 Uhr (New York)
+# Briefing 25.12.2026 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -22,7 +22,7 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 | US-Zins 10 Jahre (%) | 5,03 | +1,0 % |
 | US-Dollar-Index | 106,06 | -0,1 % |
 | Euro in Dollar | 1,07 | +0,3 % |
-| Bitcoin | 49335,96 | +9,7 % |
+| Bitcoin | 49362,03 | +9,7 % |
 
 Angst-Struktur: VIX 14.8 gegen 3-Monats-VIX 18.7 -> normal (ruhig).
 
