@@ -1,4 +1,4 @@
-# Briefing 29.12.2026 01:08 Uhr (Berlin) · 19:08 Uhr (New York)
+# Briefing 29.12.2026 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -6,23 +6,24 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
 | Wann (New York) | Wann (Berlin) | Was |
 |---|---|---|
+| Di 05.01. 10:00 | 05.01. 16:00 | US-Offene Stellen (JOLTS) |
 | - | - | Nächster Fed-Zinsentscheid: 27.01.2027 (20:00 Uhr Berlin) |
 
 ## Marktlage
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7478,75 | +1,3 % |
-| Nasdaq-100 (Future) | 28194,75 | +1,4 % |
+| S&P 500 (Future) | 7480,75 | +0,5 % |
+| Nasdaq-100 (Future) | 28222,00 | +0,3 % |
 | DAX | 26454,58 | +5,1 % |
 | VIX (Angst-Index) | 15,43 | -11,1 % |
-| Gold | 3616,50 | +0,3 % |
-| Öl Brent | 88,07 | -6,2 % |
-| Öl WTI | 80,12 | -5,0 % |
+| Gold | 3626,20 | +0,2 % |
+| Öl Brent | 89,02 | -1,8 % |
+| Öl WTI | 80,94 | -0,4 % |
 | US-Zins 10 Jahre (%) | 5,04 | +0,5 % |
-| US-Dollar-Index | 106,42 | +0,3 % |
+| US-Dollar-Index | 106,44 | +0,1 % |
 | Euro in Dollar | 1,07 | -0,3 % |
-| Bitcoin | 48921,22 | -1,9 % |
+| Bitcoin | 48992,00 | -1,7 % |
 
 Angst-Struktur: VIX 15.4 gegen 3-Monats-VIX 18.2 -> normal (ruhig).
 
@@ -41,30 +42,30 @@ Nichts Neues.
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- ['Secret' Iran oil deal: Reformist leader Marashi denies meeting US envoy in Turkey - Gulf News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWm9IbTFXUmdPRzgwb2NvUmtUckx5V3NkeE16dUJmOE1BRllON19WZFIwemV3aUlzVUU1anpORXVkenB1clVTQnhjY1A2MGNqY3dDMkxabW1vcERWdmRpREo3dmh2MmpieV9GWDNlMktxYTBCSkRvYTkyRDJRYUIyTnAxT2pzdkdaQUFzaWc3RlZ6YUNRRHA3alBBbk9UNUU1MHMzT183cnlZakZuRldGQm9KMmh2aHY0b0RNTTVneEvSAdMBQVVfeXFMUDFvVHlyMVdkOENTWGhGSEtLMzFOT1VuRWJNbTFDT29JQ0NzOW9iaUJLTGZKQUR0eVlaS3dyd08xVU1CY0xUS19rblc0MWVpRVdYT0swdXp2LUEzT2d3SWNzMUhpMVVsRUtwcHdWeTFFVmZWbjBWWEpTN1FFZ05YUVM3ejVaME1mVnJyZFJRUlRib2VEZGVpcDlJOS1rMHFQYVRTTUhJWGtRYXRXLUp2WkN3MzBYSE1kdks2dlp6a2I5allqR3VNclJuRF8tdTBZLUdWNA?oc=5) · 29.12. 00:04
-- [Korean Instant Noodle Companies Target Rapid Growth in African Markets After Middle East Success - hellokpop](https://news.google.com/rss/articles/CBMixwFBVV95cUxQaEo0Rng1M3NxX3Q0NVdkYmFubkJwRkkyUXF5OHg3ejJsdUViUmZGU0s1VlpuaThwcFRfRlNuSnNobmNhTjdIdzZLRmlNS3BNdG5RXzdTeExTSE0zUHdqdXN5UjVzUllfYnFzWldMSllRZW53SGVPRWp4bFhaSWNuYW1kNFpIMWViVlhaVVJBbFdSVEg3V1p3Q3RZc1E4TTV2NjJULUlacWwzNmJZRGxvaEhTWTNMbVJORTRPOFNFNlM0MGhoNUp3?oc=5) · 29.12. 00:00
-- [Market rescue or revival? China stocks face a critical 2027 test - South China Morning Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnBFanhvRzU2WmxGR0RvckliUW1pUFpOVXRKajJnYjRPaTZSbHBVT0pyNmxBTXZLM2tyTjRkb3lzYWhMZFFkQ0UyQ3lCNl9DNTVGQnZGS0FfNFFBVlNyUkRVY05EaEQ0bTdQWktELXhfUWJmdlJRS1E1U0FUVFI4VVR1Ny1yZ1o0Nzl2MGc0c1ZFS1RodGE1bWtWRlBTUFdGSk9Yb2p3VzRIWGd3dE1zMl9WUmk2MG5pVFpRMHF0ekZjOWVZSzVzYlVZTQ?oc=5) · 29.12. 00:00
-- [Why Iraq Won't Leave OPEC in 2027 - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnR5LVp1c0ZRUTJseUp0TlJ2UVpIMDU4S1RocExyQi10MkpHTEtwVHBTT1VYSHo4Y2lsWllLZ1FBS01Vb3d1eS12eVZ1WnUyelhXMGtKNmx1VGo5OVhaU1FmV1N2Q2lhWDU4NTlTdjJyRldKX1FIWE9WZlVHLUpnWNIBhgFBVV95cUxPbE9PRk5RZEZScmljc1Q5REExbXVLdEFsRGJRRldQd3lTenItUkFsTGk5dXdoVGRQdk1OeFNIMFBpMFppWlhUcWVhOHBTN2RsWkFRWXFvOTYzSFMxVU15ZzRYdkVmRnFWd1NEODEzT0pUZVlnVFExZGVmZUZwSjNoUG9SYnZYZw?oc=5) · 29.12. 00:00
-- ⚠️ [Tech Stocks Shaken by US-China Chip Tensions, Cuba Strike Adds to Unease - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE4wY0cweDFiUk95LTQwX1FRLVBQYUlQMGJIbzY0XzE2eDlsV0FOMUZEMGs1NklTeGpoWDgxRGNJVV94aEdKVGpHZVVuYkdWaVEyaW1NYlNWdGc5OVhoMDU3Z2pXU1A0WWxPMjMwU2J30gFmQVVfeXFMTjh5ZDlzekZtaXpseUJDQ0xMU3ZqVXQteDdnX2E1MmVZSFp5N0hEM3c3Qzk2ZDQtem12TUtqSzI0RXZtUjhIc193M0sxc3ExWmxNYjUtSV9rTTJEc2RnLUhsWG9yM25R?oc=5) · 28.12. 23:38
-- [125 years after D’Arcy: Could Tehran cede oil control to China to survive? - Iran International](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwQTZ5X2hyakRYNXpacjRFZE5HNXdYRlVBUmk5NlF1alk1WTBpS1JEMjNEX01Bbl9yUGFVTWdBZ2wzQXFjLUpSaW1PWThRSHZjYnc?oc=5) · 28.12. 23:28
+- [Crude oil prices fall as prospects of US-Iran talks offset supply risks - Business Standard](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObXVHLVVsWFdDMERvVG5pZjZrNGdQNEVSQ2R2VDNtcDFxQlRnY3pldjhOdFBSVEJnankxdlNRVUJNZ3RBY0ZpeS1rdHNWWHpYaXdaaHNRbC1oWTNrV3c4M2Rsdm1RbFhQaU1GOU1MVzdBS1pJalVhSTJMTFpSQW0yRUtCeWV6Vk40dWk4S29BN2dDSnpxVzJKZWJOT0JNVzY1QWJ2OVYtTHlaQWhaRmhaX1Z1cExBcTlycjRMbWRrM3dLbmRXNV9hbVF1TmN2TE1OY0NuadIB2gFBVV95cUxQQWRYLTlXNlE3Qmx4YjFUdTBpbVA0SEpJajlkVERSbTUyTVFsVy1qdEgxaklzdzVqY3Zfa1J1My1yNkhqYjRVbmY3T2M2eTFRSXdCNU91Y1RFZ2wta19rYWVTMDdFWmNHUkdQbWRBOXF2UXN0VGtQOFV4QkdRSHQ1MFp6Q2RNMkN6aEpuemhSRUxxMzFCZ3FnMEFic0E5aHhWcmJsNGlwZHBxc0M4S0hZdlNyRG9ZZ3dOYjdTNEVjc0ZxMTJPcGFFa2Y4dEF4ZWdRTDZ2OWFYb3JTQQ?oc=5) · 29.12. 06:45
+- [Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap - Bloomberg.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5) · 29.12. 06:00
+- [China, HK stocks rise as tech rebounds, investors shrug off US-Cuba tension - Zawya](https://news.google.com/rss/articles/CBMivwFBVV95cUxNUlZkTGxIODJQTndFcGZJOWRxN2V1YS1DT253TGZsU0JETlptUnNQbW1CMFF3MTZTTVptRkVOSTJ1Zk5sNkU3di16cmd3eVVIUHA0QTNEdjltTmdRaVhpREpadGZCc1gwRng3eUdCQTNXbVNpMXhOVGM0Sm1hcGFtRlY1TTJ1UTdKcW12VlRwODZBQjFHMGFiaUpKQmRuYWVEODZmMmFfcG5URHM2UjNEeG9vY2NCb29nNFc0ZVhiYw?oc=5) · 29.12. 05:40
+- [China And Hong Kong Stocks Rise As Tech Shares Recover - Finimize](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcUhFQXVzV2JWMnJUc19EcnNhN1NCLUl3NXd1MTdtZVZ2UmMzRFE0bnNkU0JFZ2pwMHdqUXd1TXg2cGFGeVg5MW5lekc5TTgycE9yb0RfY01tcFphTzJYR1NZUC1iYTV3ckRvdlE3eWtCVmdJV2xyUlp5dmYwVnB3QmNLSFNkNkgzRXNN?oc=5) · 29.12. 05:32
+- [Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5) · 29.12. 04:59
+- [Taiwan Stocks Surge 825 Points to Reclaim 38,000 Level; Guo Zherong Does Pull-Ups in Mea Culpa but Still Sees 42,000 Next Year - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQklLY0pmYlhjTmtxdHZlbDV4UFQxdGlwcnRiTGVrdG9CSzFhcEUwOUZLaTgyekxETnBaWVp6b3BxU1Y3MjdqLUNOd1I0cm45WnJBNURIV2taV3VjSXR0VUNHcXRIdUsxdWJpV0wwV1JSVVBXSnc?oc=5) · 29.12. 04:25
 
 ## Zölle und Handel
 
-- ⚠️ [Automakers Push Trilateral USMCA Fix to Avert Tariffs - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0kzamZzVGw4ODZBeDZkdFJqNXEyd3VXOU9SRktiOV9vX1kzcjVQc1l6OEw0MVRSNTlVQ2NDTzFqUTJ0UHRlM1pQYTRyaEF4aThPN0RQWEVWWjFoUjB4V1V5ZHdteDBjeDBYMS16dm84cjlEOEw1WkUySFdTVEV4Tzk1M3U5a0d1ZWpBV2FOWTQ?oc=5) · 29.12. 01:00
-- ⚠️ [Nigerian SMEs Face Export Hurdles As Bureaucracy, High Tariffs Undermine Global Trade – WTC Abuja - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUlTOXo0M2R2SUFZNkhldjBERW9Gc0k4R2kwVWRuMU9kX1RYai0tcWtWRDFGQnRCdjFMYnF2MUFROWk1SzRRTWxySFpHYmhIeXRhLXFRbmpoT2FlZkw4OUg1d3BHcndpcl9Bc05LdTBCdDQzbXY5VGF3aTdHM0lucEllZGZxdDNWd3lwZ2YzVkEwMml1VWtnRlNvMldQSFBQbF9VempuZ2s3UGVZbWs4WUFKLVk2em9v?oc=5) · 28.12. 23:14
-- [Mobile data costs rise, quality lags - The Express Tribune](https://news.google.com/rss/articles/CBMifEFVX3lxTFBiQ0o4ZHRhNVZESmlLei01T296amJmNW1pNVRIcjVYVGdKeDB6T0RucEw4dHZZYmg0TkpFZ3pPdTZmNzFlWGxOSmFfVjAwRWFQaS1FZlBLRDFzRGZXdWxNNEQtbDJtTldsQlV6UWxRY09LdUhyREd4djBubTfSAYQBQVVfeXFMUEh1M0tRQWgtQVY2SEVlRjY1ZEVtQ0g4a1BIVUFnenpNaWs0dk1OZ1RnWEtzQzhrN25JZzBfRmI0OXdxeXg1c1l5LWJCZ1NxS3l5Z3I5MVZTeDFDb2IyQ1lhVGRvaVhLTFJKVHhTdGlST2dkOTVrRG5iTkpQUTRHazlydXpK?oc=5) · 28.12. 22:58
-- [Japan’s Hospitality Sector Gains 180,000 Workers, More Than the Economy Adds Overall - Vinetur](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNGlyVm5jVVVSbzZ4My12aVFTYldNZjVBRGFuQUNpZG5mTmdYX3Vod3otYU9hU0M2WlZBdUl6Rjl2TmQ1NFZCNEhDZ0RrMVdNYWNpNjh5Q2lIdWdKWXBQMWFBX0VpeExoWlZjX014SkxkU1NVZzdsVjQyRGY3ckd5OS1ybTVBbEdKTzFHYnZTbG1fcjF2bmZ0V2ljak5PSktvMDZ0czZDVFlYZmFVREJrZmZpWTl4TkZaUkFxUENnNzE3S0xlaF9n0gHMAUFVX3lxTE1HSzg0SlhMVGJwRGR2RzVKekcwc08yNm93cUlrZHFacjhzS3NGTC1tMHhWOE1SRFpMT1d2WldpVGlsSmZfTTdiUUdhUklGbkR1X2lQb2xfVVRJNXFwbzR0ZHZOUXk3WURqbE15RVVkdkRJWExNRzhjd3JXa1E0RFFTenNBbVZKazkzbEVnY2FpQm55MkRrZmJwWFlsOVpUQW5JMUZpd2RqaDBRYXZUZnlYdkZiUTNzUnB6QnNrTnVlQWRfSC1nSXdIQ0Fsaw?oc=5) · 28.12. 21:27
-- [Economic Outlook for 2027 Looks Very Good, if… - Newsmax](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNS1rY3hqbmh4UDNaNm12VldTMzgzeGtOdUlRbkJZTGtTVVBGWEtQZjIwbDR2QV8tSlVMdmZ0ZjBsS3hPeU1TM1lfZUxPT21yUjJTbkVteW9fbFNFNUZ3d0dGR0R6RGJyRDNuWjJIYy10RVRJcWFwalVyN3NJUU1seWdCLW4zRkJMOF9qZU92YlZraThIZ2pVbW1Qd1JLWDNoUHJYcFRRVERxUnRF?oc=5) · 28.12. 21:01
-- [The S&P 500 gained 1.78% in a holiday week shaped by trade and chips - qz.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxObjRVb0dra1RnLWJrNnM2SVNXdXFjam9JWnhlY2ZqVWZhb0hVUnY2ckEwNFItbDVZRzU4RURlX19OYkxaWXA2cGlrWjZEYkZEMkYyUmt0anl6TGk3aE5UbHNGMERSYTg5OWFCczZ6aHBvMW95M19QRDZiNHpvRzlVclBZSU03YmVHTVE?oc=5) · 28.12. 20:33
+- ⚠️ [India Exports 2026: Navigating Tariffs, West Asia Crisis & Growth - Mathrubhumi English](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVTQldoMGZZOFM5RU1Bb2NSSTdCQzFURktwUmM4QlhXQjhFLTdHR1dQV2YyUDZhN1dHRXlpUmExNDZsX0FLekhVVjBJSV8zMUdsRkxIMlM0RDk2U3pGSHhoU1FyYTQ0YmV5NVBrYW9jMzBsUDZVQTVLUDJ6UlQ5OXBrTjV4eDFKaUdhdXlvUUM1cFkyc3o1OElUMmRjSG8wQWlwdnpXUTl6Z3hLT0tRTjFsblhEQdIBuwFBVV95cUxPNm9iYmozY3ZUQncyalNzUGo1SGFabGpMbEZJSno2N1NJRGt2ZklvNjJYSHJPM19nLXhseENnOGhrSU42ZUYwYXBxNktFbjRJZ0RicDVqb0lqTGZYTU4xaUN2S0tfTjNoVjB1LUk3cURhWHNmc1g2Mm4zTVBtOHdTeE9CUXdKYXpTMHI3NGNXZlQxeVVRN18xUk5wTjNoVWxXWGFDUm1UbTBETjFMeDk2ZDRnalNjclRMcWVF?oc=5) · 29.12. 06:43
+- ⚠️ [Battery Stocks To Watch If U.S. Tariffs Reshape Energy Storage Supply Chains - Simply Wall St](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV28yWWVJWkkyXy1DdEl2U3BNNUFqbjR3ZUVnVXZQQThGbERfVFYydkxXbHNVbnZmN1pqODhVdE1XQmJLZzVzLUlWUnpvemFIOXFnQkc2UmMwZVgtZHpfTFhPZ3FidVZYXzE4U0xUbzA3aFlRSGtvNmlpbTljV0N1RWpsdTItcVVUNThBaU1vaWFlVDVlcmxUc3JKdWNRU2hsMDA2YWRmOEU2c01WcHhmcVIwSkpvaTNxVVBIRk5wTnQ0b041U1JxWXQ4cXVtNkt6cEtFRl9TVHFXcHJRVXpjbtIB5gFBVV95cUxObmVKNVFqVjNXa195eUpWM2ZNb3lITUhYRjFYaXJ1cW9MYVRtZkl3eEs4NFR1MlRHWVZVR0xEaXI5b050ZklxVmt0bWp2YUFjVEJlWDVMTUNjX3V1NEhwWFptdGpOM1FSNEpoazJERDNyeUVpaXpEWTJLZ2pRRlhjY0ZDekdRMEpWVGN6dmFBVVRQaVMyZDQ2d0tTc0ZXbHBJOURMb1l4ZGxveGtzMUlBWUFvdWFYZVNzZ2hPd3cxVTViTFJ1a0Nidlh4S2tQRWVFYjRHQmhRVmUzdkFIT1Y2NTVSZE92dw?oc=5) · 29.12. 06:11
+- ⚠️ [Lowest Energy Storage Auction Tariffs in 2026 (Infographics) - Mercomindia.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2JsNThDZmZxQlU5M256R21zMzVqR0FfYjdOX3lzZUZ5MWZzZE94Y21SUFlRSW9tT28yOGcwYUF1OEIyV0otWEg2bjBNWU5YMktqUVRKTzJTYl9JTmZ1LXZ1WjJ5bWNUWEVoY29PWEFtM1pXbUpZTVFFT3RNUElnNEhPVmFSTTItcDVXUHFsNA?oc=5) · 29.12. 06:08
+- ⚠️ [What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries? - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNERzUXFVblQ0OFI1ZTNLQzhReDdKMTdReElFc0UwNkFJbUZsMmRidUk2YTdvc3U5dmxoeWxlTERsLVloc3JKX3UxbVJQUXJtSVBIVFlINnFvWm1EYWtabjY5REkyZkoxcDA5X0JJQXdZWWhRNkhvV01laXJTaHJ6cUVYanZHSzdQOXJZa1ExZms?oc=5) · 29.12. 05:22
+- ⚠️ [US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war - Livemint](https://news.google.com/rss/articles/CBMilAJBVV95cUxQTTlQNHhKeU56MEhsU3BYSjdJeGRHM0NndWFHT2FzOVNYYmdsWnJiSEdDZk5MMEh2QkxmZnpNY0gzRHlYYldkRjQ2dWc0ZDBubFdkUkR2UDg5cy1ST0pvWmZ5bXA0NkZlSU5odmpiLUxsOXhqdkNUTTloM3RwLUVIUGFQczBNbmhzM3BtUG9VWTdlV1YxczJ3SUtNM3dFM2lsbUdOYU01emtxelFuMG1TNzU4bzNNN2VPMFpoOFJSVkMyczJsNDJBSjllamN2NFFfdnVjSm5uWHdYTGFwcE9hM0ZKMzVIcTFFNG1CblpkZV9Pd0FxOTg4aHcyNDRvenlEWWg0ZUpvbFMxLW56Q28tbHZCaXXSAZoCQVVfeXFMTUpJZmxzdXU3SmFlRUFqT09yOFVORTBnclVaNEEtM0lvNlZYNEVHVGt4TWZJYk1JWFczR05IcU1HTF9IXzZzS1gxejdldURPM1hYRURFMTBxYWdQREVWSWNYdDVnU041WVpYU084TUZCeDBWMlcyRGg0X0hWcDBSenlEaV8xTEJvcHJwZGg4d2hjSWpVOEc3dVVkaEZPSExFcGNHNzJ4Z1AyNm5GMUd1Mk1ueDRSLTJkZFVBQzZuV1JyUGFvbmxpMlUwb2E3SkM5ZTdoV2x3aDR2WVM0V2cwTURFS3ZJSnJERUx2azBGT3g0Uzh1MHBFUll0S0hJaUtwYVhrZXd3SzRoVWozS2c2NXpPZXhLUjBrb0RB?oc=5) · 29.12. 03:31
+- ⚠️ [Chinese Carmakers Build EV Supply Chains in Spain to Bypass EU Tariffs - bsinews.id](https://news.google.com/rss/articles/CBMibEFVX3lxTFBWMkZDWUx3QXc5c0xLN0pYQ1c3bEJTMko2WDU2aEdpZFVfakZ3R19fTVZSSkdBdW9MbExrMWxIUUFzZmtrZjA0ci1vZ3F3dWZLTWRUcTYtYUdKSkhJcVcya1AwUHVJdEZCRnlkcg?oc=5) · 29.12. 03:14
 
 ## Fed und Zinsen in den Nachrichten
 
-- [Gold, Silver Retreat as Dollar Strengthens and Rate Bets Rise - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVc5Ukt0aUpBazV0dzFMcmVtQ1AyZ0w2cXRnQlQtQktlbE9zRHVHa1lveDBYb2F5M2NDNXhLVU53Q2lveWluUHNKYnJzZzY0UmtTb2JaRFJocWF4Tkdza1pJRW1lMFhhTHNvbnN5ZW50WkFXeGJ6NEpidkJjUFFBVGNiRFc5cjQ1eFE4OUdRVEhmcDlnaFA4S09wbm0?oc=5) · 28.12. 23:45
-- [S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - Forex.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5) · 28.12. 21:23
-- [Trump calls Federal Reserve ‘most dangerous enemy’ over rate hikes - Crypto Briefing](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1VETm1VaVB0TFJlT2NHbEJYMkdkVkJVSWh6T0lnLXo3OTN5ZHg4ZERUZ2Nucmp5R2xpb3NOVUNDTlZuNHNnb2tMbVM3RFkxamJRaDBQaGZKLW8tdjJMTTlxb2tPYmtEdGVyN0l6a2h5b3NQU25JenVER1l1YzltMERkcmxObEY0RzR1bVI2SkNxbzl0cVBn?oc=5) · 28.12. 19:33
-- [Firm dollar and Fed rate hike bets pressure gold prices - Mining.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHVZanRMa0tlUC1xZ2ItU3Y3R2tXSXhPcHIzM255a2NHaW4wbFNBQkUyVTc4cXIzNnBHRVBPSEJwa1RES2pWU0V5SkhjanhRNFBlakFsLWhET19ab3lXUWNtSlJrNmFyMXJuczdQRUJ2eWpaam9XTzNjaGF4ek1KS01DSVNFdE1jY18w?oc=5) · 28.12. 19:04
-- [Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027 - Business Insider](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1aSG5PbzNmc1RvcEV6UGxwcmN0MnBCeGkxYk50Rzk0ejRBNFJaRUwyUzM5elNpQU10SF84c3Z4YmxfY2tWdTRfaVQ4endqOG1ScE01TVhoZVFuZm5KMUxZMlRRTUhqYkxqbTRvdjhKeGJCRVFkeEhfeFItdVd5Y1RiQ29aQXY3YXpNLWlLU3hWcm03V1UxYnZOZ3NGUWJfRHFKb1lQMA?oc=5) · 28.12. 18:53
-- [Sensex Falls 71 Points as Banking Stocks Weigh on Markets; Midcaps Outperform - INDIA New England News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmc0Nlkwd2htUE1TU1ZJOTJBNzQzdGhpRHYtd2NNUlc4dkNvRmV5U0lSTl9KaVVfS0FjTjVUT3M1OG56N1g4aDV6RnNrQ2lpVGZJZHFKN05hdUVwVWJubTlGbHRoRF9IeTJUTGNpaVNaQVdXTlVMYXM2YU9hT185Nm9nRlowVEZjdUF3ZG5FeERNYk90Qm9UMUhYMndQRGNJSG16QWVzUVQ?oc=5) · 28.12. 17:38
+- [Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - WXXV News 25](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ19vRHYwQWU1bGJpNXdFSlo2VW5hRW9LVDNVcDVEZkZUeTl5OUpIVDdKNjJ2WlA0OTNwMEhjeV93d0lxLTVMWllmemY1c2hWUExJVWc5R3BBd0cySER3aXhwdWFPbU9nZWRtaU12Ujd5WDlUS0tiWi1Kbzk0VTZaY2VvR1NwRHBERlBTbTh6NzRNekJkODdqV1RycldjX0dSWGNoSGFfRFhEYTlKR09CZmctM0FmdnpsSWNLRg?oc=5) · 29.12. 06:03
+- [Gold Stuck in Consolidation Around $3,600 as Expert Says Federal Reserve Has Limited Room to Hike Further, 2027 Bull Run Is Charging Up - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVHdOV2hqamgxU3JzNWdjZXM1NzRFa213QXBTWk9MdVdFOHVmTkl0dXlKTnY0OVJ4Sm1tMEhTanl3bXdCa1F4UWJkREJrVUd1bGhZMGJYcVRrZklFczdoLWF3TnV1NW9RZC1HQXNMcEJZQlJxdmc?oc=5) · 29.12. 04:25
+- [Gold inches higher as investors await Fed minutes for rate clues - The Economic Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDhIdncxYXN4X1NBcnluWEhLVFM5VVAwTl8yUHVrUkxIZXhsd3pjamN6MXlCa2FBSThLOUVyOEo0cG1VREhnZXRSbktlbkc2VG91bl9uRU53R2pQTUZRZnRucDhGcXNTOGdsYktzbXJkTlpzWWE0T25TMW4yMmdOZW9FdmlJWEpMbk0wYi11aXJwcXJnNUNjM0RuRzNhNW96RXNId3k0TlRjT2tmNFRKb1RHS0NxQmhtQkhHc2F4aU5JeE1TTHJJb0ZRSTlyQW1SV1R1T3VJTUxQMzTSAeABQVVfeXFMT3dMRVZtNnhfVEhFZzFzMVhJUldURlJWLWsyc3dUWWRpRGNldXd4RVplZzFkaF9YNFlCWFEwanRwUkZuM2lFeFdkMFBsalpOVzAyZU1TM2ttYzdLU3otSFVxVlljVEhobDZGWFlvTm9sU2dXUmZjMk9henlqMy1xLVY4b1RGLU5Pcmt6TmZzb0lhSVJRbi03d0kxa3hhcThtOU5wamxsbzJMdTZ5T3BTc05SaXJzdXc3dl9kSGpPbDZSZk5rSm9DX1BMTm0tT3lySVVUMk0wV3F4ckRGa3lsa1I?oc=5) · 29.12. 03:12
+- [Can gold reignite its bull market in 2027? Experts: Limited room for Federal Reserve rate hikes fuels new upward momentum! - Moomoo](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTJoNXBwUzBOV0VweHdGUFRUM0p1alRseHNrVC1FT0RfNjNwRkhBQ1E2MnpSYjRoQlhTX190eFA4RzJXSURVSFhSS1RqcXdSTUhhN0FueW96WWRFY1ExdG5XWXZHSHdvQzNoVDZvX0lUSTY1R1ppaWc0VXJfUjNjVDE3SzM3amw0eTk3dXFsXzZjdC1VU3RQT1ljYmxHaHhrVDhn?oc=5) · 29.12. 03:02
+- [BSE SENSEX Sinks 786 Points to 82,179.20 as Fed Rate-Hike Fears Hit IT and FMCG Stocks - BBN Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmNabVFpc1NQdGh1Uk5lNFpLS2RCY2ZHM0RZRXVoNk56OGw3ZGNmWmo1emF2NDMzUmJHODVtR0dsbnBKSzFTYnJvQTlxVzFUZjVxTVdYeThvTjEzWDltRDVDTjg4Mm5ySXVYZEViRE14TDFnQ1JISnBxb0JpaExEYWRtdGFPdFI4dDlJUG9WQ0VGWFh6aUhraHRmZHNzRWdMS1JROTBTbEg1R0pYTURXaTl0aTZiSG9LWmQydVdR?oc=5) · 29.12. 02:19
+- [Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision - INDIA New England News](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTAyUmhBWF9sckdHRDhaSF9iSHRfWDE2czNFSC1VVWxWdFJRdE41NEQ5ZTZfMy1pSkpFbGdENjh2LWtHbElwbW5QUjYyVHQwQmd6UnlpWlh1QTdrdEhDVEN4TVBVWUpNaVRFenlKYV9mMHBsbm1jZE1WaUVicWxuNWVoT2V6NGJBSHBkSDdoTDJlS0g3Z3hJYzFQdmdBdC03T2Uw?oc=5) · 29.12. 01:48
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
@@ -76,7 +77,7 @@ Nichts Neues.
 
 ## Was der Paperbot heute vorhat
 
-Konto: $91.089 (Papiergeld).
+Konto: $91.019 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
