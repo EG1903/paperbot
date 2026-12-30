@@ -1,4 +1,4 @@
-# Briefing 30.12.2026 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
+# Briefing 30.12.2026 22:14 Uhr (Berlin) · 16:14 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -16,16 +16,16 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 | S&P 500 (Future) | 7368,25 | -1,0 % |
 | Nasdaq-100 (Future) | 27698,25 | -1,6 % |
 | DAX | 26585,06 | +3,1 % |
-| VIX (Angst-Index) | 17,08 | +15,2 % |
+| VIX (Angst-Index) | 16,88 | +13,9 % |
 | Gold | 3532,40 | -2,4 % |
 | Öl Brent | 84,39 | -6,9 % |
 | Öl WTI | 76,35 | -6,1 % |
 | US-Zins 10 Jahre (%) | 5,06 | +0,6 % |
-| US-Dollar-Index | 106,97 | +0,6 % |
+| US-Dollar-Index | 106,99 | +0,6 % |
 | Euro in Dollar | 1,06 | -0,7 % |
-| Bitcoin | 48216,40 | -2,2 % |
+| Bitcoin | 48350,28 | -1,9 % |
 
-Angst-Struktur: VIX 17.1 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
+Angst-Struktur: VIX 16.9 gegen 3-Monats-VIX 19.1 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -34,6 +34,7 @@ Angst-Struktur: VIX 17.1 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
 
 ## Weißes Haus (Präsident)
 
+- [President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/) · 30.12. 21:26
 - [Joint Declaration by the Shield of the Americas on Cuba](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/) · 30.12. 19:18
 - ⚠️ [Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba](https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/) · 30.12. 05:30
 - [White House Christmas 2026: Volunteer Decorators and Performers](https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/) · 29.12. 23:41
@@ -41,12 +42,12 @@ Angst-Struktur: VIX 17.1 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- [China’s oil purchases could support crude prices in 2027, complicating OPEC+ strategy - Oil & Gas 360](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1VDZ2djangtaWxpTEZPZ18tX3JBczZVSlo3WmZsLWhpNjBLeWd1c2tkWGkxN3c0Wk9hZDVYRnBobXMtMUJCYXE0bnVISWFnWi1lR2I0d3lvcksyRm5VU2M1Z1VaemVoRFo1aDdGYU5wT0xpMjdJLWRLQjBsUHFuTTdES2wta3p5RHZpMXcyejJIMXhiM1JWQ3YyOUMydXEya1RxdmVHZnk4cmJmT3A2VTFR?oc=5) · 30.12. 21:36
+- [Will China rescue the oil market again in 2027? - Middle East Online](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEU183b1BRYVk1TkZ6T2I4dEJjZ2QwQ2hYZVJKT3dWLUdjVzVkY01pVkNEMlB4YXp4U2lxOUJwQ2Exd25EUk1sR0FPbmEyTVVyQW42VF9yZEVRYlU4enUxOFJwWFBJYVlpLTdIT1hrTEl3UlZYV1I2aVc4SF9SQQ?oc=5) · 30.12. 22:06
+- [Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East - WSJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5) · 30.12. 21:56
+- [China’s oil purchases could support crude prices in 2027, complicating OPEC+ strategy - Oil & Gas 360](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1VDZ2djangtaWxpTEZPZ18tX3JBczZVSlo3WmZsLWhpNjBLeWd1c2tkWGkxN3c0Wk9hZDVYRnBobXMtMUJCYXE0bnVISWFnWi1lR2I0d3lvcksyRm5VU2M1Z1VaemVoRFo1aDdGYU5wT0xpMjdJLWRLQjBsUHFuTTdES2wta3p5RHZpMXcyejJIMXhiM1JWQ3YyOUMydXEya1RxdmVHZnk4cmJmT3A2VTFR?oc=5) · 30.12. 21:35
 - [US presses Turkey to halt all flights to and from Iran - Iran International](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zaGFZeU02RDJ5QXZVS3hreGFLVi1mNWRwaGY1NTczZURWZXhUbXpJMzVWWktDRy1qZU5zaDhqU05pTEQ4aWg4S0hJY29xN1R6dlE?oc=5) · 30.12. 21:21
 - [China's Diesel Exports Set for 40% Jump in January - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2lPTHl2RG1kWHFsdi1DZXNRRF9VWDlQVFZrRkRfbFNpcnViYWF1d3pQNTZ0ZUh3WlEtUTQ0UTFYck1sUWg2YnllSnZ2cWVGLW10ZVRvdzNQUHoxZzZ6blNSdExGMW9CcWJ6Zm9ZdzlobE9vaUIxUmhXVURYS0RWWVNBLUlSUHllajJnYnJVeU92MzRVYzhsTEFBZTfSAaIBQVVfeXFMT3RSaE1oOW9UMVh5akhvclpyakVkTjNlaFptYWpRVEN0UkVpV2xjc3dqeFBQczFlb3FDaTQtcGdZMGl1SFJyanhzNFJQM25kRzJVODJBMGRRQzJXb2NIMTlCU2Zib2EzZnZwYm9WcnVKckNkbmphdHFYaGd5N0lWUlhra1g0UVRWa25jVUF0NlpuTGdfU0VpRWp2ZXl2TERmSS1B?oc=5) · 30.12. 21:00
 - [Russia's oil and gas discoveries nosedive in 2026 - Upstream Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbl9DVTRmQnR0cm1kZDU4VW5ScjRnMHp4alBQNzJzdUJWUFBoU0FSU1dNSUt4T0drYU1Idk5oZlhJRFBNNHdMdGw5Y0J6dHFsVHplWVpVbF9iaWhUdEdkRXB1YlFhUEFRbmdPZnl5OVpJYUxvbENvSXZPMVlidUhmLXV6T0xwQXBmUUFqTy1nb2dlNU5feU5qNE9FdHRxc0lfSGY4ZHBR?oc=5) · 30.12. 20:18
-- [Shafaq News..IRGC reports fire on oil tanker east of Hormuz - شفق نيوز](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Zc21FVEdJSmhiV1pIMldyOUROZTFySlRTakxPM2VkM3lQbjNtX1YtT0dpcjN6WW1oZUI2RkZQcWRHbXYyZHNnaXdwd0NVemZGSjFjMXVtOWY2YnVQV0xuaGVzb1RPakhmMW5oZWQ1ZlJMazR3MzhfdmtLVFpyMWc?oc=5) · 30.12. 19:39
-- [Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks - WSJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5) · 30.12. 19:33
 
 ## Zölle und Handel
 
@@ -59,12 +60,12 @@ Angst-Struktur: VIX 17.1 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
 
 ## Fed und Zinsen in den Nachrichten
 
+- [Bitfinex CTO Reveals Key Insights for 2027, Regulator Risks Loom - Cryptonews.net](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMNGJBa1F2NFlBMzRwTnlLNmpiSG9YMXRxdUsyMW1xVV9DWks4VFp2cVRrS3BsSmRfQkdEbEhCRVFHdVEwcndUTi1qa3JYOEtqb2tjVENCNm5LNzA?oc=5) · 30.12. 21:51
 - [Prediction markets split on size of Fed rate hikes in 2027 - Traders Union](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGk2OWpZQzV1bzJ4T3pXd0NncU9HalAyOW82UVdaTlFPVFA2cUhNSkd3QkxEd2xsbHFHT0JDRWhvM29tdTFuT00wZ2dxZXVUY2tEQlF3aTQybm9udlBiczNLQ3hZdXBMcFJPdDJpVzZWU2ZJNjJEUUg4NlFKWFpOcUlkMXRTbGxsRFB1c3ktVHlHdkZOTjZoWWh4eVg?oc=5) · 30.12. 21:09
+- [US stocks slip as Fed rate hike fears, AI chip curbs and cybersecurity risks weigh on tech shares - Moneycontrol.com](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNXzBkbHFscV8zV0czMG96YWdtdDRHV2RvSW90eW9uTWlKeEtnUV94cTZ0SzJsUE9GejVIRzltQjIySTk0bWs2anc1Qy1EUFJtSGd2UUFMaDlJczVyMlgtSTNTUDVxamRqcy1RY01DendQQUpoWWxMSWpVWUtjZ29MQUQtUW9RUi1iY0ZzRDFiRWlBUEJieUtUdU13cUpfZ20tVXM1M2pfYUpGQ1dLQWo1UjF0VlhXMXg1cDQ3SzRxRUQtZzI4UFE0LVZxSWRaRWFPd0dwdExpdEQ3aGhpcUEtLW1tNTdIWjRhcnhGamNBY1JpNnPSAfgBQVVfeXFMT1ZpU1laQ1hJVjYxTFdfUk1uczlGUEFoVXNWOV9Gb3NfTGZSZjk5S2NqSUo2QlJRNC1tQzFBSGtJdjBQcVVtOHg3UnRGQ2ZxMGRhMVd4bzRkTmpIbExGSlJ6cXlia2IyY2dabHpRSmwtZHFIenJtUDNWMzZGaGk0NC1wSXlnbnljUmljRXdYbFMySi1FUzZHVnYtZFpvSnBIbXVEVjY2NW4wZ2ktYTRLUnhJVDBpSHBJRkFJa19IWHhUemZBc3h1aWJXUnBETW9CTmFYUzhKNTRtS2YxYmhVb0VXR3ZoYXhFVXYwU2hmb0dwRjYyOVo4TzU?oc=5) · 30.12. 21:04
 - [Prediction market traders are split on rate outlook for 2027 - CNBC](https://news.google.com/rss/articles/CBMingFBVV95cUxOR3NvVFQxeTFNTGYtMzBnMUJIN3c1S2Y0Z1hvQkg3aGpRcHpITVVZTktaVjQ5OG5IREZCSnU1QlE3MHlKMEFXb3JtMGdiOWprMHNOUmZZSzNhRTNRVWlFM0M2NDhUYmdqN2RROGdmclU2NDhIdnM5TXhBRk0wUFZQN3AzRFRuWlJyVXNrRGdidkdqRnZUQlY5ZkJWeUtid9IBowFBVV95cUxNLXAtSzJUQy1DbEdVSVNuNnQzZ3FlVllvSDhzcUMwZjJYNUtPa094MldSZkdkeDZHQ0xUdjVBd3FNZUFvQ1NwbHFVbEM2M0t6VC1KLVhFaXFyaHNvN0N4NDd2RkRJdGdVU0FhX255NllNODVvcXdFS1FhbndsNi1QZUFGUm9pZjVMX3hVMzY1UWwtbE5GNkNMREoxZWk1UlhNcnhz?oc=5) · 30.12. 20:47
 - [World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) · 30.12. 20:43
 - [Stocks decline intraday as markets await Federal Reserve meeting minutes - 富途牛牛](https://news.google.com/rss/articles/CBMitgFBVV95cUxPelg3cVUyWXhZd24wQXlGTm54TU1mMVNlYnJwa1I5OFNoRDgzRWVyNGRsWktSR2s2ZUxKVTNPRThScDg2eUppN25naXEzSUl1VkljazdlbUhvdHNCWFY1RjB6X0pzOUFkNmFGbVRHT0ktdjJNcmFDVkhkSHBxSm15OGN3TS1Yc1h3ZkN1UzVsemdSTkhsNWJYck5MbFNGWWRhTzBWYkZaMjRUOTJUSDVtNHQ1RnFrQQ?oc=5) · 30.12. 20:42
-- [Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against - BeInCrypto](https://news.google.com/rss/articles/CBMibEFVX3lxTE55WGlXTDI1LWVyRDRJM0J4alBVYjJfbVpLNjdaa1N4bS1WM0ZFdjQtOW0zQlYwaVZzZHppRnFJbmp1YUlsVnhIZmZ1SVpCX0Jzbm5NQ09zeS03U2Q4dzRQZlJweXdoMGtlUTAwVg?oc=5) · 30.12. 17:47
-- [Global, Wall Street shares slip ahead of Federal Reserve minutes - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczdydE5nZE5rQTNNNENCcm5fNmhTZWZXSDRTbV95QlRnOWExVGs2dTBUM1IwZTEtS0ExdEVheGpuRF9EejlGWmVYSHJrdDROQzk2MXYteUpSODYwUGd0X01CTU1Jc0JIUXJ6WFc0aFNIekdhLWtZdi0zTlhhZlR2ZG9MMTJtc1ZJQXFfNkZ4ZWd2VnFBMmlIZDN4c01fRWxoRXFkQldzUFg?oc=5) · 30.12. 17:12
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
@@ -76,7 +77,7 @@ Angst-Struktur: VIX 17.1 gegen 3-Monats-VIX 19.3 -> normal (ruhig).
 
 ## Was der Paperbot heute vorhat
 
-Konto: $91.045 (Papiergeld).
+Konto: $91.026 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
