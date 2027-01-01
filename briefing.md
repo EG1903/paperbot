@@ -1,4 +1,4 @@
-# Briefing 01.01.2027 21:40 Uhr (Berlin) · 15:40 Uhr (New York)
+# Briefing 01.01.2027 22:39 Uhr (Berlin) · 16:39 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -24,7 +24,7 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 | US-Zins 10 Jahre (%) | 5,20 | +3,4 % |
 | US-Dollar-Index | 107,45 | +1,0 % |
 | Euro in Dollar | 1,06 | -1,4 % |
-| Bitcoin | 48864,52 | -0,2 % |
+| Bitcoin | 47722,35 | -2,5 % |
 
 Angst-Struktur: VIX 17.7 gegen 3-Monats-VIX 19.8 -> normal (ruhig).
 
@@ -43,12 +43,12 @@ Angst-Struktur: VIX 17.7 gegen 3-Monats-VIX 19.8 -> normal (ruhig).
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
+- ⚠️ [UK withdraws embassy staff from Iran as Trump weighs major military strikes - CNBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5) · 01.01. 21:58
 - ⚠️ [UPDATES: US War on Iran, Day 308 — Israel Kills 18 in Gaza on New Year’s Day - EA WorldView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBCejBLY3FqMDFiZnF6VUZ1MkRxLTFvTnZfbmYyNjEzdW5RVGt2ejRXcFNTV2dtbk1rcXlrS05fMXlXYVNYQi11VUxsQkJPbERuRm9udmhwdlNfMjA0X2RDR2luekcwSmpkMEpteEsxSk4tNmdzUjhsZg?oc=5) · 01.01. 20:45
 - [Israel stocks lower at close of trade; TA 35 down 0.09% - Investing.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQlgxR2t0REFsUXcyT1Etb1hPZl9yaHBRNXdiMG40QURTZnlXX0lDVDZxMjhuRWhvR2M4bC1ob1dnQkx4dHdSbTU2UXhKVzRSMy1vN21ZSnRGZ0d5RWtWbDFYY0lSaDN5TzVMaXFpYWxtX2lmQjlOczJwcGI3VHBueXI2QmdJT09HbFRGN0R3VlQ1cTU1OV9fMUtqbU9LUUo5WnRlay1ia2tKOWlBakE?oc=5) · 01.01. 20:30
+- ⚠️ [Oil Set at $90 As Trump Rings In 2027 With Possible Resumption Of Iran Strikes - Ship & Bunker](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGNTYXB0dXItdlJpUmZyY2FXaHhISUVjaFN1elNDTzZsUkExcFpBRmFYVTJJbE5hQzREM2FHMENhLVB6dHF6U3V1YklXSTA5RHR0VTN1SmtsdUVCZ0VraXlFdmd4UWtRcDFlMzdUc1NOZGVCOV9JRkFqRnJWWE1CdXNydm82enlfWkFxRHFtZHl6Z25IY2JZYzI2RjY3S1FKdURUMDU4bXVsck1jMS0tdlVfVGFRRGxEVzhFY0VB?oc=5) · 01.01. 20:17
 - [Taiwan Stocks Close the Year With a Paper Gain of NT$2.22 Million "Per Account"? Recalculate From a Different Starting Point and It Becomes a NT$2.49 Million Loss - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1UnpzUkZkTWJndHNLa3R0S1JuQ1pYNFVnVHZWbDN0cWtndlVya0JVY3pIT1hBMVNVOV9pWFllSjVnMGxmSFFKUUtvbWJEeS0xVWYyTUpBZjJqTnp0aGx4djAwWHEweVFFczNZTE1haEE2eW1Ka1E?oc=5) · 01.01. 19:15
 - [Bitcoin Price Forecast — BTC-USD ($49,540) $54,082 Upside Target on Iran Oil Shock and $7.33B 2026 ETF Outflow - TradingNEWS](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBVTXZHdWx1U2NWUV8yTkN0T0ZLZklFNHFMZ2llSTd1RTk4OFpvUDlkUXdEOXA1X3B1S2lWb2pVcjJqaEVvVkp6S2ltQjNBQlNRU05TUDgwSE1mZlVuYVhWWUJMSzY4U0pIRzBJMFJFcC1rZmFjRG9fb1BCSkNPeWlabFQxc0h6N0QtaFFJdlNhTHBRZUNQVGJ4bG1maG00c2xYMms5MDJvcW1NUEx3?oc=5) · 01.01. 18:13
-- [Energy efficiency and electricity security in the Middle East: The strategic value of reducing peak demand - Middle East Monitor](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZVhIX01zejJBQ3g1TVN1NW9MZUVfY0xUVDRKZHlkNFROLVN0cVRqQmlSTHNubGU2dWxrWDFhNEoxamhfc1RXcW41dnpMZFFHNjJWR1lZYzZXOHB2Y2x2bkQ1TzBKRnE1U3ZDWDZ5cl9pZXBvbGNFSklWWWZnSURqbVBidDRHRE1kOUNENEZWNnRJRG1JQXRVQ0tTYXZBNEVVRGZiVlJBdUtVdGZTcUxXZTJ4NERmb3ZfYnctSDFOZFR1RGxFeFZxOF82aTZyejJIbkV1bklQbHFDRjJmSGRzZDRXSdIB6AFBVV95cUxQRkpRdFIwU2xWQmRuMXRWNkhHWDdfSk1HZTlmU2xvWkFGMmcyby1sckUtUkVWU2ZCaUpZUmFycEx3VTY5WDJJZVhFU0JlaHlfMlUtdlVlOWg2Mk15UWVCQkRuaWl2QXJ1YVNvektZWC0zN09YVmR0azZOeFZxUzF4YTE0bUNwVUpseG9SMVhSMFFMV2d6ampZanMtVUJWTXVBWG03NU4waHQ3ZEZZak9LMzdqcXlBTnN1MF93Slk1SnBoZWlsU1k4bXdPLUFuUjZaUkFXaFVrUFlhRmF4d2EwRjdmU3c3dlRi?oc=5) · 01.01. 18:10
-- [3 Rare Earth Stocks as US Supply Chains Shift Away From China - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3B6bWk0eHlNQTF3VXRWcWZxNWZpV1pqWkt4SU5WNTRVVEhObnVzcE1FRVY5YnZHSEVLNmg5NW1SLTRyVHB0R29Oa0tCc2QzX1NBMEtaWkt6ZkZ0NUV5NEt5MDZPY1A5QW1TdlRUMXludWhkLVIxc0I1RHV0LV9ZellQY2gyWXlWTXg5SE54dFI?oc=5) · 01.01. 18:08
 
 ## Zölle und Handel
 
@@ -61,12 +61,12 @@ Angst-Struktur: VIX 17.7 gegen 3-Monats-VIX 19.8 -> normal (ruhig).
 
 ## Fed und Zinsen in den Nachrichten
 
+- [Global Markets Rise on Fed Minutes, AI Concerns, US-Cuba Talks - rswebsols](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2QxZ0dWZGRlSnVvQ1NROWtpRXRJb20za1B4V3BPRzBhWmJqTlZQUU91bWtjbU81b3JxdUxHSjhwZDBxR0l0Vkg4NjFlRS1KOTZfWmJvcXJOTnUwaWE0c1RIWi1wdmNHWXpqcG1SZ1FmUHFXYk5VcUwwSVNlSVZJRVhQZ3VEdERmcTRmd09zbktmcHVwSmNfb204VEdqS25SdkUzcUtBQnJVMHpGR3ZUV0dxN1ZjT1RYaE5xUGRDWGxVNnpMd1cxNnZtLTQxZHI1MWZn?oc=5) · 01.01. 22:00
 - [Bitcoin fell to $49,381 as crypto markets lost ... - Pluang](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iX0JxR3hScUh6N2pQa0lmejB1YXBXMnB5MEJxNlY0c2FsU2o4YWdSR19BX1J3LTZlZmRFM1pMa19rNi0wdTFjVUdEcFF3SGpnUDNZVlcyN3kwd2ZQR1ZPTmhCaWJDOW14d2VJU0loY044bDJQMHNUb2JVa2s?oc=5) · 01.01. 19:46
 - [Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes - JournalArta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5) · 01.01. 19:45
 - [US Jobs Report Puts 2027 Stock Market Outlook in Focus - Peradaban.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeUJkbzBtdUtoNUo4WmRrZDZMcW1JOV9nTmxRMTQ4SlRLYi03TkZ6RVc1cFJya0tLbTZlOFZSVzJNSXduSXR4QndJR2U1Mm13WFJSV3VtanpOS0RVcWRVN0p3?oc=5) · 01.01. 19:23
 - [US Stocks Face January Test as Jobs Report Shapes Fed Outlook - cwibc.co.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iMGkxaGlTZ1hMaVJqN3B5OVViMHBoVjlaSnRBSWcybm5vVG1sVUE0akUzc3R5QWUxU0ZnMnVvV1QwMW9tNnp0QzVfZTdEcUZhQjh5WXpCaFlJbF9PY19SN3JR?oc=5) · 01.01. 19:21
 - [US Investors Turn to Jobs Report as 2027 Markets Open - Limapagi](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ab1FpZVJvTFJpZlkxaFpSSjFERmRBYnpPQU5nNzFuTHBFYnFvZGFLQ1BMdGxLNWJZWlJWWmk3Zm9FS1cwbnRrdi02UHkwRzF2MUc4T2s2YTI5SWMtRFhZTFpfdw?oc=5) · 01.01. 19:20
-- [US banks in 2027: two more Fed rate increases could squeeze profits - CEO Magazyn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1UcElEQ08zN3B2dUhHd2RCNXZwdzUyWnlDdHRYUEpZQmg1NkNXSXpHaldUdmVFUFU1YUUyRXhFYmYxOEtlZE1YWmctdmYxUlZTa2ZOUzg2ZjB2RlVvTnBkTHJMRk5tSXQ3alN5bVdXTTAxNEU?oc=5) · 01.01. 17:34
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
