@@ -1,4 +1,4 @@
-# Briefing 31.12.2026 22:19 Uhr (Berlin) · 16:19 Uhr (New York)
+# Briefing 01.01.2027 07:00 Uhr (Berlin) · 01:00 Uhr (New York)
 
 Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 
@@ -7,25 +7,26 @@ Automatisch erstellt aus öffentlichen Quellen. Keine Anlageberatung.
 | Wann (New York) | Wann (Berlin) | Was |
 |---|---|---|
 | Di 05.01. 10:00 | 05.01. 16:00 | US-Offene Stellen (JOLTS) |
+| Fr 08.01. 08:30 | 08.01. 14:30 | US-Arbeitsmarktbericht |
 | - | - | Nächster Fed-Zinsentscheid: 27.01.2027 (20:00 Uhr Berlin) |
 
 ## Marktlage
 
 | Markt | Stand | seit Vortag |
 |---|---|---|
-| S&P 500 (Future) | 7313,75 | -2,2 % |
-| Nasdaq-100 (Future) | 27500,75 | -2,4 % |
+| S&P 500 (Future) | 7306,00 | -2,3 % |
+| Nasdaq-100 (Future) | 27471,00 | -2,5 % |
 | DAX | 26585,06 | +3,1 % |
-| VIX (Angst-Index) | 17,57 | +13,9 % |
-| Gold | 3584,80 | -0,5 % |
-| Öl Brent | 90,16 | +0,0 % |
-| Öl WTI | 80,63 | +0,9 % |
+| VIX (Angst-Index) | 17,69 | +14,6 % |
+| Gold | 3588,90 | -0,4 % |
+| Öl Brent | 90,26 | +0,1 % |
+| Öl WTI | 80,64 | +0,9 % |
 | US-Zins 10 Jahre (%) | 5,20 | +3,4 % |
-| US-Dollar-Index | 107,49 | +1,0 % |
-| Euro in Dollar | 1,05 | -1,5 % |
-| Bitcoin | 49231,49 | -0,0 % |
+| US-Dollar-Index | 107,45 | +1,0 % |
+| Euro in Dollar | 1,06 | -1,4 % |
+| Bitcoin | 49109,99 | +0,3 % |
 
-Angst-Struktur: VIX 17.6 gegen 3-Monats-VIX 19.7 -> normal (ruhig).
+Angst-Struktur: VIX 17.7 gegen 3-Monats-VIX 19.8 -> normal (ruhig).
 
 ## Fed: Mitteilungen und Reden
 
@@ -34,51 +35,49 @@ Angst-Struktur: VIX 17.6 gegen 3-Monats-VIX 19.7 -> normal (ruhig).
 
 ## Weißes Haus (Präsident)
 
+- [Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime](https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/) · 31.12. 23:00
+- ⚠️ [Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/) · 31.12. 22:36
+- [Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/) · 31.12. 22:30
+- [Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/) · 31.12. 22:25
+- [Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/) · 31.12. 22:22
 - [Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores](https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/) · 31.12. 21:00
-- [President Trump Signed 7 Congressional Bills Into Law](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/) · 31.12. 16:00
-- [To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/) · 31.12. 04:16
-- [Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/) · 31.12. 03:42
-- [Further Strengthening Actions Taken to Adjust Imports of Copper into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/) · 31.12. 03:39
-- [Addressing Threats to the United States Posed by the Situation in Somalia](https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/) · 31.12. 03:36
 
 ## Geopolitik (Iran, Israel, Russland, China ...)
 
-- ⚠️ [Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll - The New York Times](https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5) · 31.12. 22:06
-- [US stocks stumble to end 2026, down for fourth straight day - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5) · 31.12. 22:01
-- ⚠️ [Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5) · 31.12. 21:56
-- ⚠️ [Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5) · 31.12. 21:42
-- ⚠️ [Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5) · 31.12. 21:09
-- ⚠️ [Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5) · 31.12. 21:07
+- ⚠️ [Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5) · 01.01. 06:42
+- [Indian rupee starts 2027 on weak note as Iran tensions push oil prices higher - Connected to India](https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFE1OFdtdExtSmduaXZ2ZmRIbTREeHZFVUVCSEp5X1BScWRjN1pscjJVWlZVOGhncF83bW8wWl9za3FycHJKVmxlMHdlMWotNDB2c2ZsYnlvR2p6SnVuVm9mVkZpaHh6UVY5WlUzNGJnNmZoS1NkX01EVG5heFBZN1I1RWZpNVZMMFZSZUY2ajJxQkFMeV9HclRObjVRODlkUThDZzdEbTk1WjNJd1VMVA?oc=5) · 01.01. 06:08
+- [China’s New Trade Rules Effective 1 January 2027: Which Indian Sectors and Stocks Stand to Gain or Lose? - Kotak Neo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWGtTcGV4ZDJUbGJ3Mjk4cnc4ZmkzTTBDOW82a0trVEl3Z0ZKNGlCRnhGU3RrN2xETzFnWHdaYl96LTFBMEM4d2dNQWp3NHVwcHlTUkZscGN1UU5Qcjdhc0YtREdmZnNGeFZHbDl3Wkp3NTNiS3p4Q0JxRUIzb0Q4NjVhVk9TOTB1RTFTek00ZE9kNENOTlJhdmNsVV90eFlmajN0bERzX1drcTRuaXZXNkxWckhDY3hIc3d3b05RVUVKdnNNYTFCRnlLZHhpNjJ4ckpSU0prM24yN3pOaHRJ?oc=5) · 01.01. 06:06
+- ⚠️ [Trump says 'nothing imminent' on Iran strikes as oil jumps over 6% - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGRxc0tsWmYwYUVLaXJ0OFNaOWQxMWc2YVhLMm1ZVUJLbDZOb0JCSmcwTkZDY3JKeUI4eXRDb2Z1MHNpZGV6SVZKQ2o0TFlCTFRGckMyUnRzNUNxUDdyWDcwVUhtQVkwdTEydjNuUkFCUUVMRHFac2I3TE5sYjAxWktBMGxnR1FCMGY3QWE2ZTE2ekNFWERMUkhlbUxCRHlYMmFyYTdMZTZrVldlVHlna3IzekhpU09XM0NYV0FDX09seHM?oc=5) · 01.01. 05:29
+- ⚠️ [Ukraine Says 2026 Deep Strikes Idled Over 45 Percent of Russia’s Refining Capacity - The Defense Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1BnMXlWR1NSX0JMM21oM0hMSkFBSjhZcFFzNEhfdml6QmNENkZ6ekdRRlVMMUU2MGQ4WHB2ZkRWeUJvQzN5blBtX29rRlJFNlYyZ0JwNnYyaTVhNGVMWmJ6UWs4WS1uMmJLRUd3el90cXNMemxNdDVwLTBaeF9YM1JWbnNlSTd3VFg1Yk44c3U2SkIwSS1aY0JyRzkwRFpOX2lIN0N6MEQxc2VQd0kwalRmUWJQTjAyRjVnag?oc=5) · 01.01. 05:26
+- [Indian shares slip as Middle East worries push oil above $90 - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5) · 01.01. 05:24
 
 ## Zölle und Handel
 
-- ⚠️ [Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5) · 31.12. 21:56
-- ⚠️ [Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1 - www.dukagjini.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYndia012dEd2MFRrX3BQVFg2OXVVelJ5eGpfcEU0cXFwdE1HWFhjbmlaX0FBUkVJSDVtQzRTVUUzUXJ6YlQ2T3puYUR3Q09TYkRNbTkzN3BmZVZPVU9qR0EybkNlNGxtc0dOTFRZbVN5LWpfOW5BdGJ5a0gySFJlLVFYSTBYbEluRWhGSXd3?oc=5) · 31.12. 21:24
-- ⚠️ [Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5) · 31.12. 21:07
-- [US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5) · 31.12. 21:07
-- ⚠️ [Oil and Metals Surge as Copper Tariffs and Iran Strike Fears Weigh on U.S. Stocks - SSBCrack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT201VWpVN2pRZkpTM1FidzRvS1lMbURiZEY2R2dFRHFRRUZoVnRQeUREbGxSa29VT2I1U0hzZTk4elpHRnZFdFBsRFoxcUcwMlJHd2tPR1lOVWZmYVMwSG1BbnNGXzBQTFFJTmpvYjNSclpWMktBaEJ0eFlaYkgwOHF3REpEbXJXZ1pIbEt3Z3RuTE5EaWdSMzVxdXJvRzlKR2J4aGRLMHpnZ1E?oc=5) · 31.12. 20:05
-- ⚠️ [President Trump's Copper Tariffs Rattle Markets On 2026's Final Trading Day - 93.7 The River - Sacramento's Greatest Hits](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOG5qX3BhTFNwei1qTjBXVE1pQkpqOS1kRWFKWGoyYU5US1VXYTBSQTB4RkxxZVY1QW4wX3l3YVo0OUF0XzNyTTNXN2lmQ1NsNDFBbXBvUWRqX0czMUhVRWc2VV94dWphVlVWLWswSkh0S1lISG9RME9jcGl6ZkxIa2tPMURLQWlBMzFBVEZ5RHlJdGpweFVEaFlmaXlfY25RbUpSa1NrSVcxSXlmdl9fbFplQ3RwdjZCcU4zX0dhMmtTQQ?oc=5) · 31.12. 19:38
+- ⚠️ [3 U.S. Copper Stocks Retail Investors Are Watching After New Tariffs - Simply Wall St](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMlFWaTdIV1NWbDVyenpmUXR4NG5rb1FGOUgxNW1waE92dEl2S1M5VzRvbThHQV90dnJrQ09TaU4yNEllTHdvY29MXzJ4RlFiNDF0VmxxMDZwaUZuVWltZm1qaWJJZ0Fmd0dMbHcxSVBjZXZkZWdBUlNudG5oSnFhS2oteW9ZVXZub1Nfak5GUzdUaFM1MnFfeXVoaGE1ZUNLY2E5U3B6NlE1aGMtejM5Szd3ZldTbVNMOHhMUlcxaGlJQTM3ZHdMSjhmTWQ5WmhE0gHWAUFVX3lxTE9JSjJoUGxydHZvbXo5MC1MbVZKVG4yeWQyX3dNWmZxd2VjZEZNX0pOUzhNVmEyZ1BaYVpSdW5XV1o5aGk0ci1KVjZhbGJyUzBrSGJLdlg1anZRSE1INnJUbWF0eUNVaDZaeEo2QXJNZ2FnQ1dmNzhvOXJsWW9FSlJaRDI4S1dkN2JsVjlZU0Z4Y1RzYzhfNkN1WmU4eG90U1RySHVCOVBsdVJXNjE5UE9TemJQLUZyS080OVhLcDZIcUQ5UU8yWTA3WkxwTzFDOGhCMG1jLUE?oc=5) · 01.01. 06:11
+- ⚠️ [Trump Plans 35% Tariffs on Canadian Vehicles and Auto Parts - Briefs Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRFN0T0VjQmZyWFkzYUhSTHBVUmdOODV1cVM0aGtWblBzTy14ZmJ4QzhjWVhEZWhnaUhWWlQ0WHBLSU5WN0VlZmNlOVdGakdwRFpLdGpOcE5PQkdqd1VWRlNFZXlBUEQwYjFNdTl3TjNoWnNXTGxtcnZqSDJ1UGxmTFk3WGhrOGowbXU3TENPSQ?oc=5) · 01.01. 05:54
+- ⚠️ [Trump Order Offers Lower Tariffs for Carmakers That Build U.S. Plants - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2pXdXBkS3k2TVdveGg2czNPRTJ0Wm44Qi1YbXU3Z3dDYURyb0pGMkxycU9wYi1KMlp5NVpGUUlzc3NFMDU4cEZQVElfcHNVZEZLMmFnWi14WmZSS3VfTFREc2VEaHByaVJvYzVUSHItckYxazFZWGlaY0pVRjZ4eU1HSkxkYUtNYmJmcGROelA?oc=5) · 01.01. 05:51
+- ⚠️ [Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5) · 01.01. 04:24
+- [China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list - Livemint](https://news.google.com/rss/articles/CBMiigJBVV95cUxQNVJyZTFZRUZWaGpJaXdHYm9jS2NNeVZLZjFXM2d0eVh3YkJCMWtMUWI0aEVOOTl1M09oUnh4ZXJhWHQ1cUVMSjJRNXF4WWt2elVKMG9tOWFxZEJRQ2FoQzZ5WngyZ0VtRXBzYTZjWDlVZG5mNjU1cUl6RUZzZVF0QjFDdUFLQW1oOFFpZHNLQXJGRzRVS04zQnRhalhxdXlNWWdxNUo5ZjBYRi1rNXdmV0hYZm5xbk1MbmhfQUJwQ25WdnJGQy1pdkt4VUV0aTNtSi1IQVBtTnNSaWJ0eTBncGExZ3lndTdXc2VOQVdmcDJjOGw4M2o4VE95YjNJV21DSEdmLTRpN2lGUdIBjwJBVV95cUxOWS1OcUhaWEItc1RJaklPRzk5RTJzcV9QWEFUejBLOTBxTEw4QjNQRldIcnJzS2VCZnVkaDdMaWZzSVV2UXlOSXVrQ0Q0Z3BnOUxMRTd3RkZrb09iRVJObkhaUEd0RGxfZ0htZm9XMUlBM2Z1MEplQUhIUHJnSm54WU5FRGF5UUdINXJ4b1plTXlJZUpkTWpRVFFPN3UtYXV2VWhKTUNwZ0Jyb0pJSGUybV9tZm43N1I3NVRCc0dKMXpXTUtra3F3SFY5REkySTNfdXgxMUVOODJabGh3ZlVtMW5MaTN5a1Z4Tmh4NGlrazlyS2ZnYmdoaXo1VDZwYllZMXdPcGFQd2NBRXlCakRj?oc=5) · 01.01. 04:18
+- ⚠️ [US raises tariff on Canadian autos, intensifying trade war - NST Online](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRERpOTNtVHhsdEtQZDdLczZuT0NHQW1MdERoMnlHSmpvaG9FSHZRR2duZ2dQTk9QTmtfR1BGNmZHUXFEakhVeE9pMVQ2WS1KZWJyWEdSeG9XbXpMV2FSMjUta00xT2FVOFlwX1ZfRWtNaFduOG9nNkl2WVpDbXpYek1zenFYeGpvY1dhU3NqdXNZd2w4T21hMXE4U1ZDNkJCV2Z6cTJ5YXZwWkxrMkpn0gG0AUFVX3lxTFBGQkNHR3d5cjgwanpRV1FMTVVLZmR2S1hYcF9Pa2txWms1R2huT0p6UVVUVkE4dWhETkc1Q0VmOElkdGhCRE1BY0J0RnZhbGxuR2pna2hBMDB5YmpHU1VOdjdwSnlleTBfNEVuelA1QlRfUnJITkotVDlxeWswMk16SG15VDFYWmx6N2V1WWdZWHdvYnA5VmhhVTExMTJmVExabHd6VkRGWV9kUzZleUY4SWp0eA?oc=5) · 01.01. 03:34
 
 ## Fed und Zinsen in den Nachrichten
 
-- [Traders expect three Fed rate hikes by June as oil surge adds to inflation risks - PrimeXBT](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2hNbHZGcEhQRzhPU0NZd2huTWY3cDlmdENKWGFCdlhweGh1SzlSMUZEaTlRb2ZjMW1tdW4xX0FnaVE4dTZfZnRYNlE0UmR6WHE1RkhZWjItYWEydTNrRHAwWm56UkVkTmJHc2prR2Z1TDdXeHUyXzBYTWFab3czS3hna0dwZUlPRmpjTUxLMWZBM3Q2Z1VyTTdTREMweVlUOXVJS3RUV0ZQdw?oc=5) · 31.12. 20:03
-- [Fed rate hike fears drag gold towards worst annual loss since 2013 - Livemint](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdVg4cGpkcXRpOTB2V0QxTTBGMXhpRzMwUGNkRS1MVTZDYjdMS0lDSGNhN1ZlOEw0cWZzY2dFVEc2T0lQN1luNVp1SFUwcVFNc0piamRyWkJ4TEdmbXdFOUtIbjd0U09QdFYtbHFEM3JkZDBNRFNFblkzSHp4a2lqMHQyUmsxaC0wM0VOZ2szQ0tMQklSZXhVYjEzYWJ3aDEwMHVyRFBCTW85dXdNM3FKQUF3dlc2Y1FtdEHSAb8BQVVfeXFMUGNUams4OU1obk1WSFZxWTBobzZXNEFoUHNBY05fbGJ2UWFOeFpPSGxQZ1Q0MTBfZXZodDhRMXFyN0NFTy1lRVNhNGg0Rk1aQ1pKVndOT1BDNzh4UnRsMTRTT3VWejRWSHFKZjVraEk1ck9JZ0w2R0hMNDloZzdaNFJiNkFueWt1N3JoRnF1Tlo2el9BRGs3UEZuNm1BSUd2RFFudlpRYTBRUUJlamRrRzFxZ3luRVIydUVGQVJGWUk?oc=5) · 31.12. 20:02
-- [Traders expect three Fed rate hikes by June as inflation risks rise - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGladVIxdVhlTVNTWjFzdG1yRUsydXFPeGgzVlZNd0tjMVZadHdZLUhPMlBGN2NmM2U4VGdHVG56Q3ZqanpKVjdLaS1BRVdJZ0hCdnBfT1kwd1U4UnBxY2lpWmotQUdmaE4xa2xmdlZ3RWMtaXM4Tm03V3JnYm55a25uXzI4ZXFjVGFvSmVHUmtIZ0ktdVMzcEpn?oc=5) · 31.12. 19:23
-- [Fed rate hike fears drag gold price towards worst annual loss since 2013 - Mining.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5) · 31.12. 17:50
-- [Could Ripple’s Banking License Give XRP Access to the Federal Reserve? - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxON25YaGtnVWs5eWIzai1zV2RRX1BXeXBkWm9iVm12YXo0Ykx2Yy1OSVBDV0VMOUhLLUZVRFVmZWszTDZWenJnT2hjYnA0REtZNXViVmp5TTAtcFFxZW9jcENwOTAyOWhOYnZCZ1R1QTZJbmZlX3kxRGI3ckY2el9SM2w5SnNWaDA4YmhlMTNiaXp4VjR0ZEhSNFNoUkdEdw?oc=5) · 31.12. 17:42
-- [U.S. Inflation Reached 3.7% as Gasoline Topped $4 in 2026 - TOKENPOST](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sX2lVVGdvTEg5azBsM254dGtyUk9TMXZIRUJtY3FPd0haSWNwV19PVUtRaUdsYUpCZGpmNXltcElocU5HWjg2c0kxeWF2OHFIT0FYMFNyVllMZw?oc=5) · 31.12. 16:38
+- [Federal Reserve Minutes Signal More Rate Hikes - JournalArta](https://news.google.com/rss/articles/CBMingFBVV95cUxOal9ERVhUWXpCYWdDamhsZHJROFk4Y01KbjJwTWo0VW5PSjR6VmFDV3AyR2lsS21OUHJ6ZHF4ZnVUMXVQZG5SWVk0bjdxcmtNRWJtYXA1MmM2cGVqVnlXMXlDaUc1TkNFYUJHejdNMjRqVTVGN25VQmN6Z1JMeklNZGZiUE9QSGRXZlVVcjNXcDNIdDFOQTY2OUwwMEZEQQ?oc=5) · 01.01. 06:24
+- [Sudden shift on New Year's Eve! Traders rapidly bet on three Fed rate hikes before mid-year - 富途牛牛](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjZJOV9QMjN1ejhFZjAtRXVvN21rS0VWWFpRUzdyMmFibndvd0Zxd05SMnNhWXUwT1B2UFZzMExzeUR3dmg1VkdlUlVrOWRDcXBPZHB2eHhpUFJUN29fTk9pOTBtWVl4a2pCd2JhUGlidUVydjVEZDdTMXB0X21Mb1ctaWNNOEY3VWMxNWY2ZFVpaDRfT2NaTQ?oc=5) · 01.01. 04:52
+- [Fed rate hike fears drag gold towards worst annual loss since 2013 - Business Recorder](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jLVZHRTlFNnJoY0k4UVZvaXJWN2I5dDNHR09HdVRSb0hPNXlhWThPRDhGc3ZCLWQzbEZlMno5d3gwbnlVMkxWbGw0dkdBc2h5VmN3VGpR0gFWQVVfeXFMT2MtVkdFOUU2cmhjSThRVm9pclY3Yjl0M0dHT0d1VFJvSE81eWFZOE9EOEZzdkItZDNsRmUyejl3eDBueVUyTFZsbDR2R0FzaHlWY3dUalE?oc=5) · 01.01. 01:38
+- [Federal Reserve job is no-win as shocks continue, Diane Swonk says - Traders Union](https://news.google.com/rss/articles/CBMifEFVX3lxTE9BbnZVUVNBU0ptMjd4VWMyLWluWTM3eE1CNlYyd1Fka3ozX1VGalY2SDZaV1JWWkU5QzM4a3pEUDl4Tk42eHdCaFBmam5tQ184dWlSTXJnR3BIcHFtVHZKM2QtZ3RyYWhHRjRVUTBseWZTcHZPTDNIakNnM3A?oc=5) · 01.01. 01:10
+- [Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5) · 31.12. 22:55
+- [2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5) · 31.12. 22:22
 
 ## Wirtschaft auf Deutsch (tagesschau)
 
 - [Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck](https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html) · 31.12. 16:47
 - [Was das Ende des "Tankrabatts" für die Autofahrer bedeutet](https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html) · 31.12. 15:25
 - [Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet](https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html) · 31.12. 12:55
-- [Börsenjahr 2026: Ölpreise und KI geben die Richtung vor](https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html) · 30.12. 19:37
-- [Snap schließt Vergleich im Jugendschutz-Streit in den USA](https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html) · 30.12. 19:35
 
 ## Was der Paperbot heute vorhat
 
-Konto: $90.720 (Papiergeld).
+Konto: $90.702 (Papiergeld).
 
 | Teil | Signal | soll halten |
 |---|---|---|
